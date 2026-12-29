@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "id": 1,
+    "date": "2026-12-29",
+    "section": "updates",
+    "sourceId": "blizzard-forever-hotfixes",
+    "sourceName": "Blizzard forums – WoW: Forever hotfixes & patch notes",
+    "tier": "official",
+    "kind": "auto",
+    "title": "New official post: WoW: Forever Hotfixes - December 18, 2026",
+    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040",
+    "detail": null,
+    "reviewed": true
+  },
+  {
+    "id": 2,
+    "date": "2026-12-29",
+    "section": "updates",
+    "sourceId": "blizzard-forever-hotfixes",
+    "sourceName": "Blizzard forums – WoW: Forever hotfixes & patch notes",
+    "tier": "official",
+    "kind": "auto",
+    "title": "New official post: Graphics stutters since last Forever hotfixes\\patch",
+    "url": "https://us.forums.blizzard.com/en/wow/t/graphics-stutters-since-last-forever-hotfixespatch/2446852",
+    "detail": null,
+    "reviewed": true
+  },
+  {
+    "id": 3,
+    "date": "2026-12-29",
+    "section": "updates",
+    "sourceId": "blizzard-forever-hotfixes",
+    "sourceName": "Blizzard forums – WoW: Forever hotfixes & patch notes",
+    "tier": "official",
+    "kind": "auto",
+    "title": "New official post: Patch Notes for WoW Forever",
+    "url": "https://us.forums.blizzard.com/en/wow/t/patch-notes-for-wow-forever/2427887",
+    "detail": null,
+    "reviewed": true
+  },
+  {
+    "id": 4,
+    "date": "2026-12-29",
+    "section": "updates",
+    "sourceId": "blizzard-forever-hotfixes",
+    "sourceName": "Blizzard forums – WoW: Forever hotfixes & patch notes",
+    "tier": "official",
+    "kind": "auto",
+    "title": "New official post: \"Patch Notes\" shows for everything BUT Forever",
+    "url": "https://us.forums.blizzard.com/en/wow/t/patch-notes-shows-for-everything-but-forever/2370433",
+    "detail": null,
+    "reviewed": true
+  }
+]

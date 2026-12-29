@@ -1,0 +1,1465 @@
+{
+  "profession": "cooking",
+  "generated": "2026-12-29",
+  "clientBuild": null,
+  "wiki": {
+    "url": "https://warcraft.wiki.gg/wiki/Forever_cooking_recipes",
+    "revid": 6963780,
+    "license": "CC BY-SA 4.0"
+  },
+  "recipes": [
+    {
+      "name": "Basic Campfire Kit",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Charred Wolf Meat",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Roasted Boar Meat",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Herb Baked Egg",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brilliant Smallfish",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Slitherskin Mackerel",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crispy Bat Wing",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gingerbread Cookie",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiced Wolf Meat",
+      "skill": {
+        "orange": 10
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Kaldorei Spider Kabob",
+      "skill": {
+        "orange": 10
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scorpid Surprise",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cooking Fire",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Venomous Smoothie",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "30",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skywall Souffle",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Peace Tea",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tasty Raptor Bites",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Beer Basted Boar Ribs",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pincer Bites",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Roasted Kodo Meat",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Winter Veil Egg Nog#Classic",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Smoked Bear Meat",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Longjaw Mud Snapper",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rainbow Fin Albacore",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Boiled Clams",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Strider Stew",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Coyote Steak",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fillet of Frenzy",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Loch Frenzy Delight",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Goretusk Liver Pie",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thistle Tea",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blood Sausage",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Breakfast Omelette",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Twice-Spiced Raptor Slice",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crab Cake",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Westfall Stew",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Critter Cookie",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Smoked Sagefish",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dry Pork Ribs",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crocolisk Steak",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Savory Whimsyfin Delight",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Savory Deviate Delight",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cooked Crab Claw",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Journeyman Campfire Kit",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Clam Chowder",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Murloc Fin Soup",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dig Rat Stew",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Slimy Smoothie",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "30",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Royal Tea (Forever)",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Redridge Goulash",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bristle Whisker Catfish",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Seasoned Wolf Kabob",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crispy Lizard Tail",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Succulent Pork Ribs",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gooey Spider Cake",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lean Venison",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Big Bear Steak",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crocolisk Gumbo",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mrrggl Smrrthle",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "30",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Root Tea",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Goblin Deviled Clams",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lean Wolf Steak",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hot Lion Chops",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Curiously Tasty Omelet",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cookie's Feast",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Crocolisk Stew",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tasty Lion Steak",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rockscale Cod",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Giant Scrambled Eggs",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bear Brisket",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Headed Trout",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Jungle Stew",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sagefish Delight",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hot Wolf Ribs",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Carrion Surprise",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbecued Buzzard Wing",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Roast Raptor",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Soothing Turtle Bisque",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Giant Clam Scorcho",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mystery Stew",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Calcified Smoothie",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "60",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Triage Tea",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Raging Raptor Ribs",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Plain Ol' Paletusk",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Expert Campfire Kit",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spicy Smoothie",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "60",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Briny Seafood Stew",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sunny Tea",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dragonbreath Chili",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spider Sausage",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Kodo Stew",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spinefin Halibut",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Goldthorn Tea",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Savory Stag Sliders",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Raptor Rouladen",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Plated Armorfish",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spotted Yellowtail",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filet of Redgill",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cooked Glossy Mightfish",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiced Chili Crab",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tender Wolf Steak",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Undermine Clam Chowder",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Monster Omelet",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grilled Squid",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hot Smoked Bass",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wicked Smoothie",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "90",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filet o' Flank",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prowler Steak",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sunrise Omelette",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sage's Tea",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Poached Sunscale Salmon",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nightfin Soup",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sweetpaw Jam",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Steaming Stag Steak",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bear Bruscitti",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bat Hachee",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prehistoric Pulled Raptor",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Savory Turtle Stew",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Swiftstrike Steak",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Soaring Pamplona",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Clam Linguine",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flank au Poivre",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Baked Salmon",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mightfish Steak",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lobster Stew",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runn Tum Tuber Surprise",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grand Lobster Banquet",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Specklefin Feast",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Iron Oven",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dirge's Kickin' Chimaerok Chops",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Darkclaw Bisque",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Smoked Redgill",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Smoked Desert Dumplings",
+      "skill": {
+        "orange": 325
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    }
+  ],
+  "leveling": null
+}

@@ -1,0 +1,2114 @@
+{
+  "profession": "alchemy",
+  "generated": "2026-12-29",
+  "clientBuild": null,
+  "wiki": {
+    "url": "https://warcraft.wiki.gg/wiki/Forever_alchemy_recipes",
+    "revid": 6978248,
+    "license": "CC BY-SA 4.0"
+  },
+  "recipes": [
+    {
+      "name": "Minor Arcane Elixir",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Minor Force",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Minor Defense",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Minor Spirit",
+      "skill": {
+        "orange": 15
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Minor Strength",
+      "skill": {
+        "orange": 15
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Troll's Blood Elixir",
+      "skill": {
+        "orange": 15
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Mana Well",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": "Camping",
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Mageblood Elixir",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Mana Potion",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Mender's Potion",
+      "skill": {
+        "orange": 30
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Spellblasting Potion",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Frenzy Potion",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Cerulean Dye",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Sulfuric Acid",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Rejuvenation Potion",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Cleric's Elixir",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Discolored Healing Potion",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Minor Fortitude",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Minor Agility",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Swiftness Potion",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Rage Potion",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Lesser Spirit",
+      "skill": {
+        "orange": 65
+      },
+      "reagents": [],
+      "learnedFrom": "45",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Mageblood Elixir",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "45",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Blackmouth Oil",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Mender's Potion",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Discolored Healing Potion",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Special trainer",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Spellblasting Potion",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Coalesced Regret",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Frenzy Potion",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Wisdom",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Giant Growth",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Draught of Water Breathing",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Cleric's Elixir",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "45",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Lesser Intellect",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "45",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Swim Speed Potion",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Holy Protection Potion",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Magic Resistance Potion",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Spirit",
+      "skill": {
+        "orange": 115
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Arcane Elixir",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "45",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Magenta Dye",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Mana Potion",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Potion of Poison Cleansing",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Troll's Blood Elixir",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Potion",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "45",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Fire Oil",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Lesser Defense",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Discolored Healing Potion",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "Special trainer",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Spellblasting Potion",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "45",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Intellect",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadow Protection Potion",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Fermenter",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop; Rath'mael",
+      "isNew": true,
+      "type": "Camping",
+      "wikiOnly": true
+    },
+    {
+      "name": "Frenzy Potion",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "45",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Fire Power",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Lesser Agility",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Cleric's Elixir",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Strength",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Fortitude",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Free Action Potion",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Ogre Strength",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Mana Potion",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Greater Spirit",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Friendly ; 120",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Invisibility Potion",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadow Oil",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Fire Protection Potion",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Discolored Healing Potion",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Special trainer",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Mageblood Elixir",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Friendly ; 120",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Great Rage Potion",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Lesser Fortitude",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Mender's Potion",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Troll's Blood Elixir",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Spellblasting Potion",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Agility",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Frenzy Potion",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Frost Protection Potion",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Arcane Elixir",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Nature Protection Potion",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Frost Power",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Potion of Predatory Senses",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Cleric's Elixir",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Friendly ; 120",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Defense",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Draught of Detect Lesser Invisibility",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Insulating Gniodine",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Greater Fortitude",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Friendly ; 120",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Frost Oil",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Consumable",
+      "wikiOnly": true
+    },
+    {
+      "name": "Catseye Draught",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Revealing Draught",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Oil of Immolation",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Consumable",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Mana Potion",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Goblin Rocket Fuel",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Crafted",
+      "isNew": false,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Magic Resistance Potion",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Viridian Dye",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Draught of Greater Water Breathing",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Stoneshield Potion",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Restorative Potion",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Mildly Irradiated Rejuvenation Potion",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Wildvine Potion",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Philosopher's Stone",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Iron to Gold",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Mithril to Truesilver",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Superior Discolored Healing Potion",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Special trainer",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Superior Mender's Potion",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Draught of Detect Undead",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreamless Sleep Potion",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Superior Spellblasting Potion",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Arcane Elixir",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Invisibility Potion",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Greater Intellect",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Superior Frenzy Potion",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Gift of Arthas",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Draught of Dream Vision",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Greater Agility",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Dragonfire Potion",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Friendly ; 120",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Ghost Dye",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Greater Strength",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Jar of Nightmarish Mojo",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "?",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Restless Dreams",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "?",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Everlasting Nightmares",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "?",
+      "wikiOnly": true
+    },
+    {
+      "name": "Stonescale Oil",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Reagent",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of the Phalanx",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Distilled Firewater",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Shadow Power",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Holy Power",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Demonslaying#Forever",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Draught of Detect Demon",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Limited Invulnerability Potion",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Major Discolored Healing Potion",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Special trainer",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Mighty Rage Potion",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Superior Mana Potion",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Caustic Smog Potion",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Greater Defense",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of the Sages",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Legionite",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Arcanite",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Undeath to Water",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Earth to Water",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Air to Fire",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Water to Undeath",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Earth to Life",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Water to Air",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Fire to Earth",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Life to Earth",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Potion of Venomous Blood",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of the Whale",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Sages",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Ferocity",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Cunning",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Mageblood Elixir",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Dreamless Sleep Potion",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Brute Force",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of the Owl",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Potion of Elemental Purging",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Potion of Beast Slaying",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Major Mender's Potion",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of the Mongoose",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Stoneshield Potion",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Major Spellblasting Potion",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Wicked Regeneration",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Nature Power",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Arcane Elixir",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Living Action Potion",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Purification Potion",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Major Frenzy Potion",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 180",
+      "isNew": true,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Fire Protection Potion",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Major Troll's Blood Elixir",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Shadow Protection Potion",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Frost Protection Potion",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Nature Protection Potion",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Arcane Protection Potion",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Major Mana Potion",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Alchemy Laboratory",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Camping",
+      "wikiOnly": true
+    },
+    {
+      "name": "Transmute: Elemental Fire",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of the Grizzly",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Honored ; 240",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Major Rejuvenation Potion",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Potion",
+      "wikiOnly": true
+    },
+    {
+      "name": "Alchemist's Stone",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": "Transmute",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of the Titans",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Flask",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Supreme Power",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Flask",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Distilled Wisdom",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Flask",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Chromatic Resistance",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Flask",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Petrification",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": "Flask",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Natural Accuracy",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Flask",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Natural Aggression",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Flask",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Natural Precision",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Flask",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Natural Swiftness",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Flask",
+      "wikiOnly": true
+    },
+    {
+      "name": "Gurubashi Mojo Madness",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": "Consumable",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Alacrity",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of the Honey Badger",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of Ancient Knowledge",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of the Ironside",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Elixir of the Mage-Lord",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Unyielding Sorrow",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    },
+    {
+      "name": "Flask of Madness",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": "Elixir",
+      "wikiOnly": true
+    }
+  ],
+  "leveling": null
+}

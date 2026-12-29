@@ -1,0 +1,226 @@
+{
+  "title": "Forever_first_aid_recipes",
+  "revid": 6963779,
+  "fetched": "2026-12-29",
+  "license": "CC BY-SA 4.0",
+  "url": "https://warcraft.wiki.gg/wiki/Forever_first_aid_recipes",
+  "rows": [
+    {
+      "name": "Linen Bandage",
+      "skill": 1,
+      "type": "Bandages",
+      "isNew": false,
+      "source": "Automatic"
+    },
+    {
+      "name": "Minor Healing Potion",
+      "skill": 1,
+      "type": "Potions",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "First Aid Kit",
+      "skill": 20,
+      "type": "Camping",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Linen Bandage",
+      "skill": 40,
+      "type": "Bandages",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lesser Healing Potion",
+      "skill": 55,
+      "type": "Potions",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Anti-Venom",
+      "skill": 80,
+      "type": "Anti-Venom",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Wool Bandage",
+      "skill": 80,
+      "type": "Bandages",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Simple Poultice",
+      "skill": 90,
+      "type": "Anti-Disease",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Healing Potion",
+      "skill": 110,
+      "type": "Potions",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Wool Bandage",
+      "skill": 115,
+      "type": "Bandages",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Woolen Tourniquet",
+      "skill": 120,
+      "type": "Anti-Bleed",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Strong Anti-Venom",
+      "skill": 130,
+      "type": "Anti-Venom",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Toxin Study",
+      "skill": 140,
+      "type": "Camping",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Silk Bandage",
+      "skill": 150,
+      "type": "Bandages",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Clever Poultice",
+      "skill": 160,
+      "type": "Anti-Disease",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Greater Healing Potion",
+      "skill": 175,
+      "type": "Potions",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Silk Bandage",
+      "skill": 180,
+      "type": "Bandages",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mageweave Bandage",
+      "skill": 210,
+      "type": "Bandages",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Leather Tourniquet",
+      "skill": 220,
+      "type": "Anti-Bleed",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Superior Poultice",
+      "skill": 225,
+      "type": "Anti-Disease",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Superior Healing Potion",
+      "skill": 230,
+      "type": "Potions",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Potent Anti-Venom",
+      "skill": 230,
+      "type": "Anti-Venom",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Mageweave Bandage",
+      "skill": 240,
+      "type": "Bandages",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Runecloth Bandage",
+      "skill": 260,
+      "type": "Bandages",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Surgical Tourniquet",
+      "skill": 280,
+      "type": "Anti-Bleed",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Major Healing Potion",
+      "skill": 290,
+      "type": "Potions",
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Heavy Runecloth Bandage",
+      "skill": 290,
+      "type": "Bandages",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Powerful Poultice",
+      "skill": 295,
+      "type": "Anti-Disease",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Plague Doctor's Laboratory",
+      "skill": 300,
+      "type": "Camping",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Powerful Anti-Venom",
+      "skill": 300,
+      "type": "Anti-Venom",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dense Runecloth Bandage",
+      "skill": 300,
+      "type": "Bandages",
+      "isNew": true,
+      "source": "Vendor"
+    }
+  ]
+}

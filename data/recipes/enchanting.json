@@ -1,0 +1,2818 @@
+{
+  "profession": "enchanting",
+  "generated": "2026-12-29",
+  "clientBuild": null,
+  "wiki": {
+    "url": "https://warcraft.wiki.gg/wiki/Forever_enchanting_formulas",
+    "revid": 7012684,
+    "license": "CC BY-SA 4.0"
+  },
+  "recipes": [
+    {
+      "name": "Runed Copper Rod",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dust to Motes",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Novice's Practice Wand",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Magic Wand",
+      "skill": {
+        "orange": 10
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Inferior Stamina",
+      "skill": {
+        "orange": 15
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Inferior Stamina",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Lute",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Minor Intellect",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Minor Absorption",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Wizard Oil",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Minor Resistance",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Minor Stamina",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Minor Spirit",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Lesser Stamina",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Minor Intellect",
+      "skill": {
+        "orange": 70
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Minor Protection",
+      "skill": {
+        "orange": 70
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Magic Wand",
+      "skill": {
+        "orange": 70
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Minor Deflect",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Minor Agility",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Minor Strength",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Lesser Intellect",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Minor Healing Power",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Minor Beastslayer",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Minor Striking",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blackfathom Mana Oil",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Intellect",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Minor Impact",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Silver Rod",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Minor Stamina",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Spirit",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Minor Agility",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Lesser Protection",
+      "skill": {
+        "orange": 115
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Lesser Protection",
+      "skill": {
+        "orange": 115
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scroll of Spatial Mending",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Lesser Spirit",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Stamina",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Boots - Minor Agility",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Boots - Minor Stamina",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Lesser Fire Resistance",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Magic Mushroom",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Polished Driftwood Icon",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tenets of the Silver Hand",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Lesser Stamina",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Lesser Spirit",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Lesser Shadow Resistance",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Arcane Salvager",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Insight",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Recovery",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Revelation",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glimmering Staff",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Orb of Mystic Insight",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Orb of Souls",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Soulstaff",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Lesser Agility",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Lesser Strength",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Lesser Absorption",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Lesser Striking",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Impact",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Intellect",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Fishing",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Herbalism",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Mining",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Minor Mana Oil",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Lesser Intellect",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Minor Stats",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Golden Rod",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Defense",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Lesser Stamina",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Mystic Wand",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Boots - Lesser Agility",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Greater Stamina",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Spirit",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Boots - Lesser Stamina",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Lesser Deflection",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Stamina",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Fire Resistance",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Lesser Beastslayer",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Lesser Elemental Slayer",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Mystic Wand",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Strength",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Spirit",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Greater Intellect",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Twisted Nether Wand",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Boots - Lesser Spirit",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Winter's Might",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Agility (Forever)",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Lesser Block",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Striking",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Wizard Oil",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Impact",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Lesser Stats",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Skinning",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Truesilver Rod",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Lesser Healing Power",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Greater Defense",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Resistance",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Necklace - Agility",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Necklace - Deflection",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Necklace - Healing Power",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Necklace - Spell Power",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Necklace - Strength",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Talons of Wrath",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totem of Ancestral Protection",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Agility",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Intellect",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Agility",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Stamina",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreambough Wand",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Boots - Stamina",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Advanced Mining",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreamstaff",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Absorption",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Staff",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Truesilver Conduit",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Twisting Essence Jar",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Strength",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Greater Spirit",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Superior Stamina",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Dismantle",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Retricutioner",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sigil of Innovation",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Boots - Minor Speed",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Advanced Herbalism",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Strength",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Superior Intellect",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Greater Spirit",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Demonslaying",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Boots - Agility",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Deflection",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Frost Resistance",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Greater Impact",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Greater Agility",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Greater Strength",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Greater Stamina",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Stats",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Greater Striking",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Eternal Wand",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sigil of Living Dreams",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Leather",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Thorium",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Mana Oil",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Advanced Skinning",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Minor Haste",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Riding Skill",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Greater Intellect",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Boots - Greater Stamina",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Greater Resistance",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Greater Stamina",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Fiery Weapon",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Smoking Heart of the Mountain",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Superior Spirit",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Greater Agility",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Conductive Shield Coating",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Eternal Wand",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wizard Oil",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Boots - Spirit",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Major Stamina",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brilliant Wand",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Superior Spirit",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Grand Arcanist",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Grand Inquisitor",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Grand Crusader",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Grand Sorcerer",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dormant Heart of the Mountain",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frozen Heart of the Mountain",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Molten Heart of the Mountain",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Superior Defense",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Icy Chill",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Strength",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sigil of Flowing Waters",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Agility",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Mana Regeneration",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Major Intellect",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Agility",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Strength",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Arcanite Rod",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Lotus Claw",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Superior Impact",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Boots - Greater Agility",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Superior Agility",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": null,
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Superior Strength",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves- Greater Strength",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Unholy Weapon",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Arcane Forge",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": null,
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Idol of Swiftness",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": null,
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Idol of the Ursine Twins",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": null,
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Libram of Infusion",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": null,
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Steadfast Libram",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": null,
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Torch of Light",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": null,
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totem of Urgency",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": null,
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brilliant Mana Oil",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brilliant Wizard Oil",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Magnificant Trollshine",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Major Intellect",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Major Spirit",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Mighty Healing Power",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Might Spell Power",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant 2H Weapon - Spellblasting",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Greater Spellpower",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Healing Power",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Superior Deflection",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Superior Intellect",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Superior Stamina",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Greater Stats",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Agility",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Dodge",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Greater Fire Resistance",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Greater Nature Resistance",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Cloak - Subtlety",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Arcane Power",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Fire Power",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Frost Power",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Holy Power",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Natural Power",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Shadow Power",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Superior Agility",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Superior Strength",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Gloves - Threat",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Off-Hand - Excellent Spirit",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Off-Hand - Superior Intellect",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Off-Hand - Wisdom",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Critical Strike",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Excellent Stamina",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Shield - Law of Nature",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Crusader",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Lifestealing",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Mighty Intellect",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Mighty Spirit",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Spell Power",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Weapon - Superior Striking",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Repellent",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Idol of the Dream",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Libram of Holy Alacrity",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scroll: Wrath of the Swarm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totem of Thunder",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Agility",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Bracer - Spell Power",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchant Chest - Living Stats",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Mushroom",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Prayer Tome",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Stopwatch",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Totem",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Idol of Feline Ferocity",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Idol of Sidereal Wrath",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Idol of Ursin Power",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Libram of Righteousness",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Libram of Sanctity",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Libram of the Exorcist",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lodestone of Retaliation",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ruby-Encrusted Broach",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Speedstone",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tear of the Dreamer",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totem of Flowing Magma",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totem of Pyroclastic Thunder",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totem of Thunderous Strikes",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    }
+  ],
+  "leveling": null
+}

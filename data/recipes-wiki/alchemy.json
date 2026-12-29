@@ -1,0 +1,1346 @@
+{
+  "title": "Forever_alchemy_recipes",
+  "revid": 6978248,
+  "fetched": "2026-12-29",
+  "license": "CC BY-SA 4.0",
+  "url": "https://warcraft.wiki.gg/wiki/Forever_alchemy_recipes",
+  "rows": [
+    {
+      "name": "Minor Arcane Elixir",
+      "skill": 1,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Automatic"
+    },
+    {
+      "name": "Elixir of Minor Force",
+      "skill": 1,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Automatic"
+    },
+    {
+      "name": "Elixir of Minor Defense",
+      "skill": 1,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Automatic"
+    },
+    {
+      "name": "Elixir of Minor Spirit",
+      "skill": 15,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Elixir of Minor Strength",
+      "skill": 15,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Minor Troll's Blood Elixir",
+      "skill": 15,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Mana Well",
+      "skill": 20,
+      "type": "Camping",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Minor Mageblood Elixir",
+      "skill": 25,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Minor Mana Potion",
+      "skill": 25,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Minor Mender's Potion",
+      "skill": 30,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Minor Spellblasting Potion",
+      "skill": 35,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Minor Frenzy Potion",
+      "skill": 40,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Cerulean Dye",
+      "skill": 40,
+      "type": "Reagent",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Sulfuric Acid",
+      "skill": 40,
+      "type": "Reagent",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Minor Rejuvenation Potion",
+      "skill": 40,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Minor Cleric's Elixir",
+      "skill": 45,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Minor Discolored Healing Potion",
+      "skill": 50,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Elixir of Minor Fortitude",
+      "skill": 50,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Elixir of Minor Agility",
+      "skill": 50,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Swiftness Potion",
+      "skill": 60,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Rage Potion",
+      "skill": 60,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Elixir of Lesser Spirit",
+      "skill": 65,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "45"
+    },
+    {
+      "name": "Lesser Mageblood Elixir",
+      "skill": 75,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "45"
+    },
+    {
+      "name": "Blackmouth Oil",
+      "skill": 80,
+      "type": "Reagent",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lesser Mender's Potion",
+      "skill": 80,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Lesser Discolored Healing Potion",
+      "skill": 85,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Special trainer"
+    },
+    {
+      "name": "Lesser Spellblasting Potion",
+      "skill": 85,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Elixir of Coalesced Regret",
+      "skill": 90,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Lesser Frenzy Potion",
+      "skill": 90,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Elixir of Wisdom",
+      "skill": 90,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Elixir of Giant Growth",
+      "skill": 90,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Draught of Water Breathing",
+      "skill": 90,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lesser Cleric's Elixir",
+      "skill": 95,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "45"
+    },
+    {
+      "name": "Elixir of Lesser Intellect",
+      "skill": 95,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "45"
+    },
+    {
+      "name": "Swim Speed Potion",
+      "skill": 100,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Holy Protection Potion",
+      "skill": 100,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Minor Magic Resistance Potion",
+      "skill": 110,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Elixir of Spirit",
+      "skill": 115,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Lesser Arcane Elixir",
+      "skill": 120,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "45"
+    },
+    {
+      "name": "Magenta Dye",
+      "skill": 120,
+      "type": "Reagent",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lesser Mana Potion",
+      "skill": 120,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Potion of Poison Cleansing",
+      "skill": 120,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Lesser Troll's Blood Elixir",
+      "skill": 125,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Mender's Potion",
+      "skill": 130,
+      "type": "Potion",
+      "isNew": true,
+      "source": "45"
+    },
+    {
+      "name": "Fire Oil",
+      "skill": 130,
+      "type": "Reagent",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Elixir of Lesser Defense",
+      "skill": 130,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Discolored Healing Potion",
+      "skill": 135,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Special trainer"
+    },
+    {
+      "name": "Spellblasting Potion",
+      "skill": 135,
+      "type": "Potion",
+      "isNew": true,
+      "source": "45"
+    },
+    {
+      "name": "Elixir of Intellect",
+      "skill": 135,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Shadow Protection Potion",
+      "skill": 135,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fermenter",
+      "skill": 140,
+      "type": "Camping",
+      "isNew": true,
+      "source": "Drop; Rath'mael"
+    },
+    {
+      "name": "Frenzy Potion",
+      "skill": 140,
+      "type": "Potion",
+      "isNew": true,
+      "source": "45"
+    },
+    {
+      "name": "Elixir of Fire Power",
+      "skill": 140,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Elixir of Lesser Agility",
+      "skill": 140,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Cleric's Elixir",
+      "skill": 145,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Elixir of Strength",
+      "skill": 150,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Elixir of Fortitude",
+      "skill": 150,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Free Action Potion",
+      "skill": 150,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Elixir of Ogre Strength",
+      "skill": 150,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mana Potion",
+      "skill": 160,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Elixir of Greater Spirit",
+      "skill": 165,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Friendly ; 120"
+    },
+    {
+      "name": "Lesser Invisibility Potion",
+      "skill": 165,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Shadow Oil",
+      "skill": 165,
+      "type": "Reagent",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fire Protection Potion",
+      "skill": 165,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Greater Discolored Healing Potion",
+      "skill": 175,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Special trainer"
+    },
+    {
+      "name": "Greater Mageblood Elixir",
+      "skill": 175,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Friendly ; 120"
+    },
+    {
+      "name": "Great Rage Potion",
+      "skill": 175,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Elixir of Lesser Fortitude",
+      "skill": 165,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Greater Mender's Potion",
+      "skill": 180,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Troll's Blood Elixir",
+      "skill": 180,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Greater Spellblasting Potion",
+      "skill": 185,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Elixir of Agility",
+      "skill": 185,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Greater Frenzy Potion",
+      "skill": 190,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Frost Protection Potion",
+      "skill": 190,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Lesser Arcane Elixir",
+      "skill": 190,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Nature Protection Potion",
+      "skill": 190,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Elixir of Frost Power",
+      "skill": 190,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Potion of Predatory Senses",
+      "skill": 195,
+      "type": "Potion",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Greater Cleric's Elixir",
+      "skill": 195,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Friendly ; 120"
+    },
+    {
+      "name": "Elixir of Defense",
+      "skill": 195,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Draught of Detect Lesser Invisibility",
+      "skill": 195,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Insulating Gniodine",
+      "skill": 200,
+      "type": "Reagent",
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Elixir of Greater Fortitude",
+      "skill": 200,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Friendly ; 120"
+    },
+    {
+      "name": "Frost Oil",
+      "skill": 200,
+      "type": "Consumable",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Catseye Draught",
+      "skill": 200,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Revealing Draught",
+      "skill": 205,
+      "type": "Reagent",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Oil of Immolation",
+      "skill": 205,
+      "type": "Consumable",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Greater Mana Potion",
+      "skill": 205,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Goblin Rocket Fuel",
+      "skill": 210,
+      "type": "Reagent",
+      "isNew": false,
+      "source": "Crafted"
+    },
+    {
+      "name": "Magic Resistance Potion",
+      "skill": 210,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Viridian Dye",
+      "skill": 215,
+      "type": "Reagent",
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Draught of Greater Water Breathing",
+      "skill": 215,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lesser Stoneshield Potion",
+      "skill": 215,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Restorative Potion",
+      "skill": 225,
+      "type": "Potion",
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Mildly Irradiated Rejuvenation Potion",
+      "skill": 225,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wildvine Potion",
+      "skill": 225,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Philosopher's Stone",
+      "skill": 225,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Transmute: Iron to Gold",
+      "skill": 225,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Transmute: Mithril to Truesilver",
+      "skill": 225,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Superior Discolored Healing Potion",
+      "skill": 230,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Special trainer"
+    },
+    {
+      "name": "Superior Mender's Potion",
+      "skill": 230,
+      "type": "Potion",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Draught of Detect Undead",
+      "skill": 230,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Dreamless Sleep Potion",
+      "skill": 230,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Superior Spellblasting Potion",
+      "skill": 235,
+      "type": "Potion",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Arcane Elixir",
+      "skill": 235,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Invisibility Potion",
+      "skill": 235,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Elixir of Greater Intellect",
+      "skill": 235,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Superior Frenzy Potion",
+      "skill": 240,
+      "type": "Potion",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Gift of Arthas",
+      "skill": 240,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Draught of Dream Vision",
+      "skill": 240,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Elixir of Greater Agility",
+      "skill": 240,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Dragonfire Potion",
+      "skill": 245,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Friendly ; 120"
+    },
+    {
+      "name": "Ghost Dye",
+      "skill": 245,
+      "type": "Reagent",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Elixir of Greater Strength",
+      "skill": 245,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Jar of Nightmarish Mojo",
+      "skill": 250,
+      "type": "?",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Flask of Restless Dreams",
+      "skill": 250,
+      "type": "?",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Flask of Everlasting Nightmares",
+      "skill": 250,
+      "type": "?",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Stonescale Oil",
+      "skill": 250,
+      "type": "Reagent",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Elixir of the Phalanx",
+      "skill": 250,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Distilled Firewater",
+      "skill": 250,
+      "type": "Potion",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Elixir of Shadow Power",
+      "skill": 250,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Elixir of Holy Power",
+      "skill": 250,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Elixir of Demonslaying#Forever",
+      "skill": 250,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Draught of Detect Demon",
+      "skill": 250,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Limited Invulnerability Potion",
+      "skill": 250,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Major Discolored Healing Potion",
+      "skill": 250,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Special trainer"
+    },
+    {
+      "name": "Mighty Rage Potion",
+      "skill": 255,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Superior Mana Potion",
+      "skill": 260,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Caustic Smog Potion",
+      "skill": 265,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Elixir of Greater Defense",
+      "skill": 265,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Elixir of the Sages",
+      "skill": 270,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Transmute: Legionite",
+      "skill": 275,
+      "type": "Transmute",
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Transmute: Arcanite",
+      "skill": 275,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Transmute: Undeath to Water",
+      "skill": 275,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Transmute: Earth to Water",
+      "skill": 275,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Transmute: Air to Fire",
+      "skill": 275,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Transmute: Water to Undeath",
+      "skill": 275,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Transmute: Earth to Life",
+      "skill": 275,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Transmute: Water to Air",
+      "skill": 275,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Transmute: Fire to Earth",
+      "skill": 275,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Transmute: Life to Earth",
+      "skill": 275,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Potion of Venomous Blood",
+      "skill": 275,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Elixir of the Whale",
+      "skill": 275,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Elixir of Sages",
+      "skill": 275,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Elixir of Ferocity",
+      "skill": 275,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Elixir of Cunning",
+      "skill": 275,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Mageblood Elixir",
+      "skill": 275,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Greater Dreamless Sleep Potion",
+      "skill": 275,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Elixir of Brute Force",
+      "skill": 275,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Elixir of the Owl",
+      "skill": 280,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Potion of Elemental Purging",
+      "skill": 280,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Potion of Beast Slaying",
+      "skill": 280,
+      "type": "Potion",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Major Mender's Potion",
+      "skill": 280,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Elixir of the Mongoose",
+      "skill": 280,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Greater Stoneshield Potion",
+      "skill": 280,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Major Spellblasting Potion",
+      "skill": 285,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Elixir of Wicked Regeneration",
+      "skill": 285,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Elixir of Nature Power",
+      "skill": 285,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Greater Arcane Elixir",
+      "skill": 285,
+      "type": "Elixir",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Living Action Potion",
+      "skill": 285,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Purification Potion",
+      "skill": 285,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Major Frenzy Potion",
+      "skill": 290,
+      "type": "Potion",
+      "isNew": true,
+      "source": "Honored ; 180"
+    },
+    {
+      "name": "Greater Fire Protection Potion",
+      "skill": 290,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Major Troll's Blood Elixir",
+      "skill": 290,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Greater Shadow Protection Potion",
+      "skill": 290,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Greater Frost Protection Potion",
+      "skill": 290,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Greater Nature Protection Potion",
+      "skill": 290,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Greater Arcane Protection Potion",
+      "skill": 290,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Major Mana Potion",
+      "skill": 295,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Alchemy Laboratory",
+      "skill": 300,
+      "type": "Camping",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Transmute: Elemental Fire",
+      "skill": 300,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Elixir of the Grizzly",
+      "skill": 300,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "Honored ; 240"
+    },
+    {
+      "name": "Major Rejuvenation Potion",
+      "skill": 300,
+      "type": "Potion",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Alchemist's Stone",
+      "skill": 300,
+      "type": "Transmute",
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Flask of the Titans",
+      "skill": 300,
+      "type": "Flask",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Flask of Supreme Power",
+      "skill": 300,
+      "type": "Flask",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Flask of Distilled Wisdom",
+      "skill": 300,
+      "type": "Flask",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Flask of Chromatic Resistance",
+      "skill": 300,
+      "type": "Flask",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Flask of Petrification",
+      "skill": 300,
+      "type": "Flask",
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Flask of Natural Accuracy",
+      "skill": 300,
+      "type": "Flask",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Flask of Natural Aggression",
+      "skill": 300,
+      "type": "Flask",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Flask of Natural Precision",
+      "skill": 300,
+      "type": "Flask",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Flask of Natural Swiftness",
+      "skill": 300,
+      "type": "Flask",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Gurubashi Mojo Madness",
+      "skill": 315,
+      "type": "Consumable",
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Elixir of Alacrity",
+      "skill": 315,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Elixir of the Honey Badger",
+      "skill": 315,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Elixir of Ancient Knowledge",
+      "skill": 315,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Elixir of the Ironside",
+      "skill": 315,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Elixir of the Mage-Lord",
+      "skill": 315,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Flask of Unyielding Sorrow",
+      "skill": 315,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Flask of Madness",
+      "skill": 315,
+      "type": "Elixir",
+      "isNew": true,
+      "source": "?"
+    }
+  ]
+}

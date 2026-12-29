@@ -1,0 +1,5458 @@
+{
+  "profession": "blacksmithing",
+  "generated": "2026-12-29",
+  "clientBuild": null,
+  "wiki": {
+    "url": "https://warcraft.wiki.gg/wiki/Forever_blacksmithing_plans",
+    "revid": 7012854,
+    "license": "CC BY-SA 4.0"
+  },
+  "recipes": [
+    {
+      "name": "Copper Rod",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rough Copper Vest",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rough Sharpening Stone",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rough Weightstone",
+      "skill": {
+        "orange": 15
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Copper Chain Pants",
+      "skill": {
+        "orange": 15
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Copper Mace",
+      "skill": {
+        "orange": 15
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Copper Bracers",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sharpening Wheel",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Copper Axe",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Copper Chain Boots",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rough Grinding Stone",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Copper Claymore",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Copper Dagger",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Copper Shortsword",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Copper Battle Axe",
+      "skill": {
+        "orange": 30
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Copper Chain Belt",
+      "skill": {
+        "orange": 30
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Copper Chain Vest",
+      "skill": {
+        "orange": 30
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gemmed Copper Boots",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glowing Copper Boots",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Strange Copper Boots",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gemmed Copper Gauntlets",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Copper Gauntlets",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Copper Pants",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Coarse Sharpening Stone",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Coarse Weightstone",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Copper Maul",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Acolyte's Chain Belt",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crusader's Chain Belt",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guard's Chain Belt",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Protector's Chain Belt",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Copper Belt",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thick War Axe",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Veteran's Chain Belt",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Coarse Grinding Stone",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Skyforged Chain",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Skyforged Wristguards",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Skyforged Chain",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Skyforged Wristguards",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rough Copper Chain Boots",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Skyforged Gauntlets",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Skyforged Greaves",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Skyforged Gauntlets",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Skyforged Greaves",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Skyforged Chainmail",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Skyforged Legguards",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Skyforged Chainmail",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Skyforged Legguards",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Copper Bracers",
+      "skill": {
+        "orange": 65
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rough Bronze Boots",
+      "skill": {
+        "orange": 70
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Copper Broadsword",
+      "skill": {
+        "orange": 70
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silver Skeleton Key",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silver Rod",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guard's Chain Shirt",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Copper Breastplate",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Acolyte's Gloves",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Big Bronze Knife",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brass Knuckles",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crusader's Gloves",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guard's Gloves",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Protector's Gloves",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Veteran's Gloves",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rough Bronze Cuirass",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rough Bronze Leggings",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Acolyte's Chain Shirt",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crusader's Chain Shirt",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Protector's Chain Shirt",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Veteran's Chain Shirt",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Acolyte's Boots",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bronze Mace",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crusader's Boots",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guard's Boots",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pearl-handled Dagger",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Protector's Boots",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rough Bronze Shoulders",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Veteran's Boots",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bronze Axe",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Acolyte's Silvered Chain Helm",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bronze Dory",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bronze Shortsword",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crusader's Silvered Chain Helm",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guard's Silvered Chain Helm",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Patterned Bronze Bracers",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Protector's Silvered Chain Helm",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Veteran's Silvered Chain Helm",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Acolyte's Chain Leggings",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crusader's Chain Leggings",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guard's Chain Leggings",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Protector's Chain Leggings",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Veteran's Chain Leggings",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blackfathom Sharpening Stone",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Sharpening Stone",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Weightstone",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Grinding Stone",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ironforge Breastplate",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sterling Silver Boots",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bronze Warhammer",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bronze Greatsword",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Bronze Mace",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silvered Bronze Boots",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sterling Silver Gauntlet",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sterling Silver Leggings",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cracked Blacksmith Hammer",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Acolyte's Silvered Chain Shirt",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bronze Battle Axe",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crusader's Silvered Chain Shirt",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guard's Silvered Chain Shirt",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Protector's Silvered Chain Shirt",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silvered Bronze Gauntlets",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sterling Silver Shoulders",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Veteran's Silvered Chain Shirt",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Silver Breastplate",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Iron Buckle",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Skeleton Key",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Rod",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Deadly Bronze Poniard",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silvered Bronze Shoulders",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Acolyte's Silvered Chain Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crusader's Silvered Chain Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guard's Silvered Chain Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Protector's Silvered Chain Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sterling Silver Breastplate",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Veteran's Silvered Chain Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Acolyte's Chain Helm",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crusader's Chain Helm",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guard's Chain Helm",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Protector's Chain Helm",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Veteran's Chain Helm",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silvered Bronze Breastplate",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Iron Leggings",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Iron Fists",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Anvil",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Iridescent Hammer",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Iron Bracers",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Iron Boots",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mighty Iron Hammer",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Iron Helm",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hard Gold Cuirass",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mantle of the Second War",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justicar's Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Officer's Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prefect's Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sentinel's Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warder's Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Iron Gauntlets",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Iron Shield Spike",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hard Gold Boots",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silvered Bronze Leggings",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Solid Iron Maul",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glinting Steel Dagger",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Iron Hauberk",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Iron Breastplate",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Iron Shoulders",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Iron Shoulders",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hardened Iron Shortsword",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Bracers",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hard Gold Bracers",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Steel Spear",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Iron Counterweight",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hard Gold Leggings",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Iron Morningstar",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Iron Destroyer",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Leggings",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Leggings",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hard Gold Coif",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shifting Silver Breastplate",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Solid Grinding Stone",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Solid Sharpening Stone",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Solid Weightstone",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Truesilver Skeleton Key",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Iron Helm",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Shoulders",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Jade Serpentblade",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Truesilver Rod",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Skyforged Helm",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Skyforged Pauldrons",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Skyforged Helm",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Skyforged Pauldrons",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Shoulders",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hard Gold Gauntlet",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hard Gold Pauldrons",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justicar's Gauntlet",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Officer's Gauntlet",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prefect's Gauntlet",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sentinel's Gauntlet",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Steel Breastplate",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warder's Gauntlet",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Iron Boots",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Moonsteel Broadsword",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Mithril Gauntlet",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Mithril Shoulder",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Shortsword",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Moonsteel Broadsword",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Iron Gloves",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Massive Iron Axe",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Polished Steel Boots",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Plate Pants",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Mithril Axe",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Edge of Winter",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Coif",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Searing Golden Blade",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Steel Weapon Chain",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Warhammer",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Steel Plate Helm",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Coif",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Cuirass",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Blacksmith Hammer",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Claws",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Claymore",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ornate Mithril Pants",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Mithril Breastplate",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Mithril Pauldrons",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Cuirass",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Low-Background Truesilver Plates",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frost Tiger Blade",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Inlaid Mithril Cylinder",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Crafted",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadow Crescent Axe",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justicar's Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Officer's Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prefect's Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warder's Boots (Forever)",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Mithril Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Truesilver Gauntlets",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Gauntlets",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Scale Gauntlets",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Mithril Breastplate",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Coif",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Big Black Mace",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Mithril Pants",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Mithril Boots",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justicar's Pauldrons",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Stiletto",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Officer's Pauldrons",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prefect's Pauldrons",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sentinel's Pauldrons",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warder's Pauldrons",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Plate Bracers",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Shield Spike",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Charged Mithril Battleaxe",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ornate Mithril Gloves",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Glittering Axe",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Mithril Gauntlet",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Mithril Pants",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Truesilver Breastplate",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ornate Mithril Shoulders",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Reflective Truesilver Braincage",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tempered Interference-Negating Helmet",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wicked Mithril Blade",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dense Grinding Stone",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dense Sharpening Stone",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dense Weightstone",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justicar's Wristguards",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Officer's Wristguards",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prefect's Wristguards",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sentinel's Wristguards",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warder's Wristguards",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Orcish War Leggings",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Plate Shoulders",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mithril Spurs",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Mithril Helm",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "The Shatterer",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ornate Mithril Breastplate",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dazzling Mithril Rapier",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blessed Plate Boots",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blessed Plate Pauldrons",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justicar's Sabatons",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Officer's Sabatons",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prefect's Sabatons",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sentinel's Sabatons",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warder's Sabatons",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Mithril Helm",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ornate Mithril Boots",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ornate Mithril Helm",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Phantom Blade",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Mithril Hammer",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blessed Plate Gauntlet",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Baleful Pauldrons",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fearmonger's Shoulderguards",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shoulderplates of Dread",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thorium Armor",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thorium Belt",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Arcanite Rod",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Arcanite Skeleton Key",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blight",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justicar's Gloves",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Officer's Gloves",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prefect's Gloves",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sentinel's Gloves",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warder's Gloves",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Soldier's Protectors",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Soldier's Waistguard",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justicar's Waistguard",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Officer's Waistguard",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sentinel's Waistguard",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thorium Cestus",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thorium Greatmace",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warder's Waistguard",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thorium Bracers",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ebon Shiv",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blessed Plate Bracers",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Imperial Plate Gauntlets",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Belt",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Truesilver Champion",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Soldier's Grips",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Soldier's Stompers",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thorium Poleaxe",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Pulverizer",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Imperial Plate Belt",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Imperial Plate Shoulders",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Mail",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Imperial Plate Bracers",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Breastplate",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prefect's Waistguard",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Arcanite Blacksmith Hammer",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Soldier's Legplates",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blessed Plate Belt",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blessed Plate Leggings",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bold Dirk",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Sunderer",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thorium Shield Spike",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dawn's Edge",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ornate Thorium Handaxe",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blessed Plate Helm",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Shoulders",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thorium Boots",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thorium Helm",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blazing Rapier",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Battlehammer",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Huge Thorium Battleaxe",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Soldier's Chestplate",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Soldier's Helmet",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Soldier's Spaulders",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blessed Plate Chest",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Finely-Enchanted Battlehammer",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Plate",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Demon Forged Breastplate",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Gloves",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Serenity",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Clutchlord's Grips",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Goregasher Grips",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tempered Dark Iron Plate",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dawnbringer Shoulders",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fiery Plate Gauntlets",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Girdle of the Dawn",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Boots",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Corruption",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Volcanic Hammer",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Clutchlord's Support",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Goregasher Support",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fiery Plate Gauntlets of the Hidden Technique",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Bracers",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fiery Chain Girdle",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Imperial Plate Boots",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Imperial Plate Helm",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Circlet",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Clutchlord's Stompers",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Goregasher Stompers",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tempest Gauntlets",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Elemental Sharpening Stone",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Annihilator",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blackguard",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ebon Hand",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Imperial Plate Chest",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nightfall",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Plate Boots",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Plate Shoulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thorium Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Master Forge",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Imperial Plate Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Plate Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Breastplate",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Plate Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azerothium Legplates",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Depleted Thorium Sabatons",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Evergreen Shield",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Forest Defender's Axe",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Greenhammer",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Thorium Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ironwood Blade",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Whitesoul Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gauntlets of Glory",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Greaves of Glory",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Handguards of Glory",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Epaulets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Gloves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Greaves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Handguards",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Legguards",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Legplates",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Pauldrons",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Sabatons",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Spaulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Justice Treads",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Legguards of Glory",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Legplates of Glory",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pauldrons of Glory",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sabatons of Glory",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shoulders of Glory",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Arcanite Champion",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Arcanite Reaper",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bagh Nakh",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Amnesty",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Grasp of the Destroyer",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blackfury",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bloodsoul Breastplate",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bloodsoul Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bloodsoul Shoulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Breastplate of Salvation",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Champion's Legplates",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Boots",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Destroyer",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Iron Reaver",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Darkrune Breastplate",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Darkrune Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Darkrune Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Darksoul Breastplate",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Darksoul Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Darksoul Shoulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Thorium Breastplate",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Thorium Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Thorium Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enriched Thorium Breastplate",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enriched Thorium Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enriched Thorium Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fiery Chain Shoulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frostguard",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gloves of the Dawn",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hammer of the Titans",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hardened Frostguard",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heartseeker",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Obsidian Belt",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icebane Bracers",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icebane Breastplate",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icebane Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Invincible Mail",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ironvine Belt",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ironvine Breastplate",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ironvine Gloves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Jagged Obsidian Shield",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Legionite Glaive",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Light Obsidian Belt",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lionheart Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Martyr's Legplates",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Masterwork Stormhammer",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Obsidian Mail Tunic",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Persuader",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Refined Arcanite Champion",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Refined Arcanite Reaper",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sageblade",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sageblade of the Archmagus",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skyrider's Masterwork Stormhammer",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stalwart Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormcarver",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stronger-hold Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stronghold Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thick Obsidian Breastplate",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Titanic Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warcrest of the Great Chief",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sulfuron Hammer",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sulfuron Hammer",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tranquility",
+      "skill": {
+        "orange": 310
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Obsidian Grinding Stone",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Desecration",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Grasp of the Destroyer",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Deadly Heartseeker",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreamscale Visor",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Obsidian Belt",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icebane Bracers",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icebane Breastplate",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icebane Gauntlets",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ironvine Belt",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ironvine Breastplate",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ironvine Gloves",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Jagged Obsidian Shield",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Light Obsidian Belt",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Obsidian Champion",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Obsidian Defender",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Obsidian Destroyer",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Obsidian Heartseeker",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Obsidian Mail Tunic",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Obsidian Reaver",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Obsidian Sageblade",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Obsidian Stormhammer",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Razorspike Battleplate",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Razorspike Headcage",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Razorspike Shoulderplate",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Refined Hammer of the Titans",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thick Obsidian Breastplate",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    }
+  ],
+  "leveling": null
+}

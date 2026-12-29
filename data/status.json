@@ -1,7 +1,2073 @@
 {
   "_doc": "Written only by scripts/update.mjs. lastCheck = last time the job ran; lastUpdate = last time any stored data actually changed.",
-  "lastCheck": null,
-  "lastUpdate": null,
-  "sources": {},
-  "runs": []
+  "lastCheck": "2026-12-29T10:11:40.862Z",
+  "lastUpdate": "2026-12-29T10:11:40.862Z",
+  "sources": {
+    "blizzard-forever-hotfixes": {
+      "name": "Blizzard forums – WoW: Forever hotfixes & patch notes",
+      "tier": "official",
+      "url": "https://us.forums.blizzard.com/en/wow/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": "2026-12-29T10:11:40.862Z",
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "4 matching posts in search results, 4 new",
+      "fingerprint": "35dbca479769ae19",
+      "state": null
+    },
+    "wago-forever-client-data": {
+      "name": "WoW Forever client data (DB2 exports via wago.tools)",
+      "tier": "official",
+      "url": "https://wago.tools/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 200,
+      "note": "No WoW Forever product in wago.tools build list (products seen: wowxptr, wow, wowt, wow_beta, wowlivetest, wow_classic_era_ptr, wowz, wow_classic, wow_classic_ptr, wow_classic_beta, wow_classic_titan, wow_anniversary, wowf, wow_cn_beta, wow_classic_era)",
+      "fingerprint": null,
+      "state": null
+    },
+    "warcraft-wiki-forever": {
+      "name": "Warcraft Wiki – Forever pages",
+      "tier": "community-data",
+      "url": "https://warcraft.wiki.gg/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "8 pages checked (baseline recorded)",
+      "fingerprint": "888274c958173cf1",
+      "state": {
+        "revs": {
+          "WoW_Forever": {
+            "revid": 6873749,
+            "timestamp": "2026-09-13T21:58:40Z"
+          },
+          "Forever_alchemy_recipes": {
+            "revid": 6978248,
+            "timestamp": "2026-11-14T04:54:57Z"
+          },
+          "Forever_first_aid_recipes": {
+            "revid": 6963779,
+            "timestamp": "2026-11-05T00:20:38Z"
+          },
+          "Forever_cooking_recipes": {
+            "revid": 6963780,
+            "timestamp": "2026-11-05T00:22:52Z"
+          },
+          "Forever_enchanting_formulas": {
+            "revid": 7012684,
+            "timestamp": "2026-12-18T06:47:05Z"
+          },
+          "Forever_blacksmithing_plans": {
+            "revid": 7012854,
+            "timestamp": "2026-12-18T09:12:34Z"
+          },
+          "Forever_engineering_schematics": {
+            "revid": 6947409,
+            "timestamp": "2026-10-28T07:00:14Z"
+          },
+          "Forever_leatherworking_patterns": {
+            "revid": 7013105,
+            "timestamp": "2026-12-19T01:50:34Z"
+          }
+        }
+      }
+    },
+    "warcraft-wiki-recipes": {
+      "name": "Warcraft Wiki – Forever recipe tables (where recipes are learned)",
+      "tier": "community-data",
+      "url": "https://warcraft.wiki.gg/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "8/8 pages read; alchemy: 191 rows; blacksmithing: 495 rows; enchanting: 255 rows; engineering: 270 rows; leatherworking: 590 rows; tailoring: 462 rows; cooking: 132 rows; first-aid: 31 rows",
+      "fingerprint": "2f8bd3cc2c4e31cc",
+      "state": {
+        "alchemy": 6978248,
+        "blacksmithing": 7012854,
+        "enchanting": 7012684,
+        "engineering": 6947409,
+        "leatherworking": 7013105,
+        "tailoring": 7012783,
+        "cooking": 6963780,
+        "first-aid": 6963779
+      }
+    },
+    "monitor-rankedboost-bis": {
+      "name": "RankedBoost – WoW Forever BiS lists",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/bis-list/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 15, 2026 (baseline recorded)",
+      "fingerprint": "5c8a4f3b330114cf",
+      "state": {
+        "fingerprint": "5c8a4f3b330114cf",
+        "label": "December 15, 2026",
+        "length": 43688
+      }
+    },
+    "monitor-icyveins-professions": {
+      "name": "Icy Veins – WoW Forever profession guide",
+      "tier": "community-guide",
+      "url": "https://www.icy-veins.com/wow-forever/professions-overview",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 403,
+      "note": "Site refused the automated check (HTTP 403); check manually.",
+      "fingerprint": null,
+      "state": null
+    },
+    "monitor-wowhead-profession-leveling": {
+      "name": "Wowhead – WoW Forever profession leveling guides",
+      "tier": "community-guide",
+      "url": "https://www.wowhead.com/forever/classicplus-profession-leveling-guides-outro",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "683cb402bf5870c2",
+      "state": {
+        "fingerprint": "683cb402bf5870c2",
+        "label": null,
+        "length": 109
+      }
+    },
+    "monitor-warcrafttavern-forever": {
+      "name": "Warcraft Tavern – WoW Forever beginner guides",
+      "tier": "community-guide",
+      "url": "https://www.warcrafttavern.com/forever/guides/type/beginner/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 403,
+      "note": "Site refused the automated check (HTTP 403); check manually.",
+      "fingerprint": null,
+      "state": null
+    },
+    "monitor-timesaver-warrior": {
+      "name": "Timesaver – Warrior pre-raid BiS",
+      "tier": "community-data",
+      "url": "https://timesaver.gg/tools/wow-forever/bis/warrior",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 28 December 2026 (baseline recorded)",
+      "fingerprint": "76d000af1ad65678",
+      "state": {
+        "fingerprint": "76d000af1ad65678",
+        "label": "28 December 2026",
+        "length": 4261
+      }
+    },
+    "monitor-timesaver-paladin": {
+      "name": "Timesaver – Paladin pre-raid BiS",
+      "tier": "community-data",
+      "url": "https://timesaver.gg/tools/wow-forever/bis/paladin",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 28 December 2026 (baseline recorded)",
+      "fingerprint": "0880655cf8b297d5",
+      "state": {
+        "fingerprint": "0880655cf8b297d5",
+        "label": "28 December 2026",
+        "length": 4079
+      }
+    },
+    "monitor-timesaver-hunter": {
+      "name": "Timesaver – Hunter pre-raid BiS",
+      "tier": "community-data",
+      "url": "https://timesaver.gg/tools/wow-forever/bis/hunter",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 28 December 2026 (baseline recorded)",
+      "fingerprint": "1ef021f74020c2c3",
+      "state": {
+        "fingerprint": "1ef021f74020c2c3",
+        "label": "28 December 2026",
+        "length": 4471
+      }
+    },
+    "monitor-timesaver-rogue": {
+      "name": "Timesaver – Rogue pre-raid BiS",
+      "tier": "community-data",
+      "url": "https://timesaver.gg/tools/wow-forever/bis/rogue",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 28 December 2026 (baseline recorded)",
+      "fingerprint": "701d7269c132d740",
+      "state": {
+        "fingerprint": "701d7269c132d740",
+        "label": "28 December 2026",
+        "length": 4442
+      }
+    },
+    "monitor-timesaver-priest": {
+      "name": "Timesaver – Priest pre-raid BiS",
+      "tier": "community-data",
+      "url": "https://timesaver.gg/tools/wow-forever/bis/priest",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 28 December 2026 (baseline recorded)",
+      "fingerprint": "f8473cb87dd40725",
+      "state": {
+        "fingerprint": "f8473cb87dd40725",
+        "label": "28 December 2026",
+        "length": 4203
+      }
+    },
+    "monitor-timesaver-shaman": {
+      "name": "Timesaver – Shaman pre-raid BiS",
+      "tier": "community-data",
+      "url": "https://timesaver.gg/tools/wow-forever/bis/shaman",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 28 December 2026 (baseline recorded)",
+      "fingerprint": "365e9028b6c25bbe",
+      "state": {
+        "fingerprint": "365e9028b6c25bbe",
+        "label": "28 December 2026",
+        "length": 4231
+      }
+    },
+    "monitor-timesaver-mage": {
+      "name": "Timesaver – Mage pre-raid BiS",
+      "tier": "community-data",
+      "url": "https://timesaver.gg/tools/wow-forever/bis/mage",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 28 December 2026 (baseline recorded)",
+      "fingerprint": "1476dc673bf30e7f",
+      "state": {
+        "fingerprint": "1476dc673bf30e7f",
+        "label": "28 December 2026",
+        "length": 4458
+      }
+    },
+    "monitor-timesaver-warlock": {
+      "name": "Timesaver – Warlock pre-raid BiS",
+      "tier": "community-data",
+      "url": "https://timesaver.gg/tools/wow-forever/bis/warlock",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 28 December 2026 (baseline recorded)",
+      "fingerprint": "19192fb1f426fe21",
+      "state": {
+        "fingerprint": "19192fb1f426fe21",
+        "label": "28 December 2026",
+        "length": 4507
+      }
+    },
+    "monitor-timesaver-druid": {
+      "name": "Timesaver – Druid pre-raid BiS",
+      "tier": "community-data",
+      "url": "https://timesaver.gg/tools/wow-forever/bis/druid",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 28 December 2026 (baseline recorded)",
+      "fingerprint": "354bb7136517ab6d",
+      "state": {
+        "fingerprint": "354bb7136517ab6d",
+        "label": "28 December 2026",
+        "length": 4054
+      }
+    },
+    "monitor-rb-druid-balance": {
+      "name": "RankedBoost – Druid Balance guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/druid/balance/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "65ac8fea43fa2ff4",
+      "state": {
+        "fingerprint": "65ac8fea43fa2ff4",
+        "label": "December 19, 2026",
+        "length": 19812
+      }
+    },
+    "monitor-rb-druid-feral-combat": {
+      "name": "RankedBoost – Druid Feral Combat guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/druid/feral-combat/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "10f90b597f256d8c",
+      "state": {
+        "fingerprint": "10f90b597f256d8c",
+        "label": "December 19, 2026",
+        "length": 21639
+      }
+    },
+    "monitor-rb-druid-restoration": {
+      "name": "RankedBoost – Druid Restoration guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/druid/restoration/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "6e716f2558ffada6",
+      "state": {
+        "fingerprint": "6e716f2558ffada6",
+        "label": "December 19, 2026",
+        "length": 19036
+      }
+    },
+    "monitor-rb-hunter-beast-mastery": {
+      "name": "RankedBoost – Hunter Beast Mastery guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/hunter/beast-mastery/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "0abfcc96507700d4",
+      "state": {
+        "fingerprint": "0abfcc96507700d4",
+        "label": "December 19, 2026",
+        "length": 19963
+      }
+    },
+    "monitor-rb-hunter-marksmanship": {
+      "name": "RankedBoost – Hunter Marksmanship guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/hunter/marksmanship/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "35de81311c32d3db",
+      "state": {
+        "fingerprint": "35de81311c32d3db",
+        "label": "December 19, 2026",
+        "length": 19862
+      }
+    },
+    "monitor-rb-hunter-survival": {
+      "name": "RankedBoost – Hunter Survival guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/hunter/survival/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "2a14d65552838dba",
+      "state": {
+        "fingerprint": "2a14d65552838dba",
+        "label": "December 19, 2026",
+        "length": 20188
+      }
+    },
+    "monitor-rb-mage-arcane": {
+      "name": "RankedBoost – Mage Arcane guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/mage/arcane/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "ccb27bb1a3fbf07c",
+      "state": {
+        "fingerprint": "ccb27bb1a3fbf07c",
+        "label": "December 19, 2026",
+        "length": 18821
+      }
+    },
+    "monitor-rb-mage-fire": {
+      "name": "RankedBoost – Mage Fire guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/mage/fire/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "ea6303008a54e65e",
+      "state": {
+        "fingerprint": "ea6303008a54e65e",
+        "label": "December 19, 2026",
+        "length": 19053
+      }
+    },
+    "monitor-rb-mage-frost": {
+      "name": "RankedBoost – Mage Frost guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/mage/frost/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "8beb1c5a56528182",
+      "state": {
+        "fingerprint": "8beb1c5a56528182",
+        "label": "December 19, 2026",
+        "length": 19151
+      }
+    },
+    "monitor-rb-paladin-holy": {
+      "name": "RankedBoost – Paladin Holy guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/paladin/holy/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "d2416dca9e94d62c",
+      "state": {
+        "fingerprint": "d2416dca9e94d62c",
+        "label": "December 19, 2026",
+        "length": 18919
+      }
+    },
+    "monitor-rb-paladin-protection": {
+      "name": "RankedBoost – Paladin Protection guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/paladin/protection/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "6357738df322ab3a",
+      "state": {
+        "fingerprint": "6357738df322ab3a",
+        "label": "December 19, 2026",
+        "length": 18867
+      }
+    },
+    "monitor-rb-paladin-retribution": {
+      "name": "RankedBoost – Paladin Retribution guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/paladin/retribution/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "7b770fe6bcb8dc07",
+      "state": {
+        "fingerprint": "7b770fe6bcb8dc07",
+        "label": "December 19, 2026",
+        "length": 19187
+      }
+    },
+    "monitor-rb-priest-discipline": {
+      "name": "RankedBoost – Priest Discipline guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/priest/discipline/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "147772022b1b76a6",
+      "state": {
+        "fingerprint": "147772022b1b76a6",
+        "label": "December 19, 2026",
+        "length": 19251
+      }
+    },
+    "monitor-rb-priest-holy": {
+      "name": "RankedBoost – Priest Holy guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/priest/holy/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "8668bdb19fbb3f5f",
+      "state": {
+        "fingerprint": "8668bdb19fbb3f5f",
+        "label": "December 19, 2026",
+        "length": 18853
+      }
+    },
+    "monitor-rb-priest-shadow": {
+      "name": "RankedBoost – Priest Shadow guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/priest/shadow/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "87e993ec6abae55d",
+      "state": {
+        "fingerprint": "87e993ec6abae55d",
+        "label": "December 19, 2026",
+        "length": 19561
+      }
+    },
+    "monitor-rb-rogue-assassination": {
+      "name": "RankedBoost – Rogue Assassination guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/rogue/assassination/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "5f1a08729739c3fb",
+      "state": {
+        "fingerprint": "5f1a08729739c3fb",
+        "label": "December 19, 2026",
+        "length": 19587
+      }
+    },
+    "monitor-rb-rogue-combat": {
+      "name": "RankedBoost – Rogue Combat guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/rogue/combat/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "2661a4d65a7d9df9",
+      "state": {
+        "fingerprint": "2661a4d65a7d9df9",
+        "label": "December 19, 2026",
+        "length": 19307
+      }
+    },
+    "monitor-rb-rogue-subtlety": {
+      "name": "RankedBoost – Rogue Subtlety guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/rogue/subtlety/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "a91e8169d261530b",
+      "state": {
+        "fingerprint": "a91e8169d261530b",
+        "label": "December 19, 2026",
+        "length": 19573
+      }
+    },
+    "monitor-rb-shaman-elemental": {
+      "name": "RankedBoost – Shaman Elemental guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/shaman/elemental/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "0ec3f5f0aeb113a5",
+      "state": {
+        "fingerprint": "0ec3f5f0aeb113a5",
+        "label": "December 19, 2026",
+        "length": 20053
+      }
+    },
+    "monitor-rb-shaman-enhancement": {
+      "name": "RankedBoost – Shaman Enhancement guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/shaman/enhancement/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "1b7a5d39c290795b",
+      "state": {
+        "fingerprint": "1b7a5d39c290795b",
+        "label": "December 19, 2026",
+        "length": 21010
+      }
+    },
+    "monitor-rb-shaman-restoration": {
+      "name": "RankedBoost – Shaman Restoration guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/shaman/restoration/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "2d72ade00ff65803",
+      "state": {
+        "fingerprint": "2d72ade00ff65803",
+        "label": "December 19, 2026",
+        "length": 20245
+      }
+    },
+    "monitor-rb-warlock-affliction": {
+      "name": "RankedBoost – Warlock Affliction guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/warlock/affliction/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "986d38b9eb5c32a9",
+      "state": {
+        "fingerprint": "986d38b9eb5c32a9",
+        "label": "December 19, 2026",
+        "length": 19391
+      }
+    },
+    "monitor-rb-warlock-demonology": {
+      "name": "RankedBoost – Warlock Demonology guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/warlock/demonology/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "a0c03d3f085baa54",
+      "state": {
+        "fingerprint": "a0c03d3f085baa54",
+        "label": "December 19, 2026",
+        "length": 19363
+      }
+    },
+    "monitor-rb-warlock-destruction": {
+      "name": "RankedBoost – Warlock Destruction guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/warlock/destruction/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "6265b35779c563cc",
+      "state": {
+        "fingerprint": "6265b35779c563cc",
+        "label": "December 19, 2026",
+        "length": 19401
+      }
+    },
+    "monitor-rb-warrior-arms": {
+      "name": "RankedBoost – Warrior Arms guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/warrior/arms/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "10986d342368224b",
+      "state": {
+        "fingerprint": "10986d342368224b",
+        "label": "December 19, 2026",
+        "length": 19762
+      }
+    },
+    "monitor-rb-warrior-fury": {
+      "name": "RankedBoost – Warrior Fury guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/warrior/fury/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "8efb7b6933f4db6c",
+      "state": {
+        "fingerprint": "8efb7b6933f4db6c",
+        "label": "December 19, 2026",
+        "length": 19661
+      }
+    },
+    "monitor-rb-warrior-protection": {
+      "name": "RankedBoost – Warrior Protection guide",
+      "tier": "community-guide",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/class/warrior/protection/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated December 19, 2026 (baseline recorded)",
+      "fingerprint": "77087729432f5b18",
+      "state": {
+        "fingerprint": "77087729432f5b18",
+        "label": "December 19, 2026",
+        "length": 19633
+      }
+    },
+    "monitor-cc-consumables": {
+      "name": "ConquestCapped – raid consumables",
+      "tier": "community-guide",
+      "url": "https://conquestcapped.com/guides/wow-forever/raid-consumables/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 403,
+      "note": "Site refused the automated check (HTTP 403); check manually.",
+      "fingerprint": null,
+      "state": null
+    },
+    "monitor-cc-warrior-arms": {
+      "name": "ConquestCapped – Arms Warrior rotation",
+      "tier": "community-guide",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-arms-warrior-rotation/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 27 Dec 2026 (baseline recorded)",
+      "fingerprint": "7d00e4eb0a3870a2",
+      "state": {
+        "fingerprint": "7d00e4eb0a3870a2",
+        "label": "27 Dec 2026",
+        "length": 17915
+      }
+    },
+    "monitor-cc-warrior-fury": {
+      "name": "ConquestCapped – Fury Warrior rotation",
+      "tier": "community-guide",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-fury-warrior-guide/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 18 Dec 2026 (baseline recorded)",
+      "fingerprint": "1b28b8ce7e861544",
+      "state": {
+        "fingerprint": "1b28b8ce7e861544",
+        "label": "18 Dec 2026",
+        "length": 18159
+      }
+    },
+    "monitor-cc-warrior-protection": {
+      "name": "ConquestCapped – Protection Warrior rotation",
+      "tier": "community-guide",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-protection-warrior-guide/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 01 Dec 2026 (baseline recorded)",
+      "fingerprint": "205c31544aa68d80",
+      "state": {
+        "fingerprint": "205c31544aa68d80",
+        "label": "01 Dec 2026",
+        "length": 18047
+      }
+    },
+    "monitor-cc-paladin-holy": {
+      "name": "ConquestCapped – Holy Paladin rotation",
+      "tier": "community-guide",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-holy-paladin-guide/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 16 Dec 2026 (baseline recorded)",
+      "fingerprint": "9ecf4aa3f608921e",
+      "state": {
+        "fingerprint": "9ecf4aa3f608921e",
+        "label": "16 Dec 2026",
+        "length": 19019
+      }
+    },
+    "monitor-cc-paladin-protection": {
+      "name": "ConquestCapped – Protection Paladin rotation",
+      "tier": "community-guide",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-protection-paladin-guide/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 06 Dec 2026 (baseline recorded)",
+      "fingerprint": "7fea82b8162ae593",
+      "state": {
+        "fingerprint": "7fea82b8162ae593",
+        "label": "06 Dec 2026",
+        "length": 18679
+      }
+    },
+    "monitor-cc-paladin-retribution": {
+      "name": "ConquestCapped – Retribution Paladin rotation",
+      "tier": "community-guide",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-retribution-paladin-guide/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 01 Dec 2026 (baseline recorded)",
+      "fingerprint": "d1321dd9e53f22fb",
+      "state": {
+        "fingerprint": "d1321dd9e53f22fb",
+        "label": "01 Dec 2026",
+        "length": 18191
+      }
+    },
+    "monitor-cc-hunter-beast-mastery": {
+      "name": "ConquestCapped – Beast Mastery Hunter rotation",
+      "tier": "community-guide",
+      "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-beast-mastery-hunter-guide/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated 28 Dec 2026 (baseline recorded)",
+      "fingerprint": "f0173d2009b93252",
+      "state": {
+        "fingerprint": "f0173d2009b93252",
+        "label": "28 Dec 2026",
+        "length": 18167
+      }
+    },
+    "monitor-gamingcy-preraid": {
+      "name": "Gamingcy – WoW Forever pre-raid BiS",
+      "tier": "community-guide",
+      "url": "https://gamingcy.com/blog/wow-forever-pre-raid-bis",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 26, 2026 (baseline recorded)",
+      "fingerprint": "b3e52df591ba7af3",
+      "state": {
+        "fingerprint": "b3e52df591ba7af3",
+        "label": "Dec 26, 2026",
+        "length": 70836
+      }
+    },
+    "monitor-skycoach-p1": {
+      "name": "Skycoach – WoW Forever Phase 1 BiS",
+      "tier": "community-guide",
+      "url": "https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "3375d9e3725d9ec3",
+      "state": {
+        "fingerprint": "3375d9e3725d9ec3",
+        "label": null,
+        "length": 67
+      }
+    },
+    "monitor-epiccarry-bis": {
+      "name": "EpicCarry – WoW Forever BiS list",
+      "tier": "community-guide",
+      "url": "https://epiccarry.com/blogs/wow-forever-bis-list/",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 403,
+      "note": "Site refused the automated check (HTTP 403); check manually.",
+      "fingerprint": null,
+      "state": null
+    },
+    "monitor-kv-warrior-arms": {
+      "name": "Kovarel – warrior/arms Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/warrior/arms",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "cb520f519cac1522",
+      "state": {
+        "fingerprint": "cb520f519cac1522",
+        "label": "Dec 28, 2026",
+        "length": 27888
+      }
+    },
+    "monitor-kv-warrior-fury": {
+      "name": "Kovarel – warrior/fury Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/warrior/fury",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "5e961dc4d024727a",
+      "state": {
+        "fingerprint": "5e961dc4d024727a",
+        "label": "Dec 28, 2026",
+        "length": 30251
+      }
+    },
+    "monitor-kv-warrior-protection": {
+      "name": "Kovarel – warrior/protection Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/warrior/protection",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "4e50a0b9b432a0cd",
+      "state": {
+        "fingerprint": "4e50a0b9b432a0cd",
+        "label": "Dec 28, 2026",
+        "length": 30256
+      }
+    },
+    "monitor-kv-paladin-holy": {
+      "name": "Kovarel – paladin/holy Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/paladin/holy",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "72d20032f42f7d27",
+      "state": {
+        "fingerprint": "72d20032f42f7d27",
+        "label": "Dec 28, 2026",
+        "length": 27216
+      }
+    },
+    "monitor-kv-paladin-protection": {
+      "name": "Kovarel – paladin/protection Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/paladin/protection",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "da6327181c8bcc07",
+      "state": {
+        "fingerprint": "da6327181c8bcc07",
+        "label": "Dec 28, 2026",
+        "length": 29629
+      }
+    },
+    "monitor-kv-paladin-retribution": {
+      "name": "Kovarel – paladin/retribution Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/paladin/retribution",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "cfbe62a312a1b8f3",
+      "state": {
+        "fingerprint": "cfbe62a312a1b8f3",
+        "label": "Dec 28, 2026",
+        "length": 26287
+      }
+    },
+    "monitor-kv-hunter-beast-mastery": {
+      "name": "Kovarel – hunter/beast-mastery Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/hunter/beast-mastery",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "2ab317a52d6ec690",
+      "state": {
+        "fingerprint": "2ab317a52d6ec690",
+        "label": "Dec 28, 2026",
+        "length": 29317
+      }
+    },
+    "monitor-kv-hunter-marksmanship": {
+      "name": "Kovarel – hunter/marksmanship Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/hunter/marksmanship",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "bee4caeb08bb8cf6",
+      "state": {
+        "fingerprint": "bee4caeb08bb8cf6",
+        "label": "Dec 28, 2026",
+        "length": 29262
+      }
+    },
+    "monitor-kv-hunter-survival": {
+      "name": "Kovarel – hunter/survival Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/hunter/survival",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "178b5c095a39aa82",
+      "state": {
+        "fingerprint": "178b5c095a39aa82",
+        "label": "Dec 28, 2026",
+        "length": 31021
+      }
+    },
+    "monitor-kv-rogue-assassination": {
+      "name": "Kovarel – rogue/assassination Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/rogue/assassination",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "0b81c36e8631feed",
+      "state": {
+        "fingerprint": "0b81c36e8631feed",
+        "label": "Dec 28, 2026",
+        "length": 30420
+      }
+    },
+    "monitor-kv-rogue-combat": {
+      "name": "Kovarel – rogue/combat Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/rogue/combat",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "1482a68bd4186e99",
+      "state": {
+        "fingerprint": "1482a68bd4186e99",
+        "label": "Dec 28, 2026",
+        "length": 30205
+      }
+    },
+    "monitor-kv-rogue-subtlety": {
+      "name": "Kovarel – rogue/subtlety Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/rogue/subtlety",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "717d2a78a9ce4f34",
+      "state": {
+        "fingerprint": "717d2a78a9ce4f34",
+        "label": "Dec 28, 2026",
+        "length": 31861
+      }
+    },
+    "monitor-kv-priest-discipline": {
+      "name": "Kovarel – priest/discipline Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/priest/discipline",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "0082b8305763ed72",
+      "state": {
+        "fingerprint": "0082b8305763ed72",
+        "label": "Dec 28, 2026",
+        "length": 26314
+      }
+    },
+    "monitor-kv-priest-holy": {
+      "name": "Kovarel – priest/holy Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/priest/holy",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "eaa4ad31b38e840d",
+      "state": {
+        "fingerprint": "eaa4ad31b38e840d",
+        "label": "Dec 28, 2026",
+        "length": 26055
+      }
+    },
+    "monitor-kv-priest-shadow": {
+      "name": "Kovarel – priest/shadow Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/priest/shadow",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "168e428428a669e9",
+      "state": {
+        "fingerprint": "168e428428a669e9",
+        "label": "Dec 28, 2026",
+        "length": 28277
+      }
+    },
+    "monitor-kv-shaman-elemental": {
+      "name": "Kovarel – shaman/elemental Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/shaman/elemental",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "babf40a8d114577f",
+      "state": {
+        "fingerprint": "babf40a8d114577f",
+        "label": "Dec 28, 2026",
+        "length": 27735
+      }
+    },
+    "monitor-kv-shaman-enhancement": {
+      "name": "Kovarel – shaman/enhancement Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/shaman/enhancement",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "20e187f5ce7b75de",
+      "state": {
+        "fingerprint": "20e187f5ce7b75de",
+        "label": "Dec 28, 2026",
+        "length": 29141
+      }
+    },
+    "monitor-kv-shaman-restoration": {
+      "name": "Kovarel – shaman/restoration Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/shaman/restoration",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "986c11d37697fa8d",
+      "state": {
+        "fingerprint": "986c11d37697fa8d",
+        "label": "Dec 28, 2026",
+        "length": 25057
+      }
+    },
+    "monitor-kv-mage-arcane": {
+      "name": "Kovarel – mage/arcane Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/mage/arcane",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "73b9f5ee193f095d",
+      "state": {
+        "fingerprint": "73b9f5ee193f095d",
+        "label": "Dec 28, 2026",
+        "length": 28820
+      }
+    },
+    "monitor-kv-mage-fire": {
+      "name": "Kovarel – mage/fire Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/mage/fire",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "page says last updated Dec 28, 2026 (baseline recorded)",
+      "fingerprint": "06e28cb7d369e543",
+      "state": {
+        "fingerprint": "06e28cb7d369e543",
+        "label": "Dec 28, 2026",
+        "length": 28539
+      }
+    },
+    "monitor-kv-mage-frost": {
+      "name": "Kovarel – mage/frost Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/mage/frost",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 429,
+      "note": "Site refused the automated check (HTTP 429); check manually.",
+      "fingerprint": null,
+      "state": null
+    },
+    "monitor-kv-warlock-affliction": {
+      "name": "Kovarel – warlock/affliction Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/warlock/affliction",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 429,
+      "note": "Site refused the automated check (HTTP 429); check manually.",
+      "fingerprint": null,
+      "state": null
+    },
+    "monitor-kv-warlock-destruction": {
+      "name": "Kovarel – warlock/destruction Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/warlock/destruction",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 429,
+      "note": "Site refused the automated check (HTTP 429); check manually.",
+      "fingerprint": null,
+      "state": null
+    },
+    "monitor-kv-druid-balance": {
+      "name": "Kovarel – druid/balance Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/druid/balance",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 429,
+      "note": "Site refused the automated check (HTTP 429); check manually.",
+      "fingerprint": null,
+      "state": null
+    },
+    "monitor-kv-druid-feral": {
+      "name": "Kovarel – druid/feral Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/druid/feral-cat",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 429,
+      "note": "Site refused the automated check (HTTP 429); check manually.",
+      "fingerprint": null,
+      "state": null
+    },
+    "monitor-kv-druid-restoration": {
+      "name": "Kovarel – druid/restoration Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/druid/restoration",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 429,
+      "note": "Site refused the automated check (HTTP 429); check manually.",
+      "fingerprint": null,
+      "state": null
+    },
+    "monitor-kv-warlock-demonology": {
+      "name": "Kovarel – warlock/demonology Phase 1 BiS",
+      "tier": "community-data",
+      "url": "https://kovarel.com/wow-forever/bis/warlock/demonology",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": null,
+      "ok": false,
+      "httpStatus": 429,
+      "note": "Site refused the automated check (HTTP 429); check manually.",
+      "fingerprint": null,
+      "state": null
+    },
+    "monitor-wp-alchemy": {
+      "name": "WoW-Professions – alchemy guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/alchemy-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "33d569f0835b39f1",
+      "state": {
+        "fingerprint": "33d569f0835b39f1",
+        "label": null,
+        "length": 11221
+      }
+    },
+    "monitor-wp-blacksmithing": {
+      "name": "WoW-Professions – blacksmithing guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "a1be4a3afbf628fe",
+      "state": {
+        "fingerprint": "a1be4a3afbf628fe",
+        "label": null,
+        "length": 17084
+      }
+    },
+    "monitor-wp-enchanting": {
+      "name": "WoW-Professions – enchanting guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/enchanting-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "d670fb9582b20ebc",
+      "state": {
+        "fingerprint": "d670fb9582b20ebc",
+        "label": null,
+        "length": 14702
+      }
+    },
+    "monitor-wp-engineering": {
+      "name": "WoW-Professions – engineering guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/engineering-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "447868cc5575bae1",
+      "state": {
+        "fingerprint": "447868cc5575bae1",
+        "label": null,
+        "length": 10647
+      }
+    },
+    "monitor-wp-leatherworking": {
+      "name": "WoW-Professions – leatherworking guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/leatherworking-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "66c8ad3e5a3ea9c7",
+      "state": {
+        "fingerprint": "66c8ad3e5a3ea9c7",
+        "label": null,
+        "length": 14744
+      }
+    },
+    "monitor-wp-tailoring": {
+      "name": "WoW-Professions – tailoring guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/tailoring-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "256f72ca9c51592c",
+      "state": {
+        "fingerprint": "256f72ca9c51592c",
+        "label": null,
+        "length": 13705
+      }
+    },
+    "monitor-wp-first-aid": {
+      "name": "WoW-Professions – first-aid guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/first-aid-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "8462278a328017c8",
+      "state": {
+        "fingerprint": "8462278a328017c8",
+        "label": null,
+        "length": 9811
+      }
+    },
+    "monitor-wp-cooking": {
+      "name": "WoW-Professions – cooking guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/cooking-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "6ed885bf3e96d70a",
+      "state": {
+        "fingerprint": "6ed885bf3e96d70a",
+        "label": null,
+        "length": 9542
+      }
+    },
+    "monitor-wp-mining": {
+      "name": "WoW-Professions – mining guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/mining-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "1cfe04e44dc3e5f7",
+      "state": {
+        "fingerprint": "1cfe04e44dc3e5f7",
+        "label": null,
+        "length": 17076
+      }
+    },
+    "monitor-wp-herbalism": {
+      "name": "WoW-Professions – herbalism guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/herbalism-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "8d5693c27fe3bcf5",
+      "state": {
+        "fingerprint": "8d5693c27fe3bcf5",
+        "label": null,
+        "length": 9176
+      }
+    },
+    "monitor-wp-skinning": {
+      "name": "WoW-Professions – skinning guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/skinning-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "8172e8c13e05ef0d",
+      "state": {
+        "fingerprint": "8172e8c13e05ef0d",
+        "label": null,
+        "length": 7690
+      }
+    },
+    "monitor-wp-fishing": {
+      "name": "WoW-Professions – fishing guide",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/fishing-leveling-guide",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "401ce164e3927bf7",
+      "state": {
+        "fingerprint": "401ce164e3927bf7",
+        "label": null,
+        "length": 7191
+      }
+    },
+    "monitor-wp-farm-light-leather": {
+      "name": "WoW-Professions – Light Leather farming",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/light-leather-farming",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "4813a9120e49d265",
+      "state": {
+        "fingerprint": "4813a9120e49d265",
+        "label": null,
+        "length": 1593
+      }
+    },
+    "monitor-wp-farm-medium-leather": {
+      "name": "WoW-Professions – Medium Leather farming",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/medium-leather-farming",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "170bf9e1538e495c",
+      "state": {
+        "fingerprint": "170bf9e1538e495c",
+        "label": null,
+        "length": 2470
+      }
+    },
+    "monitor-wp-farm-heavy-leather": {
+      "name": "WoW-Professions – Heavy Leather farming",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/heavy-leather-farming",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "d67fec27c40c9359",
+      "state": {
+        "fingerprint": "d67fec27c40c9359",
+        "label": null,
+        "length": 1935
+      }
+    },
+    "monitor-wp-farm-thick-leather": {
+      "name": "WoW-Professions – Thick Leather farming",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/thick-leather-farming",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "c973c5b29df55e87",
+      "state": {
+        "fingerprint": "c973c5b29df55e87",
+        "label": null,
+        "length": 1604
+      }
+    },
+    "monitor-wp-farm-rugged-leather": {
+      "name": "WoW-Professions – Rugged Leather farming",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/rugged-leather-farming",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "dec251552a9aeab5",
+      "state": {
+        "fingerprint": "dec251552a9aeab5",
+        "label": null,
+        "length": 1938
+      }
+    },
+    "monitor-wp-farm-wool-cloth": {
+      "name": "WoW-Professions – Wool Cloth farming",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/wool-cloth-farming",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "f61cb48417b38a91",
+      "state": {
+        "fingerprint": "f61cb48417b38a91",
+        "label": null,
+        "length": 6640
+      }
+    },
+    "monitor-wp-farm-silk-cloth": {
+      "name": "WoW-Professions – Silk Cloth farming",
+      "tier": "community-guide",
+      "url": "https://www.wow-professions.com/forever/silk-cloth-farming",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "7694bd23468703c4",
+      "state": {
+        "fingerprint": "7694bd23468703c4",
+        "label": null,
+        "length": 4313
+      }
+    },
+    "monitor-method-mage-arcane": {
+      "name": "Method – mage/arcane rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/arcane-mage/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "3fa1fdaaeec88e84",
+      "state": {
+        "fingerprint": "3fa1fdaaeec88e84",
+        "label": null,
+        "length": 3392
+      }
+    },
+    "monitor-method-mage-fire": {
+      "name": "Method – mage/fire rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/fire-mage/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "7243250e273843a0",
+      "state": {
+        "fingerprint": "7243250e273843a0",
+        "label": null,
+        "length": 3672
+      }
+    },
+    "monitor-method-mage-frost": {
+      "name": "Method – mage/frost rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/frost-mage/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "4784126aa976d838",
+      "state": {
+        "fingerprint": "4784126aa976d838",
+        "label": null,
+        "length": 4245
+      }
+    },
+    "monitor-method-warlock-affliction": {
+      "name": "Method – warlock/affliction rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/affliction-warlock/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "caa223f7679e74c6",
+      "state": {
+        "fingerprint": "caa223f7679e74c6",
+        "label": null,
+        "length": 2032
+      }
+    },
+    "monitor-method-warlock-demonology": {
+      "name": "Method – warlock/demonology rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/demonology-warlock/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "5b35421099835dae",
+      "state": {
+        "fingerprint": "5b35421099835dae",
+        "label": null,
+        "length": 2576
+      }
+    },
+    "monitor-method-priest-shadow": {
+      "name": "Method – priest/shadow rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/shadow-priest/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "c885a561d79218ca",
+      "state": {
+        "fingerprint": "c885a561d79218ca",
+        "label": null,
+        "length": 2187
+      }
+    },
+    "monitor-method-shaman-elemental": {
+      "name": "Method – shaman/elemental rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/elemental-shaman/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "12c29a24fc86e548",
+      "state": {
+        "fingerprint": "12c29a24fc86e548",
+        "label": null,
+        "length": 1523
+      }
+    },
+    "monitor-method-rogue-assassination": {
+      "name": "Method – rogue/assassination rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/assassination-rogue/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "3dc0e75e6f4b0966",
+      "state": {
+        "fingerprint": "3dc0e75e6f4b0966",
+        "label": null,
+        "length": 3389
+      }
+    },
+    "monitor-method-rogue-combat": {
+      "name": "Method – rogue/combat rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/combat-rogue/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "ed21d69a275bd48f",
+      "state": {
+        "fingerprint": "ed21d69a275bd48f",
+        "label": null,
+        "length": 3480
+      }
+    },
+    "monitor-method-rogue-subtlety": {
+      "name": "Method – rogue/subtlety rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/subtlety-rogue/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "076ecb2be68ed73d",
+      "state": {
+        "fingerprint": "076ecb2be68ed73d",
+        "label": null,
+        "length": 3779
+      }
+    },
+    "monitor-method-hunter-marksmanship": {
+      "name": "Method – hunter/marksmanship rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/marksmanship-hunter/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "31527fa619054dc0",
+      "state": {
+        "fingerprint": "31527fa619054dc0",
+        "label": null,
+        "length": 3138
+      }
+    },
+    "monitor-method-hunter-survival": {
+      "name": "Method – hunter/survival rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/survival-hunter/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "ad1d5346e3330c65",
+      "state": {
+        "fingerprint": "ad1d5346e3330c65",
+        "label": null,
+        "length": 3880
+      }
+    },
+    "monitor-method-druid-balance": {
+      "name": "Method – druid/balance rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/balance-druid/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "b92c32d7c2d94731",
+      "state": {
+        "fingerprint": "b92c32d7c2d94731",
+        "label": null,
+        "length": 2405
+      }
+    },
+    "monitor-method-druid-feral": {
+      "name": "Method – druid/feral rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/feral-dps-druid/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "252d7c7fac803d63",
+      "state": {
+        "fingerprint": "252d7c7fac803d63",
+        "label": null,
+        "length": 2353
+      }
+    },
+    "monitor-method-druid-restoration": {
+      "name": "Method – druid/restoration rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/restoration-druid/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "c57b2c9c57a2460f",
+      "state": {
+        "fingerprint": "c57b2c9c57a2460f",
+        "label": null,
+        "length": 4127
+      }
+    },
+    "monitor-method-shaman-enhancement": {
+      "name": "Method – shaman/enhancement rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/enhancement-shaman/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "fab8d6d22276b3ba",
+      "state": {
+        "fingerprint": "fab8d6d22276b3ba",
+        "label": null,
+        "length": 1154
+      }
+    },
+    "monitor-method-warlock-destruction": {
+      "name": "Method – warlock/destruction rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/destruction-warlock/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "51653a2d69a1cdb3",
+      "state": {
+        "fingerprint": "51653a2d69a1cdb3",
+        "label": null,
+        "length": 2633
+      }
+    },
+    "monitor-method-priest-holy": {
+      "name": "Method – priest/holy rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/holy-priest/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "537eea108bcf7a1f",
+      "state": {
+        "fingerprint": "537eea108bcf7a1f",
+        "label": null,
+        "length": 4175
+      }
+    },
+    "monitor-method-shaman-restoration": {
+      "name": "Method – shaman/restoration rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/restoration-shaman/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "f2d4348e9b17ac47",
+      "state": {
+        "fingerprint": "f2d4348e9b17ac47",
+        "label": null,
+        "length": 1908
+      }
+    },
+    "monitor-method-priest-discipline": {
+      "name": "Method – priest/discipline rotation",
+      "tier": "community-guide",
+      "url": "https://www.method.gg/wow-forever/class-guides/discipline-priest/rotation-and-playstyle",
+      "lastChecked": "2026-12-29T10:11:40.862Z",
+      "lastChanged": null,
+      "lastOk": "2026-12-29T10:11:40.862Z",
+      "ok": true,
+      "httpStatus": 200,
+      "note": "no 'last updated' label found (baseline recorded)",
+      "fingerprint": "211b5d99ee96d377",
+      "state": {
+        "fingerprint": "211b5d99ee96d377",
+        "label": null,
+        "length": 5371
+      }
+    }
+  },
+  "runs": [
+    {
+      "at": "2026-12-29T10:11:40.862Z",
+      "sourcesChecked": 121,
+      "sourcesOk": 109,
+      "changes": 4,
+      "sectionsChanged": [
+        "updates"
+      ],
+      "failed": [
+        "wago-forever-client-data",
+        "monitor-icyveins-professions",
+        "monitor-warcrafttavern-forever",
+        "monitor-cc-consumables",
+        "monitor-epiccarry-bis",
+        "monitor-kv-mage-frost",
+        "monitor-kv-warlock-affliction",
+        "monitor-kv-warlock-destruction",
+        "monitor-kv-druid-balance",
+        "monitor-kv-druid-feral",
+        "monitor-kv-druid-restoration",
+        "monitor-kv-warlock-demonology"
+      ]
+    }
+  ]
 }

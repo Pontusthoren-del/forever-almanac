@@ -1,0 +1,3474 @@
+{
+  "title": "Forever_blacksmithing_plans",
+  "revid": 7012854,
+  "fetched": "2026-12-29",
+  "license": "CC BY-SA 4.0",
+  "url": "https://warcraft.wiki.gg/wiki/Forever_blacksmithing_plans",
+  "rows": [
+    {
+      "name": "Copper Rod",
+      "skill": 1,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Rough Copper Vest",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Rough Sharpening Stone",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Rough Weightstone",
+      "skill": 15,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Copper Chain Pants",
+      "skill": 15,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Copper Mace",
+      "skill": 15,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Copper Bracers",
+      "skill": 20,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sharpening Wheel",
+      "skill": 20,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Copper Axe",
+      "skill": 20,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Copper Chain Boots",
+      "skill": 20,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Rough Grinding Stone",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Copper Claymore",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Copper Dagger",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Copper Shortsword",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Copper Battle Axe",
+      "skill": 30,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Copper Chain Belt",
+      "skill": 30,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Copper Chain Vest",
+      "skill": 30,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Gemmed Copper Boots",
+      "skill": 35,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Glowing Copper Boots",
+      "skill": 35,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Strange Copper Boots",
+      "skill": 35,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gemmed Copper Gauntlets",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runed Copper Gauntlets",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Runed Copper Pants",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Coarse Sharpening Stone",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Coarse Weightstone",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Copper Maul",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Acolyte's Chain Belt",
+      "skill": 45,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Crusader's Chain Belt",
+      "skill": 45,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Guard's Chain Belt",
+      "skill": 45,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Protector's Chain Belt",
+      "skill": 45,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runed Copper Belt",
+      "skill": 45,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Thick War Axe",
+      "skill": 45,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Veteran's Chain Belt",
+      "skill": 45,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Coarse Grinding Stone",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Skyforged Chain",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Skyforged Wristguards",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Skyforged Chain",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Skyforged Wristguards",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Rough Copper Chain Boots",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Azure Skyforged Gauntlets",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Skyforged Greaves",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Skyforged Gauntlets",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Skyforged Greaves",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Skyforged Chainmail",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Skyforged Legguards",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Skyforged Chainmail",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Skyforged Legguards",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runed Copper Bracers",
+      "skill": 65,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Rough Bronze Boots",
+      "skill": 70,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Copper Broadsword",
+      "skill": 70,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Silver Skeleton Key",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Silver Rod",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Guard's Chain Shirt",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Runed Copper Breastplate",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Acolyte's Gloves",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Big Bronze Knife",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Brass Knuckles",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Crusader's Gloves",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Guard's Gloves",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Protector's Gloves",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Veteran's Gloves",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Rough Bronze Cuirass",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Rough Bronze Leggings",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Acolyte's Chain Shirt",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Crusader's Chain Shirt",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Protector's Chain Shirt",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Veteran's Chain Shirt",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Acolyte's Boots",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bronze Mace",
+      "skill": 85,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Crusader's Boots",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Guard's Boots",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pearl-handled Dagger",
+      "skill": 85,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Protector's Boots",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Rough Bronze Shoulders",
+      "skill": 85,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Veteran's Boots",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bronze Axe",
+      "skill": 90,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Acolyte's Silvered Chain Helm",
+      "skill": 95,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Bronze Dory",
+      "skill": 95,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Bronze Shortsword",
+      "skill": 95,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Crusader's Silvered Chain Helm",
+      "skill": 95,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Guard's Silvered Chain Helm",
+      "skill": 95,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Patterned Bronze Bracers",
+      "skill": 95,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Protector's Silvered Chain Helm",
+      "skill": 95,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Veteran's Silvered Chain Helm",
+      "skill": 95,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Acolyte's Chain Leggings",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Crusader's Chain Leggings",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Guard's Chain Leggings",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Protector's Chain Leggings",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Veteran's Chain Leggings",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Blackfathom Sharpening Stone",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Heavy Sharpening Stone",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Weightstone",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Grinding Stone",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Ironforge Breastplate",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Sterling Silver Boots",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Bronze Warhammer",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Bronze Greatsword",
+      "skill": 105,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Bronze Mace",
+      "skill": 105,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Silvered Bronze Boots",
+      "skill": 105,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Sterling Silver Gauntlet",
+      "skill": 105,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Sterling Silver Leggings",
+      "skill": 105,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Cracked Blacksmith Hammer",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Acolyte's Silvered Chain Shirt",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bronze Battle Axe",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Crusader's Silvered Chain Shirt",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Guard's Silvered Chain Shirt",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Protector's Silvered Chain Shirt",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Silvered Bronze Gauntlets",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Sterling Silver Shoulders",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Veteran's Silvered Chain Shirt",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shining Silver Breastplate",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Iron Buckle",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Golden Skeleton Key",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Golden Rod",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Deadly Bronze Poniard",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Silvered Bronze Shoulders",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Acolyte's Silvered Chain Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Crusader's Silvered Chain Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Guard's Silvered Chain Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Protector's Silvered Chain Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Sterling Silver Breastplate",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Veteran's Silvered Chain Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Acolyte's Chain Helm",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Crusader's Chain Helm",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Guard's Chain Helm",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Protector's Chain Helm",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Veteran's Chain Helm",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Silvered Bronze Breastplate",
+      "skill": 130,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Green Iron Leggings",
+      "skill": 130,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Iron Fists",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Anvil",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Iridescent Hammer",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Green Iron Bracers",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Green Iron Boots",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mighty Iron Hammer",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Green Iron Helm",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Hard Gold Cuirass",
+      "skill": 145,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Mantle of the Second War",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justicar's Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Officer's Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Prefect's Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Sentinel's Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Warder's Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Green Iron Gauntlets",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Iron Shield Spike",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hard Gold Boots",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Silvered Bronze Leggings",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Solid Iron Maul",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Glinting Steel Dagger",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Green Iron Hauberk",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Barbaric Iron Breastplate",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Barbaric Iron Shoulders",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Green Iron Shoulders",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hardened Iron Shortsword",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Golden Scale Bracers",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Hard Gold Bracers",
+      "skill": 160,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Steel Spear",
+      "skill": 160,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Iron Counterweight",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hard Gold Leggings",
+      "skill": 165,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Iron Morningstar",
+      "skill": 165,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Golden Iron Destroyer",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Golden Scale Leggings",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Golden Scale Leggings",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hard Gold Coif",
+      "skill": 170,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Shifting Silver Breastplate",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Solid Grinding Stone",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Solid Sharpening Stone",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Solid Weightstone",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Truesilver Skeleton Key",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Barbaric Iron Helm",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Golden Scale Shoulders",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Jade Serpentblade",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Truesilver Rod",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Skyforged Helm",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Skyforged Pauldrons",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Skyforged Helm",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Skyforged Pauldrons",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Golden Scale Shoulders",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hard Gold Gauntlet",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Hard Gold Pauldrons",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Justicar's Gauntlet",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Officer's Gauntlet",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Prefect's Gauntlet",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sentinel's Gauntlet",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Steel Breastplate",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Warder's Gauntlet",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Barbaric Iron Boots",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Moonsteel Broadsword",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Heavy Mithril Gauntlet",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Mithril Shoulder",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Mithril Shortsword",
+      "skill": 180,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Moonsteel Broadsword",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Barbaric Iron Gloves",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Massive Iron Axe",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Polished Steel Boots",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mithril Plate Pants",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Mithril Axe",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Edge of Winter",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Golden Scale Coif",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Searing Golden Blade",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Steel Weapon Chain",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mithril Warhammer",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Steel Plate Helm",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Golden Scale Coif",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Golden Scale Cuirass",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mithril Blacksmith Hammer",
+      "skill": 195,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Mithril Claws",
+      "skill": 195,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Mithril Claymore",
+      "skill": 195,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Ornate Mithril Pants",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Shining Mithril Breastplate",
+      "skill": 195,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Shining Mithril Pauldrons",
+      "skill": 195,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Golden Scale Cuirass",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Low-Background Truesilver Plates",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Frost Tiger Blade",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Golden Scale Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Inlaid Mithril Cylinder",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Crafted"
+    },
+    {
+      "name": "Shadow Crescent Axe",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Justicar's Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Officer's Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Prefect's Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Warder's Boots (Forever)",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Shining Mithril Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Truesilver Gauntlets",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Golden Scale Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Golden Scale Gauntlets",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Golden Scale Gauntlets",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Heavy Mithril Breastplate",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Mithril Coif",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Big Black Mace",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Mithril Pants",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Mithril Boots",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Justicar's Pauldrons",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mithril Stiletto",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Officer's Pauldrons",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Prefect's Pauldrons",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sentinel's Pauldrons",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Warder's Pauldrons",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mithril Plate Bracers",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mithril Shield Spike",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Charged Mithril Battleaxe",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Ornate Mithril Gloves",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Blue Glittering Axe",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Shining Mithril Gauntlet",
+      "skill": 220,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Shining Mithril Pants",
+      "skill": 220,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Truesilver Breastplate",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Ornate Mithril Shoulders",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Reflective Truesilver Braincage",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tempered Interference-Negating Helmet",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wicked Mithril Blade",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Dense Grinding Stone",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Dense Sharpening Stone",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Dense Weightstone",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Justicar's Wristguards",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Officer's Wristguards",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Prefect's Wristguards",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sentinel's Wristguards",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Warder's Wristguards",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Orcish War Leggings",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Mithril Plate Shoulders",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mithril Spurs",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Shining Mithril Helm",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "The Shatterer",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Ornate Mithril Breastplate",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Dazzling Mithril Rapier",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blessed Plate Boots",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Blessed Plate Pauldrons",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Justicar's Sabatons",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Officer's Sabatons",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Prefect's Sabatons",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sentinel's Sabatons",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Warder's Sabatons",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Heavy Mithril Helm",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Ornate Mithril Boots",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Ornate Mithril Helm",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Phantom Blade",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Runed Mithril Hammer",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blessed Plate Gauntlet",
+      "skill": 245,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Baleful Pauldrons",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Fearmonger's Shoulderguards",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Shoulderplates of Dread",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Thorium Armor",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Thorium Belt",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Arcanite Rod",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Arcanite Skeleton Key",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Blight",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Justicar's Gloves",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Officer's Gloves",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Prefect's Gloves",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Sentinel's Gloves",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Warder's Gloves",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Scarlet Soldier's Protectors",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Soldier's Waistguard",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Justicar's Waistguard",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Officer's Waistguard",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sentinel's Waistguard",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Thorium Cestus",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Thorium Greatmace",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Warder's Waistguard",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Thorium Bracers",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Ebon Shiv",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Blessed Plate Bracers",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Imperial Plate Gauntlets",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Radiant Belt",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Truesilver Champion",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Scarlet Soldier's Grips",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Soldier's Stompers",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Thorium Poleaxe",
+      "skill": 260,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Dark Iron Pulverizer",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Imperial Plate Belt",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Imperial Plate Shoulders",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Dark Iron Mail",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Imperial Plate Bracers",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Radiant Breastplate",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Prefect's Waistguard",
+      "skill": 270,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Arcanite Blacksmith Hammer",
+      "skill": 270,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Scarlet Soldier's Legplates",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blessed Plate Belt",
+      "skill": 270,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Blessed Plate Leggings",
+      "skill": 270,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Bold Dirk",
+      "skill": 270,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dark Iron Sunderer",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Thorium Shield Spike",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Dawn's Edge",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Ornate Thorium Handaxe",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Blessed Plate Helm",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Dark Iron Shoulders",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Thorium Boots",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Thorium Helm",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blazing Rapier",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Enchanted Battlehammer",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Huge Thorium Battleaxe",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Scarlet Soldier's Chestplate",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Soldier's Helmet",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Soldier's Spaulders",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blessed Plate Chest",
+      "skill": 280,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Finely-Enchanted Battlehammer",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Dark Iron Plate",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Demon Forged Breastplate",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Radiant Gloves",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Serenity",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Clutchlord's Grips",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Goregasher Grips",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tempered Dark Iron Plate",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Dawnbringer Shoulders",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fiery Plate Gauntlets",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Girdle of the Dawn",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Radiant Boots",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Corruption",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Volcanic Hammer",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Clutchlord's Support",
+      "skill": 290,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Goregasher Support",
+      "skill": 290,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fiery Plate Gauntlets of the Hidden Technique",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Dark Iron Bracers",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fiery Chain Girdle",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Imperial Plate Boots",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Imperial Plate Helm",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Radiant Circlet",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Clutchlord's Stompers",
+      "skill": 295,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Goregasher Stompers",
+      "skill": 295,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tempest Gauntlets",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Elemental Sharpening Stone",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Annihilator",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blackguard",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Ebon Hand",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Imperial Plate Chest",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Nightfall",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runic Plate Boots",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runic Plate Shoulders",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Thorium Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Master Forge",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Imperial Plate Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Radiant Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runic Plate Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runic Breastplate",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runic Plate Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Azerothium Legplates",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Depleted Thorium Sabatons",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Evergreen Shield",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Forest Defender's Axe",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Greenhammer",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Heavy Thorium Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Ironwood Blade",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Whitesoul Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Gauntlets of Glory",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Greaves of Glory",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Handguards of Glory",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Epaulets",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Gloves",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Greaves",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Handguards",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Legguards",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Legplates",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Pauldrons",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Sabatons",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Spaulders",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Justice Treads",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Legguards of Glory",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Legplates of Glory",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pauldrons of Glory",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sabatons of Glory",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shoulders of Glory",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Arcanite Champion",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Arcanite Reaper",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Bagh Nakh",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Black Amnesty",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Black Grasp of the Destroyer",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blackfury",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bloodsoul Breastplate",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bloodsoul Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bloodsoul Shoulders",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Breastplate of Salvation",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Champion's Legplates",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Dark Iron Boots",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dark Iron Destroyer",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dark Iron Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dark Iron Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dark Iron Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dark Iron Reaver",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Darkrune Breastplate",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Darkrune Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Darkrune Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Darksoul Breastplate",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Darksoul Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Darksoul Shoulders",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchanted Thorium Breastplate",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Enchanted Thorium Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Enchanted Thorium Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Enriched Thorium Breastplate",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enriched Thorium Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enriched Thorium Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fiery Chain Shoulders",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Frostguard",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Gloves of the Dawn",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Hammer of the Titans",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hardened Frostguard",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Heartseeker",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Obsidian Belt",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icebane Bracers",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icebane Breastplate",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icebane Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Invincible Mail",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Ironvine Belt",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Ironvine Breastplate",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Ironvine Gloves",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Jagged Obsidian Shield",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Legionite Glaive",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Light Obsidian Belt",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Lionheart Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Martyr's Legplates",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Masterwork Stormhammer",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Obsidian Mail Tunic",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Persuader",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Refined Arcanite Champion",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Refined Arcanite Reaper",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Sageblade",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Sageblade of the Archmagus",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Skyrider's Masterwork Stormhammer",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Stalwart Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Stormcarver",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Stronger-hold Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Stronghold Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Thick Obsidian Breastplate",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Titanic Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Warcrest of the Great Chief",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Sulfuron Hammer",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Sulfuron Hammer",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Tranquility",
+      "skill": 310,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Grinding Stone",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Desecration",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Black Grasp of the Destroyer",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Deadly Heartseeker",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Dreamscale Visor",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Heavy Obsidian Belt",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icebane Bracers",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icebane Breastplate",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icebane Gauntlets",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Ironvine Belt",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Ironvine Breastplate",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Ironvine Gloves",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Jagged Obsidian Shield",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Light Obsidian Belt",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Champion",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Defender",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Destroyer",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Heartseeker",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Mail Tunic",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Reaver",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Sageblade",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Stormhammer",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Razorspike Battleplate",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Razorspike Headcage",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Razorspike Shoulderplate",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Refined Hammer of the Titans",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Thick Obsidian Breastplate",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    }
+  ]
+}

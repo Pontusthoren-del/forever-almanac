@@ -1,0 +1,5095 @@
+{
+  "profession": "tailoring",
+  "generated": "2026-12-29",
+  "clientBuild": null,
+  "wiki": {
+    "url": "https://warcraft.wiki.gg/wiki/Forever_tailoring_patterns",
+    "revid": 7012783,
+    "license": "CC BY-SA 4.0"
+  },
+  "recipes": [
+    {
+      "name": "White Linen Shirt",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Linen Bag",
+      "skill": {
+        "orange": 5
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Linen Reagent Bag",
+      "skill": {
+        "orange": 5
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brown Linen Vest",
+      "skill": {
+        "orange": 10
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Linen Belt",
+      "skill": {
+        "orange": 15
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Faction Banner",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Simple Linen Boots",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bolt of Linen Cloth",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Linen Shirt",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brown Linen Pants",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brown Linen Robe",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Linen Gloves",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Linen Robe",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Linen Shirt",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Simple Dress",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "White Linen Robe",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brown Linen Shirt",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Linen Cloak",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Novice Arcanist's Sash",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Novice Ardent's Sash",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Linen Vest",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Linen Bracers",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Linen Vest",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Reinforced Linen Cape",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Simple Linen Pants",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Linen Vest",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Linen Shirt",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Linen Boots",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Linen Robe",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Handstitched Linen Britches",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Stormsewn Cord",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Stormsewn Cuffs",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Stormsewn Cord",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Stormsewn Cuffs",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Linen Bag",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Simple Kilt",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Woolen Bag",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Stormsewn Handwraps",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Stormsewn Shoes",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Stormsewn Handwraps",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Stormsewn Shoes",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bolt of Woolen Cloth",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Soft-soled Linen Boots",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Woolen Cape",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Stormsewn Leggings",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Stormsewn Vest",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Stormsewn Leggings",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Stormsewn Vest",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flame Boots",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Woolen Vest",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Woolen Gloves",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pearly Boots",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pristine Boots",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadow Boots",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Boots",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silky Boots",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Woolen Reagent Bag",
+      "skill": {
+        "orange": 70
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Colorful Kilt",
+      "skill": {
+        "orange": 70
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pearl-clasped Cloak",
+      "skill": {
+        "orange": 70
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Woolen Boots",
+      "skill": {
+        "orange": 70
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Flame Gown",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Pearly Gown",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Pristine Gown",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Shadow Gown",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Shining Gown",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Silky Gown",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Woolen Boots",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Overalls",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flame Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Woolen Bag",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pearly Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pristine Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadow Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silky Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gray Woolen Shirt",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gray Woolen Robe",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Woolen Cloak",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Double-stitched Woolen Shoulders",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flame Sash",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Woolen Pants",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pearly Sash",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pristine Sash",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadow Sash",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Sash",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silky Sash",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stylish Red Shirt",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "White Woolen Dress",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Greater Adept's Robe",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Woolen Bag",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Reinforced Woolen Shoulders",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stylish Blue Shirt",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stylish Green Shirt",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Flame Leggings",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Pearly Leggings",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Pristine Leggings",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Shadow Leggings",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Shining Leggings",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Silky Leggings",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bolt of Silk Cloth",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flame Circlet",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pearly Circlet",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Phoenix Gloves",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Phoenix Pants",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pristine Circlet",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadow Circlet",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Circlet",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silky Circlet",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spidersilk Boots",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gloves of Meditation",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bright Yellow Shirt",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flame Gown",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lesser Wizard's Robe",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pearly Gown",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pristine Gown",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadow Gown",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Gown",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silky Gown",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spider Silk Slippers",
+      "skill": {
+        "orange": 115
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Silk Pants",
+      "skill": {
+        "orange": 115
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Silk Hood",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Silk Shirt",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Silk Gloves",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hands of Darkness",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Phoenix Bindings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Flame Circlet",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Pearly Circlet",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Pristine Circlet",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Shadow Circlet",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Shining Circlet",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Filigreed Silky Circlet",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silk Reagent Bag",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silk Headband",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "White Swashbuckler's Shirt",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Silk Vest",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flame Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pearly Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pristine Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Robes of Arcana",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadow Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shining Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Silky Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Small Silk Pack",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Truefaith Gloves",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanter's Cowl",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Silk Armor",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Formal White Shirt",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthen Vest",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadow Hood",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spinning Wheel",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bolt of Mageweave",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "White Wedding Dress",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Swashbuckler's Shirt",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tuxedo Jacket",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Silk Belt",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Silk Cloak",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Boots of the Enchanter",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crimson Silk Belt",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthen Leggings",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Silk Pack",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tuxedo Pants",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crimson Silk Cloak",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthen Silk Slippers",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Silken Shoulders",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spider Belt",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Slippers",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fiery Slippers",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frothing Slippers",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gilded Slippers",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Slippers",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Slippers",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Extraplanar Spidersilk Boots",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rich Purple Silk Shirt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crimson Silk Vest",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Silk Pack",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthen Silk Hood",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Invoker's Cord",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Invoker's Mantle",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Long Silken Cloak",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Holiday Shirt",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Shoulders",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crimson Silk Shoulders",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Robe of Power",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crimson Silk Pantaloons",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthen Silk Belt",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthen Silk Gloves",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Swashbuckler's Shirt",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Handwraps",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthen Silk Cuffs",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanter's Cowl",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fiery Handwraps",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frothing Handwraps",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gilded Handwraps",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Handwraps",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icy Cloak",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Handwraps",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Star Belt",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Mageweave Leggings",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Mageweave Vest",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crimson Silk Robe",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthen Silk Shoulders",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthen Vest",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Stormsewn Cowl",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Stormsewn Epaulets",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Stormsewn Cowl",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Stormsewn Epaulets",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Mageweave Robe",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crimson Silk Gloves",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadoweave Pants",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Boots of the Enchanter",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crimson Silk Belt",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Orange Mageweave Shirt",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "White Bandit Mask",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Mageweave Gloves",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Mageweave Pants",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Mageweave Vest",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadoweave Robe",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Orange Martial Shirt",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Long Silken Cloak",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Cord",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fiery Cord",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frothing Cord",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gilded Cord",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Cord",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Cord",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lavender Mageweave Shirt",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mageweave Reagent Bag",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Mageweave Boots",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Mageweave Headband",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Mageweave Shoulders",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cindercloth Robe",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreamweave Gloves",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreamweave Vest",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Mageweave Pouch",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mageweave Bag",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Mageweave Gloves",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadoweave Gloves",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crimson Silk Shoulders",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pink Mageweave Shirt",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Simple Black Dress",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Netherflame Shoulders",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Netherfroth Shoulders",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nethergeld Shoulders",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Netherlight Shoulders",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Netherpearl Shoulders",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nethershine Shoulders",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Mageweave Bag",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Mageweave Shoulders",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadoweave Shoulders",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthen Silk Belt",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hyperconductive Arcano-Filament",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tuxedo Shirt",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cindercloth Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Mageweave Headband",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadoweave Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bolt of Runecloth",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Mageweave Leggings",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Mageweave Vest",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crimson Silk Robe",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreamweave Circlet",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Netherflame Cuffs",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Netherfroth Cuffs",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nethergeld Cuffs",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Netherlight Cuffs",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Netherpearl Cuffs",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nethershine Cuffs",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frostweave Robe",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frostweave Tunic",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Belt",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Waistcord",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cindercloth Vest",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthenweave Cord",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthenweave Gloves",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fiery Waistcord",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frostweave Gloves",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frothing Waistcord",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ghostweave Cord",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gilded Waistcord",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Waistcord",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Waistcord",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Bag",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Reagent Bag",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Robe",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Tunic",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Soul Pouch",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ghostweave Belt",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Cloak",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gneuro-Linked Arcano-Filament Monocle",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brightcloth Gloves",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brightcloth Robe",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cindercloth Gloves",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthenweave Boots",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ghostweave Gloves",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ghostweave Vest",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brightcloth Cloak",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cenarion Herb Bag",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cindercloth Cloak",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Enchanted Runecloth Bag",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Felcloth Pants",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Gloves",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wizardweave Leggings",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mooncloth",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Gloves",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fiery Gloves",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frothing Gloves",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gilded Gloves",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Gloves",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Gloves",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Sandals",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cindercloth Pants",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fiery Sandals",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frostweave Pants",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frothing Sandals",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gilded Sandals",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Sandals",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Radiant Sandals",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Boots",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Admiral's Hat",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthenweave Mantle",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Felcloth Boots",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Pants",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadoweave Mask",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brightcloth Pants",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthenweave Leggings",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Felcloth Hood",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ghostweave Pants",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Robe of Winter Night",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mooncloth Leggings",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Festival Dress",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Festival Suit",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fractured Mind Pauldrons",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mantle of Insanity",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shoulderpads of the Deranged",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Winter Clothes",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Winter Clothes",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crusader's Knapsack",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Augur's Cuffs",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Augur's Strap",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthenweave Vest",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ghostweave Mantle",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Cuffs",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Headband",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ghostweave Boots",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Big Bag of Enchantment",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthenweave Cuffs",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mooncloth Bag",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mooncloth Reagent Bag",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Satchel of Cenarius",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wisdom of the Timbermaw",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wizardweave Robe",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Augur's Mitts",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Augur's Soles",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthenweave Crown",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Felcloth Robe",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ghostweave Hood",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runecloth Shoulders",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wizardweave Turban",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Felcloth Shoulders",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Augur's Leggings",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mooncloth Vest",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloak of Fire",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mooncloth Robe",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mooncloth Shoulders",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Augur's Hood",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Augur's Mantle",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Augur's Vestments",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloak of Warding",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Felcloth Gloves",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Inferno Gloves",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mooncloth Circlet",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mooncloth Gloves",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Felcloth Bag",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gordok Ogre Suit",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Synthetic Gordok Ogre Suit",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mooncloth Boots",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Swarmtender's Gloves",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Venomspew Gloves",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Stygian Belt",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Stygian Boots",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runed Stygian Leggings",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Argent Boots",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Swarmtender's Cord",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Venomspew Cord",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Crimson Dawnwoven Bag",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mantle of the Timbermaw",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Incandescent Mooncloth Leggings",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Swarmtender's Footpads",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Venomspew Footpads",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Belt of the Archmage",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gloves of Spell Mastery",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Robe of the Archmage",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Robe of the Void",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Truefaith Vestments",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Loom",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Argent Shoulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloak of Earth and Sky",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fel Cape",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Felblood Soul Bag",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mana-infused Cord",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rime-encrusted Boots",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Robes of Fiery Devastation",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bloodvine Boots",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bloodvine Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bloodvine Vest",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bottomless Bag",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bottomless Bag",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bottomless Reagent Bag",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Core Felcloth Bag",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Embroidered Belt of the Archmage",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flarecore Gloves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flarecore Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flarecore Mantle",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flarecore Robe",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gaea's Embrace",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glacial Cloak",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glacial Gloves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glacial Vest",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glacial Wrists",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Incandescent Mooncloth Circlet",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Incandescent Mooncloth Robe",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Incandescent Mooncloth Vest",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Leather-Reinforced Runecloth Bag",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sylvan Crown",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sylvan Shoulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sylvan Vest",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Boots of Conviction",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Demonheart Boots",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Demonheart Gloves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Demonheart Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Demonheart Spaulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gloves of Conviction",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Handguards of Conviction",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Leggings of Conviction",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Manaflare Boots",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Manaflare Gloves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Manaflare Mantle",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Manaflare Pants",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mantle of Conviction",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pants of Conviction",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pauldrons of Conviction",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Treads of Conviction",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Flarecore Wraps",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bolt of Qiraji Silk",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frosty Gloves",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frosty Vest",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frosty Wrists",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glacial Cloak",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glacial Gloves",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glacial Vest",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glacial Wrists",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sylvan Crown",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sylvan Shoulders",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sylvan Vest",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Vampiric Cowl",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Vampiric Robe",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Vampiric Shawl",
+      "skill": {
+        "orange": 315
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreamscale Bracers",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreamscale Mitts",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Qiraji Silk Cape",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Qiraji Silk Cloak",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Qiraji Silk Drape",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Qiraji Silk Scarf",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    }
+  ],
+  "leveling": null
+}

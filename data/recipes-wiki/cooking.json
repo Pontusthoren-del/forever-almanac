@@ -1,0 +1,933 @@
+{
+  "title": "Forever_cooking_recipes",
+  "revid": 6963780,
+  "fetched": "2026-12-29",
+  "license": "CC BY-SA 4.0",
+  "url": "https://warcraft.wiki.gg/wiki/Forever_cooking_recipes",
+  "rows": [
+    {
+      "name": "Basic Campfire Kit",
+      "skill": 1,
+      "type": null,
+      "isNew": true,
+      "source": "Automatic"
+    },
+    {
+      "name": "Charred Wolf Meat",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Automatic"
+    },
+    {
+      "name": "Roasted Boar Meat",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Automatic"
+    },
+    {
+      "name": "Herb Baked Egg",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Automatic"
+    },
+    {
+      "name": "Brilliant Smallfish",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Slitherskin Mackerel",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Crispy Bat Wing",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gingerbread Cookie",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiced Wolf Meat",
+      "skill": 10,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Kaldorei Spider Kabob",
+      "skill": 10,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Scorpid Surprise",
+      "skill": 20,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cooking Fire",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Venomous Smoothie",
+      "skill": 25,
+      "type": null,
+      "isNew": true,
+      "source": "30"
+    },
+    {
+      "name": "Skywall Souffle",
+      "skill": 25,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Peace Tea",
+      "skill": 25,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Tasty Raptor Bites",
+      "skill": 25,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Beer Basted Boar Ribs",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Pincer Bites",
+      "skill": 35,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Roasted Kodo Meat",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Winter Veil Egg Nog#Classic",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Smoked Bear Meat",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Longjaw Mud Snapper",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Rainbow Fin Albacore",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Boiled Clams",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Strider Stew",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Coyote Steak",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Fillet of Frenzy",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Loch Frenzy Delight",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Goretusk Liver Pie",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Thistle Tea",
+      "skill": 60,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Blood Sausage",
+      "skill": 60,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Breakfast Omelette",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Twice-Spiced Raptor Slice",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Crab Cake",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Westfall Stew",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Critter Cookie",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Smoked Sagefish",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dry Pork Ribs",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Crocolisk Steak",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Savory Whimsyfin Delight",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Savory Deviate Delight",
+      "skill": 85,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Cooked Crab Claw",
+      "skill": 85,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Journeyman Campfire Kit",
+      "skill": 90,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Clam Chowder",
+      "skill": 90,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Murloc Fin Soup",
+      "skill": 90,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Dig Rat Stew",
+      "skill": 90,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Slimy Smoothie",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "30"
+    },
+    {
+      "name": "Royal Tea (Forever)",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Redridge Goulash",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Bristle Whisker Catfish",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Seasoned Wolf Kabob",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Crispy Lizard Tail",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Succulent Pork Ribs",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Gooey Spider Cake",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Lean Venison",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Big Bear Steak",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Crocolisk Gumbo",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Mrrggl Smrrthle",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "30"
+    },
+    {
+      "name": "Root Tea",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Goblin Deviled Clams",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lean Wolf Steak",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Hot Lion Chops",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Curiously Tasty Omelet",
+      "skill": 130,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Cookie's Feast",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Crocolisk Stew",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tasty Lion Steak",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Rockscale Cod",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Giant Scrambled Eggs",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Bear Brisket",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Mithril Headed Trout",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Jungle Stew",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sagefish Delight",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Hot Wolf Ribs",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Carrion Surprise",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Barbecued Buzzard Wing",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Roast Raptor",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Soothing Turtle Bisque",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Giant Clam Scorcho",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mystery Stew",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Calcified Smoothie",
+      "skill": 180,
+      "type": null,
+      "isNew": true,
+      "source": "60"
+    },
+    {
+      "name": "Triage Tea",
+      "skill": 180,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Raging Raptor Ribs",
+      "skill": 180,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Plain Ol' Paletusk",
+      "skill": 185,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Expert Campfire Kit",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Spicy Smoothie",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "60"
+    },
+    {
+      "name": "Briny Seafood Stew",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Sunny Tea",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Dragonbreath Chili",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spider Sausage",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Kodo Stew",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spinefin Halibut",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Goldthorn Tea",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Savory Stag Sliders",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Raptor Rouladen",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Plated Armorfish",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Spotted Yellowtail",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Filet of Redgill",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cooked Glossy Mightfish",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiced Chili Crab",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tender Wolf Steak",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Undermine Clam Chowder",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Monster Omelet",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grilled Squid",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Hot Smoked Bass",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wicked Smoothie",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "90"
+    },
+    {
+      "name": "Filet o' Flank",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Prowler Steak",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sunrise Omelette",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sage's Tea",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Poached Sunscale Salmon",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Nightfin Soup",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sweetpaw Jam",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Steaming Stag Steak",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Bear Bruscitti",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Bat Hachee",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Prehistoric Pulled Raptor",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Savory Turtle Stew",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Swiftstrike Steak",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Soaring Pamplona",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Clam Linguine",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Flank au Poivre",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Baked Salmon",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mightfish Steak",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Lobster Stew",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runn Tum Tuber Surprise",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Grand Lobster Banquet",
+      "skill": 280,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Specklefin Feast",
+      "skill": 280,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Iron Oven",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Dirge's Kickin' Chimaerok Chops",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Darkclaw Bisque",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Smoked Redgill",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Smoked Desert Dumplings",
+      "skill": 325,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    }
+  ]
+}

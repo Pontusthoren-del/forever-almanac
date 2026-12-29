@@ -1,0 +1,3243 @@
+{
+  "title": "Forever_tailoring_patterns",
+  "revid": 7012783,
+  "fetched": "2026-12-29",
+  "license": "CC BY-SA 4.0",
+  "url": "https://warcraft.wiki.gg/wiki/Forever_tailoring_patterns",
+  "rows": [
+    {
+      "name": "White Linen Shirt",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Linen Bag",
+      "skill": 5,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Linen Reagent Bag",
+      "skill": 5,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Brown Linen Vest",
+      "skill": 10,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Linen Belt",
+      "skill": 15,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Faction Banner",
+      "skill": 20,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Simple Linen Boots",
+      "skill": 20,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Bolt of Linen Cloth",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Blue Linen Shirt",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Brown Linen Pants",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Brown Linen Robe",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Linen Gloves",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Red Linen Robe",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Red Linen Shirt",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Simple Dress",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "White Linen Robe",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Brown Linen Shirt",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Linen Cloak",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Novice Arcanist's Sash",
+      "skill": 35,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Novice Ardent's Sash",
+      "skill": 35,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Blue Linen Vest",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Green Linen Bracers",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Red Linen Vest",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Reinforced Linen Cape",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Simple Linen Pants",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Barbaric Linen Vest",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Green Linen Shirt",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Linen Boots",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Blue Linen Robe",
+      "skill": 45,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Handstitched Linen Britches",
+      "skill": 45,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Stormsewn Cord",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Stormsewn Cuffs",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Stormsewn Cord",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Stormsewn Cuffs",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Red Linen Bag",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Simple Kilt",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Woolen Bag",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Stormsewn Handwraps",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Stormsewn Shoes",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Stormsewn Handwraps",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Stormsewn Shoes",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bolt of Woolen Cloth",
+      "skill": 55,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Soft-soled Linen Boots",
+      "skill": 55,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Woolen Cape",
+      "skill": 55,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Stormsewn Leggings",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Stormsewn Vest",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Stormsewn Leggings",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Stormsewn Vest",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Flame Boots",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Green Woolen Vest",
+      "skill": 60,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Woolen Gloves",
+      "skill": 60,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Pearly Boots",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pristine Boots",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shadow Boots",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shining Boots",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Silky Boots",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Woolen Reagent Bag",
+      "skill": 70,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Colorful Kilt",
+      "skill": 70,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Pearl-clasped Cloak",
+      "skill": 70,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Woolen Boots",
+      "skill": 70,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Filigreed Flame Gown",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Pearly Gown",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Pristine Gown",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Shadow Gown",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Shining Gown",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Silky Gown",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Red Woolen Boots",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blue Overalls",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Flame Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Green Woolen Bag",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Pearly Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pristine Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shadow Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shining Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Silky Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gray Woolen Shirt",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gray Woolen Robe",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Woolen Cloak",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Double-stitched Woolen Shoulders",
+      "skill": 85,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Flame Sash",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Heavy Woolen Pants",
+      "skill": 85,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Pearly Sash",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pristine Sash",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shadow Sash",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shining Sash",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Silky Sash",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Stylish Red Shirt",
+      "skill": 85,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "White Woolen Dress",
+      "skill": 85,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Greater Adept's Robe",
+      "skill": 90,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Red Woolen Bag",
+      "skill": 90,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Reinforced Woolen Shoulders",
+      "skill": 95,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Stylish Blue Shirt",
+      "skill": 95,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Stylish Green Shirt",
+      "skill": 95,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Flame Leggings",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Pearly Leggings",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Pristine Leggings",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Shadow Leggings",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Shining Leggings",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Silky Leggings",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Bolt of Silk Cloth",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Flame Circlet",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pearly Circlet",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Phoenix Gloves",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Phoenix Pants",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Pristine Circlet",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shadow Circlet",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shining Circlet",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Silky Circlet",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spidersilk Boots",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gloves of Meditation",
+      "skill": 105,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Bright Yellow Shirt",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Flame Gown",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Lesser Wizard's Robe",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Pearly Gown",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pristine Gown",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shadow Gown",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shining Gown",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Silky Gown",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spider Silk Slippers",
+      "skill": 115,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Azure Silk Pants",
+      "skill": 115,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Silk Hood",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Dark Silk Shirt",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Silk Gloves",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Hands of Darkness",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Phoenix Bindings",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Filigreed Flame Circlet",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Pearly Circlet",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Pristine Circlet",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Shadow Circlet",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Shining Circlet",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Filigreed Silky Circlet",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Silk Reagent Bag",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Silk Headband",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "White Swashbuckler's Shirt",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Silk Vest",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Flame Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pearly Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pristine Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Robes of Arcana",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Shadow Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shining Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Silky Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Small Silk Pack",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Truefaith Gloves",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchanter's Cowl",
+      "skill": 130,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Green Silk Armor",
+      "skill": 130,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Formal White Shirt",
+      "skill": 135,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Earthen Vest",
+      "skill": 135,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Shadow Hood",
+      "skill": 135,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Spinning Wheel",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Bolt of Mageweave",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "White Wedding Dress",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Red Swashbuckler's Shirt",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Tuxedo Jacket",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Silk Belt",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Silk Cloak",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Boots of the Enchanter",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Crimson Silk Belt",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Earthen Leggings",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Green Silk Pack",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Tuxedo Pants",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Crimson Silk Cloak",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Earthen Silk Slippers",
+      "skill": 145,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Green Silken Shoulders",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Spider Belt",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Black Slippers",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Fiery Slippers",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Frothing Slippers",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gilded Slippers",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Golden Slippers",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Radiant Slippers",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Extraplanar Spidersilk Boots",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Rich Purple Silk Shirt",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Crimson Silk Vest",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Black Silk Pack",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Earthen Silk Hood",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Invoker's Cord",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Invoker's Mantle",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Long Silken Cloak",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Green Holiday Shirt",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Azure Shoulders",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Crimson Silk Shoulders",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Robe of Power",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Crimson Silk Pantaloons",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Earthen Silk Belt",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Earthen Silk Gloves",
+      "skill": 160,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Black Swashbuckler's Shirt",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Black Handwraps",
+      "skill": 165,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Earthen Silk Cuffs",
+      "skill": 165,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchanter's Cowl",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fiery Handwraps",
+      "skill": 165,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Frothing Handwraps",
+      "skill": 165,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gilded Handwraps",
+      "skill": 165,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Golden Handwraps",
+      "skill": 165,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Icy Cloak",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Radiant Handwraps",
+      "skill": 165,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Star Belt",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Black Mageweave Leggings",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Black Mageweave Vest",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Crimson Silk Robe",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Earthen Silk Shoulders",
+      "skill": 170,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Earthen Vest",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Stormsewn Cowl",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Stormsewn Epaulets",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Stormsewn Cowl",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Stormsewn Epaulets",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Black Mageweave Robe",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Crimson Silk Gloves",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Shadoweave Pants",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Boots of the Enchanter",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Crimson Silk Belt",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Orange Mageweave Shirt",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "White Bandit Mask",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Black Mageweave Gloves",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Red Mageweave Pants",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Red Mageweave Vest",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Shadoweave Robe",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Orange Martial Shirt",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Long Silken Cloak",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Black Cord",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Fiery Cord",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Frothing Cord",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Gilded Cord",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Golden Cord",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Radiant Cord",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Lavender Mageweave Shirt",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mageweave Reagent Bag",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Black Mageweave Boots",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Black Mageweave Headband",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Black Mageweave Shoulders",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Cindercloth Robe",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Dreamweave Gloves",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Dreamweave Vest",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchanted Mageweave Pouch",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mageweave Bag",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Red Mageweave Gloves",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Shadoweave Gloves",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Crimson Silk Shoulders",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Pink Mageweave Shirt",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Simple Black Dress",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Netherflame Shoulders",
+      "skill": 195,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Netherfroth Shoulders",
+      "skill": 195,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Nethergeld Shoulders",
+      "skill": 195,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Netherlight Shoulders",
+      "skill": 195,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Netherpearl Shoulders",
+      "skill": 195,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Nethershine Shoulders",
+      "skill": 195,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Red Mageweave Bag",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Red Mageweave Shoulders",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Shadoweave Shoulders",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Earthen Silk Belt",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hyperconductive Arcano-Filament",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tuxedo Shirt",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cindercloth Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Red Mageweave Headband",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Shadoweave Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Bolt of Runecloth",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Black Mageweave Leggings",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Black Mageweave Vest",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Crimson Silk Robe",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dreamweave Circlet",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Netherflame Cuffs",
+      "skill": 205,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Netherfroth Cuffs",
+      "skill": 205,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Nethergeld Cuffs",
+      "skill": 205,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Netherlight Cuffs",
+      "skill": 205,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Netherpearl Cuffs",
+      "skill": 205,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Nethershine Cuffs",
+      "skill": 205,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Frostweave Robe",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Frostweave Tunic",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runecloth Belt",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Black Waistcord",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cindercloth Vest",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Earthenweave Cord",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Earthenweave Gloves",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Fiery Waistcord",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Frostweave Gloves",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Frothing Waistcord",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Ghostweave Cord",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Gilded Waistcord",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Golden Waistcord",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Radiant Waistcord",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runecloth Bag",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runecloth Reagent Bag",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runecloth Robe",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runecloth Tunic",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Soul Pouch",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Ghostweave Belt",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runecloth Cloak",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gneuro-Linked Arcano-Filament Monocle",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Brightcloth Gloves",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Brightcloth Robe",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Cindercloth Gloves",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Earthenweave Boots",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Ghostweave Gloves",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Ghostweave Vest",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Brightcloth Cloak",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Cenarion Herb Bag",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cindercloth Cloak",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchanted Runecloth Bag",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Felcloth Pants",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runecloth Gloves",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wizardweave Leggings",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mooncloth",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Black Gloves",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Fiery Gloves",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Frothing Gloves",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Gilded Gloves",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Golden Gloves",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Radiant Gloves",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Black Sandals",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cindercloth Pants",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Fiery Sandals",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Frostweave Pants",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Frothing Sandals",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gilded Sandals",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Golden Sandals",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Radiant Sandals",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runecloth Boots",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Admiral's Hat",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Earthenweave Mantle",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Felcloth Boots",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runecloth Pants",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Shadoweave Mask",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Brightcloth Pants",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Earthenweave Leggings",
+      "skill": 245,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Felcloth Hood",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Ghostweave Pants",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Robe of Winter Night",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mooncloth Leggings",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Festival Dress",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Festival Suit",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Fractured Mind Pauldrons",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Mantle of Insanity",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Shoulderpads of the Deranged",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Green Winter Clothes",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Red Winter Clothes",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Crusader's Knapsack",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Scarlet Augur's Cuffs",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Augur's Strap",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Earthenweave Vest",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Ghostweave Mantle",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Runecloth Cuffs",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runecloth Headband",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Ghostweave Boots",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Big Bag of Enchantment",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Earthenweave Cuffs",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Mooncloth Bag",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mooncloth Reagent Bag",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Satchel of Cenarius",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wisdom of the Timbermaw",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wizardweave Robe",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Augur's Mitts",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Augur's Soles",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Earthenweave Crown",
+      "skill": 260,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Felcloth Robe",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Ghostweave Hood",
+      "skill": 260,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Runecloth Shoulders",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Wizardweave Turban",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Felcloth Shoulders",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Augur's Leggings",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mooncloth Vest",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Cloak of Fire",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mooncloth Robe",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mooncloth Shoulders",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Augur's Hood",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Augur's Mantle",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Augur's Vestments",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Cloak of Warding",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Felcloth Gloves",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Inferno Gloves",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mooncloth Circlet",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mooncloth Gloves",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Felcloth Bag",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Gordok Ogre Suit",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Synthetic Gordok Ogre Suit",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Mooncloth Boots",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Swarmtender's Gloves",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Venomspew Gloves",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runed Stygian Belt",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runed Stygian Boots",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runed Stygian Leggings",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Argent Boots",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Swarmtender's Cord",
+      "skill": 290,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Venomspew Cord",
+      "skill": 290,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Crimson Dawnwoven Bag",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Mantle of the Timbermaw",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Incandescent Mooncloth Leggings",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Swarmtender's Footpads",
+      "skill": 295,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Venomspew Footpads",
+      "skill": 295,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Belt of the Archmage",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Gloves of Spell Mastery",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Robe of the Archmage",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Robe of the Void",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Truefaith Vestments",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Loom",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Argent Shoulders",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloak of Earth and Sky",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Fel Cape",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Felblood Soul Bag",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Mana-infused Cord",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Rime-encrusted Boots",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Robes of Fiery Devastation",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Bloodvine Boots",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bloodvine Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bloodvine Vest",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bottomless Bag",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Bottomless Bag",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Bottomless Reagent Bag",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Core Felcloth Bag",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Embroidered Belt of the Archmage",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Flarecore Gloves",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Flarecore Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Flarecore Mantle",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Flarecore Robe",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gaea's Embrace",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Glacial Cloak",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Glacial Gloves",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Glacial Vest",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Glacial Wrists",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Incandescent Mooncloth Circlet",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Incandescent Mooncloth Robe",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Incandescent Mooncloth Vest",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Leather-Reinforced Runecloth Bag",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sylvan Crown",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sylvan Shoulders",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sylvan Vest",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Boots of Conviction",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Demonheart Boots",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Demonheart Gloves",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Demonheart Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Demonheart Spaulders",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gloves of Conviction",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Handguards of Conviction",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Leggings of Conviction",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Manaflare Boots",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Manaflare Gloves",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Manaflare Mantle",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Manaflare Pants",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mantle of Conviction",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pants of Conviction",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pauldrons of Conviction",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Treads of Conviction",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Flarecore Wraps",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Bolt of Qiraji Silk",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Frosty Gloves",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Frosty Vest",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Frosty Wrists",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Glacial Cloak",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Glacial Gloves",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Glacial Vest",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Glacial Wrists",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sylvan Crown",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sylvan Shoulders",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sylvan Vest",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Vampiric Cowl",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Vampiric Robe",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Vampiric Shawl",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Dreamscale Bracers",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Dreamscale Mitts",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Qiraji Silk Cape",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Qiraji Silk Cloak",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Qiraji Silk Drape",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Qiraji Silk Scarf",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    }
+  ]
+}

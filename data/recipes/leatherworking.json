@@ -1,0 +1,6503 @@
+{
+  "profession": "leatherworking",
+  "generated": "2026-12-29",
+  "clientBuild": null,
+  "wiki": {
+    "url": "https://warcraft.wiki.gg/wiki/Forever_leatherworking_patterns",
+    "revid": 7013105,
+    "license": "CC BY-SA 4.0"
+  },
+  "recipes": [
+    {
+      "name": "Light Leather",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Light Armor Kit",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Handstitched Leather Boots",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Handstitched Leather Bracers",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Handstitched Leather Cloak",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Handstitched Leather Vest",
+      "skill": {
+        "orange": 1
+      },
+      "reagents": [],
+      "learnedFrom": "Automatic",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Handstitched Leather Pants",
+      "skill": {
+        "orange": 15
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Camp Tent",
+      "skill": {
+        "orange": 20
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Handstitched Leather Belt",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Light Leather Quiver",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Small Leather Ammo Pouch",
+      "skill": {
+        "orange": 25
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Light Leather Reagent Bag",
+      "skill": {
+        "orange": 30
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cured Light Hide",
+      "skill": {
+        "orange": 30
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rugged Leather Pants",
+      "skill": {
+        "orange": 30
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Whelp Slippers",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Leather Boots",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Moonglow Boots",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Murloc Scale Shoes",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Embossed Leather Vest",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Kodo Hide Bag",
+      "skill": {
+        "orange": 35
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Embossed Leather Cloak",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Embossed Leather Gloves",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "White Leather Jerkin",
+      "skill": {
+        "orange": 40
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Light Leather Bracers",
+      "skill": {
+        "orange": 45
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Gustwoven Belt",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Gustwoven Bracers",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Windraveled Armguards",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Windraveled Strap",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Gustwoven Belt",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Gustwoven Bracers",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Windraveled Armguards",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Windraveled Strap",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fine Leather Cloak",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Embossed Leather Boots",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Embossed Leather Pants",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fine Leather Gloves",
+      "skill": {
+        "orange": 50
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Gustwoven Boots",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Gustwoven Gloves",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Windraveled Footwraps",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Windraveled Mitts",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Gustwoven Boots",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Gustwoven Gloves",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Windraveled Footwraps",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Windraveled Mitts",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fine Leather Belt",
+      "skill": {
+        "orange": 55
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Gustwoven Harness",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Gustwoven Trousers",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Windraveled Jerkin",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Windraveled Pants",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Gustwoven Harness",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Gustwoven Trousers",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Windraveled Jerkin",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Windraveled Pants",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brawler's Leather Belt",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Defender's Leather Belt",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fine Leather Tunic",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormrider's Leather Belt",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totemic Leather Belt",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Trapper's Leather Belt",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wisdom's Leather Belt",
+      "skill": {
+        "orange": 60
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Moonglow Vest",
+      "skill": {
+        "orange": 65
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Deviate Scale Cloak",
+      "skill": {
+        "orange": 65
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fine Leather Boots",
+      "skill": {
+        "orange": 65
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Murloc Scale Belt",
+      "skill": {
+        "orange": 65
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Light Leather Pants",
+      "skill": {
+        "orange": 70
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Murloc Scale Breastplate",
+      "skill": {
+        "orange": 70
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Medium Leather",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cured Medium Hide",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Medium Armor Kit",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Whelp Cloak",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Whelp Tunic",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brawler's Leather Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Leather Tunic",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Defender's Leather Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gray Leather Boots",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hillman's Leather Vest",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormrider's Leather Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totemic Leather Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Trapper's Leather Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wisdom's Leather Gloves",
+      "skill": {
+        "orange": 75
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brawler's Leather Armor",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Defender's Leather Armor",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormrider's Leather Armor",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totemic Leather Armor",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Trapper's Leather Armor",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wisdom's Leather Armor",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Forceful Medium Armor Kit",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mystic Medium Armor Kit",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Deviate Scale Gloves",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fine Leather Pants",
+      "skill": {
+        "orange": 80
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brawler's Leather Boots",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Leather Cloak",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Defender's Leather Boots",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormrider's Leather Boots",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totemic Leather Boots",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Trapper's Leather Boots",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wisdom's Leather Boots",
+      "skill": {
+        "orange": 85
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Leather Pants",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Deviate Scale Belt",
+      "skill": {
+        "orange": 90
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nimble Leather Gloves",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Whelp Gloves",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Toughened Leather Armor",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hillman's Belt",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Leather Gloves",
+      "skill": {
+        "orange": 95
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brawler's Leather Hood",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Leather Belt",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Defender's Leather Hood",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Fletcher's Gloves",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormrider's Leather Hood",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totemic Leather Hood",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Trapper's Leather Hood",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wisdom's Leather Hood",
+      "skill": {
+        "orange": 100
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brawler's Leather Pants",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Defender's Leather Pants",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormrider's Leather Pants",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totemic Leather Pants",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Trapper's Leather Pants",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wisdom's Leather Pants",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hillman's Shoulders",
+      "skill": {
+        "orange": 105
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brawler's Leather Tunic",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Defender's Leather Tunic",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Earthen Leather Shoulders",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Herbalist's Gloves",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hillman's Leather Boots",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormrider's Leather Tunic",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totemic Leather Tunic",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Toughened Leather Gloves",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Trapper's Leather Tunic",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wisdom's Leather Tunic",
+      "skill": {
+        "orange": 110
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dark Leather Shoulders",
+      "skill": {
+        "orange": 115
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pilferer's Gloves",
+      "skill": {
+        "orange": 115
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Earthen Gloves",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hillman's Leather Gloves",
+      "skill": {
+        "orange": 120
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Leather",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cured Heavy Hide",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Armor Kit",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Leather Ammo Pouch",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Quiver",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hillman's Cloak",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Gloves",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brawler's Leather Legguards",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Defender's Leather Kilt",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormrider's Leather Kilt",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totemic Leather Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Trapper's Leather Legguards",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wisdom's Leather Leggings",
+      "skill": {
+        "orange": 125
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brawler's Leather Helm",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Defender's Leather Helm",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormrider's Leather Helm",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Totemic Leather Helm",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Trapper's Leather Helm",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wisdom's Leather Helm",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Leather Armor",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Bracers",
+      "skill": {
+        "orange": 130
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Forceful Heavy Armor Kit",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Leather Belt",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guardian Pants",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mystic Heavy Armor Kit",
+      "skill": {
+        "orange": 135
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tanning Rack",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dusky Leather Leggings",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Raptor Hide Belt",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Raptor Hide Harness",
+      "skill": {
+        "orange": 140
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Leggings",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guardian Belt",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thick Murloc Armor",
+      "skill": {
+        "orange": 145
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Leather Ball",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Leather Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prowler's Leather Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skirmisher's Leather Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skulker's Leather Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Leather Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stalker's Leather Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warden's Leather Belt",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Shoulders",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dusky Leather Armor",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Whelp Armor",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guardian Armor",
+      "skill": {
+        "orange": 150
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frost Leather Cloak",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Leather Bracers",
+      "skill": {
+        "orange": 155
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Void-Touched Leather Gauntlets",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Void-Touched Leather Gloves",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dusky Bracers",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gem-studded Leather Belt",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guardian Cloak",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guardian Pants",
+      "skill": {
+        "orange": 160
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Harness",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gloves of the Greatfather",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Whelp Bracers",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guardian Gloves",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Murloc Scale Bracers",
+      "skill": {
+        "orange": 165
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dusky Belt",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guardian Belt",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guardian Leather Bracers",
+      "skill": {
+        "orange": 170
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cured Thick Hide",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thick Leather",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Gustwoven Hood",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Gustwoven Spaulders",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Windraveled Cover",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Azure Windraveled Drapes",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Gustwoven Hood",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Gustwoven Spaulders",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Windraveled Cover",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cloudy Windraveled Drapes",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shadowskin Gloves",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Barbaric Belt",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Comfortable Leather Hat",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dusky Boots",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Leather Gloves",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prowler's Leather Gloves",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skirmisher's Leather Gloves",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skulker's Leather Gloves",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Leather Gloves",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stalker's Leather Gloves",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Swift Boots",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thick Armor Kit",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warden's Leather Gloves",
+      "skill": {
+        "orange": 175
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nightscape Headband",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nightscape Tunic",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Turtle Scale Gloves",
+      "skill": {
+        "orange": 180
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Forceful Thick Armor Kit",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mystic Thick Armor Kit",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nightscape Shoulders",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Turtle Scale Bracers",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Turtle Scale Breastplate",
+      "skill": {
+        "orange": 185
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Big Voodoo Robe",
+      "skill": {
+        "orange": 190
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Big Voodoo Mask",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Guardian Leather Bracers",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tough Scorpid Bracers",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tough Scorpid Breastplate",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wild Leather Shoulders",
+      "skill": {
+        "orange": 195
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Faintly Glowing Leather",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Leather Shoes",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Mail Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prowler's Leather Shoes",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skirmisher's Mail Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skulker's Leather Shoes",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Leather Shoes",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Mail Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stalker's Mail Boots",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warden's Leather Shoes",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Quickdraw Quiver",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Thick Leather Ammo Pouch",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tough Scorpid Gloves",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wild Leather Helmet",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wild Leather Vest",
+      "skill": {
+        "orange": 200
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nightscape Pants",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Turtle Scale Gloves",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Turtle Scale Helm",
+      "skill": {
+        "orange": 205
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Mail Shoulders",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skirmisher's Mail Shoulders",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Mail Shoulders",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stalker's Mail Shoulders",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Leather Shoulders",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Nightscape Boots",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prowler's Leather Shoulders",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skulker's Leather Shoulders",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Leather Shoulders",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tough Scorpid Boots",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Turtle Scale Breastplate",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Turtle Scale Leggings",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warden's Leather Shoulders",
+      "skill": {
+        "orange": 210
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Big Voodoo Pants",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Big Voodoo Cloak",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Big Voodoo Robe",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tough Scorpid Shoulders",
+      "skill": {
+        "orange": 215
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Big Voodoo Mask",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tough Scorpid Leggings",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wild Leather Boots",
+      "skill": {
+        "orange": 220
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dragonscale Gauntlets",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Mail Bracers",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skirmisher's Mail Bracers",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Mail Bracers",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stalker's Mail Bracers",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wolfshead Helm",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rugged Leather",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cured Rugged Hide",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glowing Gneuro-Linked Cowl",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glowing Hyperconductive Scale Coif",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gneuro-Conductive Channeler's Hood",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rad-Resistant Scale Hood",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Rugged Armor Kit",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Leather Bracers",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prowler's Leather Bracers",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skulker's Leather Bracers",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Leather Bracers",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tough Scorpid Helm",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warden's Leather Bracers",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wild Leather Cloak",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wild Leather Leggings",
+      "skill": {
+        "orange": 225
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gauntlets of the Sea",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Charged Scorpid Belt",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Supple Scorpid Boots",
+      "skill": {
+        "orange": 230
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Forceful Rugged Armor Kit",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mystic Rugged Armor Kit",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Suede Shoes",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Dragonscale Breastplate",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Leather Boots",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Mail Sabatons",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prowler's Leather Boots",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skirmisher's Mail Sabatons",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skulker's Leather Boots",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Leather Boots",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Mail Sabatons",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stalker's Mail Sabatons",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tooled Leather Belt",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warden's Leather Boots",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wicked Leather Gauntlets",
+      "skill": {
+        "orange": 235
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Suede Gloves",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Charged Scorpid Helm",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Chimeric Gloves",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Scorpid Vest",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Supple Scorpid Leggings",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tooled Leather Boots",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wicked Leather Bracers",
+      "skill": {
+        "orange": 240
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Dragonscale Leggings",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ironfeather Shoulders",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Living Shoulders",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Leather Gauntlets",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Volcanic Leggings",
+      "skill": {
+        "orange": 245
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Cacophonous Chain Shoulderguards",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Membrane of Dark Neurosis",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Paranoia Mantle",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Screaming Chain Pauldrons",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shoulderpads of Obsession",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shrieking Spaulders",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wailing Chain Mantle",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Feathered Breastplate",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Helm of Fire",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Leather Gauntlets",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Mail Gauntlets",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prowler's Leather Gauntlets",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skirmisher's Mail Gauntlets",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skulker's Leather Gauntlets",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Leather Gauntlets",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Mail Gauntlets",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stalker's Mail Gauntlets",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warden's Leather Gauntlets",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Huntsman's Clasp",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Huntsman's Wristguards",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Infiltrator's Belt",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Infiltrator's Bracers",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Charged Scorpid Shoulders",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Chimeric Boots",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frostsaber Boots",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Scorpid Gauntlets",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Leather Waistguard",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mender's Mail Belt",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Prowler's Leather Waistguard",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Leather Bracers",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skirmisher's Mail Belt",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skulker's Leather Waistguard",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Leather Waistguard",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Skycaller's Mail Belt",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stalker's Mail Belt",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormshroud Pants",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Supple Scorpid Bracers",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warbear Harness",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warden's Leather Waistguard",
+      "skill": {
+        "orange": 250
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dragonscale Breastplate",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Scorpid Bracers",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Suede Pants",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Charged Scorpid Bracers",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Charged Scorpid Gauntlets",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Chimeric Leggings",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Scorpid Belt",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Scorpid Boots",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Leather Belt",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Supple Scorpid Belt",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Supple Scorpid Shoulders",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tooled Leather Armor",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wicked Leather Headband",
+      "skill": {
+        "orange": 255
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Huntsman's Boots",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Huntsman's Handguards",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Infiltrator's Gloves",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Infiltrator's Shoes",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Dragonscale Breastplate",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Suede Shoulders",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Charged Scorpid Vest",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frostsaber Leggings",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Scorpid Leggings",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Living Green Dragonscale Breastplate",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Living Leggings",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormshroud Armor",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Supple Scorpid Helm",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tooled Leather Gauntlets",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Volcanic Breastplate",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warbear Woolies",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wicked Leather Boots",
+      "skill": {
+        "orange": 260
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Dragonscale Breastplate",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Suede Armor",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Quest",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Chimeric Vest",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dawn Treaders",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Devilsaur Gauntlets",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ironfeather Breastplate",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Might of the Timbermaw",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Leather Headband",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tooled Leather Crown",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wicked Leather Pants",
+      "skill": {
+        "orange": 265
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wildthorn Mail",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Huntsman's Legguards",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Infiltrator's Trousers",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Dragonscale Shoulders",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Suede Belt",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Charged Scorpid Leggings",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frostsaber Gloves",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Scorpid Helm",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Living Green Dragonscale Leggings",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Masterwork Volcanic Leggings",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormshroud Shoulders",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Supple Scorpid Vest",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tooled Leather Bracers",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wicked Leather Shoulders",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Living Green Dragonscale Gauntlets",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Dragonscale Shoulders",
+      "skill": {
+        "orange": 270
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Ammo Pouch",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Quiver",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Suede Bracers",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Leather Pants",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tooled Leather Epaulets",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wicked Leather Belt",
+      "skill": {
+        "orange": 275
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Green Dragonscale Gauntlets",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Huntsman's Chain",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Huntsman's Coif",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Huntsman's Pauldrons",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Infiltrator's Bandana",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Infiltrator's Shoulderpads",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scarlet Infiltrator's Vest",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Suede Hat",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Charged Scorpid Boots",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Scorpid Shoulders",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Supple Scorpid Sabatons",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tooled Leather Pants",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Volcanic Shoulders",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wicked Leather Armor",
+      "skill": {
+        "orange": 280
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Gordok Ogre Suit",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Synthetic Gordok Ogre Suit",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bileblister Claws",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Broodwatcher's Clenchers",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hivethrasher's Claws",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scalegut Clenchers",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Honed Blue Dragonscale Breastplate",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Masterwork Volcanic Breastplate",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Leather Armor",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Runic Leather Shoulders",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Winter Boots",
+      "skill": {
+        "orange": 285
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Timbermaw Belt",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bileblister Girdle",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Broodwatcher's Belt",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hivethrasher's Girdle",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scalegut Belt",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Dragonscale Leggings",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Devilcore Gauntlets",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Devilsaur Leggings",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Frostsaber Tunic",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Girdle of Insight",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hardened Black Dragonscale Breastplate",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Living Breastplate",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mongoose Boots",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Dragonscale Breastplate",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Stormshroud Gloves",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Swift Flight Bracers",
+      "skill": {
+        "orange": 290
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Storm Gauntlets",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bileblister Boots",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Broodwatcher's Treaders",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hivethrasher's Boots",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Scalegut Treaders",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Corehound Boots",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Honed Blue Dragonscale Shoulders",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Timbermaw Brawlers",
+      "skill": {
+        "orange": 295
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Helm of the Great Chief",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Invulnerable Mail",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sewing Machine",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Heavy Timbermaw Boots",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Elderwild Pants",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Elderwild Waistcord",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Eternity Pauldrons",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mourning Handguards",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Outlaw's Collar",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Tranquil Wristguards",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wild Leather Armor Kit",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Dragonscale Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Trainer",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Golden Mantle of the Dawn",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grimstitch Boots",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grimstitch Gloves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grimstitch Pants",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grimstitch Spaulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Boots",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Grips",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Handguards",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Kilt",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Legguards",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Mantle",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Mitts",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Pauldrons",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Sandals",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Shoulderpads",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Spaulderss",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Stompers",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Treads",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Grovekeeper Trousers",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Boots",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Epaulets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Gloves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Greaves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Grips",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Kilt",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Mantle",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Pants",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Spaulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spiritcaller Treads",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wildstalker's Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wildstalker's Greaves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wildstalker's Legguards",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Wildstalker's Spaulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Dragonscale Boots",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Black Dragonscale Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blood Tiger Breastplate",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blood Tiger Shoulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Blue Dragonscale Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Brilliant Chromatic Cloak",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Chromatic Cloak",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Chromatic Gauntlets",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Core Armor Kit",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Corehound Belt",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dawn Armor",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Devilcore Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Girdle of Arcane Insight",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hardened Black Dragonscale Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hardened Black Dragonscale Shoulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Hide of the Wild",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Ironfeather Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Lava Belt",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Living Crown",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Mastercrafted Shifting Cloak",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Masterwork Volcanic Shoulders",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Molten Belt",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Molten Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Primal Batskin Bracers",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Primal Batskin Gloves",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Primal Batskin Jerkin",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Vendor",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Pristine Scorpid Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Red Dragonscale Leggings",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Shifting Cloak",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Swift Flight Vambraces",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "Drop",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Timbermaw Tunic",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Warbear Helm",
+      "skill": {
+        "orange": 300
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": true,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spitfire Gauntlets",
+      "skill": {
+        "orange": 305
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sandstalker Bracers",
+      "skill": {
+        "orange": 310
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sandstalker Breastplate",
+      "skill": {
+        "orange": 310
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sandstalker Gauntlets",
+      "skill": {
+        "orange": 310
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spitfire Bracers",
+      "skill": {
+        "orange": 310
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spitfire Breastplate",
+      "skill": {
+        "orange": 310
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bramblewood Belt",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bramblewood Belt",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bramblewood Boots",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bramblewood Boots",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bramblewood Helm",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Bramblewood Helm",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreamscale Breastplate",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreamscale Breastplate",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Dreamscale Kilt",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Glowing Chitin Armor Kit",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Honed Blue Dragonscale Leggings",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icy Scale Bracers",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icy Scale Bracers",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icy Scale Breastplate",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icy Scale Breastplate",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icy Scale Gauntlets",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Icy Scale Gauntlets",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Onyxia Scale Cloak",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Polar Bracers",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Polar Bracers",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Polar Gloves",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Polar Gloves",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Polar Tunic",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Polar Tunic",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Razorbramble Cowl",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Razorbramble Leathers",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Razorbramble Shoulderpads",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sandstalker Bracers",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sandstalker Breastplate",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sandstalker Gauntlets",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Sharpened Chitin Armor Kit",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spitfire Bracers",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spitfire Breastplate",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    },
+    {
+      "name": "Spitfire Gauntlets",
+      "skill": {
+        "orange": 320
+      },
+      "reagents": [],
+      "learnedFrom": "?",
+      "isNew": false,
+      "type": null,
+      "wikiOnly": true
+    }
+  ],
+  "leveling": null
+}

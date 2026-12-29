@@ -1,0 +1,4139 @@
+{
+  "title": "Forever_leatherworking_patterns",
+  "revid": 7013105,
+  "fetched": "2026-12-29",
+  "license": "CC BY-SA 4.0",
+  "url": "https://warcraft.wiki.gg/wiki/Forever_leatherworking_patterns",
+  "rows": [
+    {
+      "name": "Light Leather",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Automatic"
+    },
+    {
+      "name": "Light Armor Kit",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Automatic"
+    },
+    {
+      "name": "Handstitched Leather Boots",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Automatic"
+    },
+    {
+      "name": "Handstitched Leather Bracers",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Automatic"
+    },
+    {
+      "name": "Handstitched Leather Cloak",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Automatic"
+    },
+    {
+      "name": "Handstitched Leather Vest",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Automatic"
+    },
+    {
+      "name": "Handstitched Leather Pants",
+      "skill": 15,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Camp Tent",
+      "skill": 20,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Handstitched Leather Belt",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Light Leather Quiver",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Small Leather Ammo Pouch",
+      "skill": 25,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Light Leather Reagent Bag",
+      "skill": 30,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Cured Light Hide",
+      "skill": 30,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Rugged Leather Pants",
+      "skill": 30,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Black Whelp Slippers",
+      "skill": 35,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dark Leather Boots",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Moonglow Boots",
+      "skill": 35,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Murloc Scale Shoes",
+      "skill": 35,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Embossed Leather Vest",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Kodo Hide Bag",
+      "skill": 35,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Embossed Leather Cloak",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Embossed Leather Gloves",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "White Leather Jerkin",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Light Leather Bracers",
+      "skill": 45,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Gustwoven Belt",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Gustwoven Bracers",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Windraveled Armguards",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Windraveled Strap",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Gustwoven Belt",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Gustwoven Bracers",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Windraveled Armguards",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Windraveled Strap",
+      "skill": 50,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fine Leather Cloak",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Embossed Leather Boots",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Embossed Leather Pants",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Fine Leather Gloves",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Azure Gustwoven Boots",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Gustwoven Gloves",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Windraveled Footwraps",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Windraveled Mitts",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Gustwoven Boots",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Gustwoven Gloves",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Windraveled Footwraps",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Windraveled Mitts",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fine Leather Belt",
+      "skill": 55,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Gustwoven Harness",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Gustwoven Trousers",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Windraveled Jerkin",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Windraveled Pants",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Gustwoven Harness",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Gustwoven Trousers",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Windraveled Jerkin",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Windraveled Pants",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Brawler's Leather Belt",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Defender's Leather Belt",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fine Leather Tunic",
+      "skill": 60,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Stormrider's Leather Belt",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Totemic Leather Belt",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Trapper's Leather Belt",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wisdom's Leather Belt",
+      "skill": 60,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Moonglow Vest",
+      "skill": 65,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Deviate Scale Cloak",
+      "skill": 65,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fine Leather Boots",
+      "skill": 65,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Murloc Scale Belt",
+      "skill": 65,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Light Leather Pants",
+      "skill": 70,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Murloc Scale Breastplate",
+      "skill": 70,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Medium Leather",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Cured Medium Hide",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Medium Armor Kit",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Black Whelp Cloak",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Black Whelp Tunic",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Brawler's Leather Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Dark Leather Tunic",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Defender's Leather Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Gray Leather Boots",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Hillman's Leather Vest",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Stormrider's Leather Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Totemic Leather Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Trapper's Leather Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Wisdom's Leather Gloves",
+      "skill": 75,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Brawler's Leather Armor",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Defender's Leather Armor",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Stormrider's Leather Armor",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Totemic Leather Armor",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Trapper's Leather Armor",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Wisdom's Leather Armor",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Forceful Medium Armor Kit",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mystic Medium Armor Kit",
+      "skill": 80,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Deviate Scale Gloves",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Fine Leather Pants",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Brawler's Leather Boots",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dark Leather Cloak",
+      "skill": 85,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Defender's Leather Boots",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Stormrider's Leather Boots",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Totemic Leather Boots",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Trapper's Leather Boots",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wisdom's Leather Boots",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dark Leather Pants",
+      "skill": 90,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Deviate Scale Belt",
+      "skill": 90,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Nimble Leather Gloves",
+      "skill": 95,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Red Whelp Gloves",
+      "skill": 95,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Toughened Leather Armor",
+      "skill": 95,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Hillman's Belt",
+      "skill": 95,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Dark Leather Gloves",
+      "skill": 95,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Brawler's Leather Hood",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Dark Leather Belt",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Defender's Leather Hood",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Fletcher's Gloves",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Stormrider's Leather Hood",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Totemic Leather Hood",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Trapper's Leather Hood",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Wisdom's Leather Hood",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Brawler's Leather Pants",
+      "skill": 105,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Defender's Leather Pants",
+      "skill": 105,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Stormrider's Leather Pants",
+      "skill": 105,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Totemic Leather Pants",
+      "skill": 105,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Trapper's Leather Pants",
+      "skill": 105,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Wisdom's Leather Pants",
+      "skill": 105,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Hillman's Shoulders",
+      "skill": 105,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Brawler's Leather Tunic",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Defender's Leather Tunic",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Earthen Leather Shoulders",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Herbalist's Gloves",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hillman's Leather Boots",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Stormrider's Leather Tunic",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Totemic Leather Tunic",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Toughened Leather Gloves",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Trapper's Leather Tunic",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wisdom's Leather Tunic",
+      "skill": 110,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dark Leather Shoulders",
+      "skill": 115,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Pilferer's Gloves",
+      "skill": 115,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Earthen Gloves",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hillman's Leather Gloves",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Leather",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Cured Heavy Hide",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Armor Kit",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Leather Ammo Pouch",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Quiver",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Hillman's Cloak",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Barbaric Gloves",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Brawler's Leather Legguards",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Defender's Leather Kilt",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Stormrider's Leather Kilt",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Totemic Leather Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Trapper's Leather Legguards",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Wisdom's Leather Leggings",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Brawler's Leather Helm",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Defender's Leather Helm",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Stormrider's Leather Helm",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Totemic Leather Helm",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Trapper's Leather Helm",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Wisdom's Leather Helm",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Green Leather Armor",
+      "skill": 130,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Barbaric Bracers",
+      "skill": 130,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Forceful Heavy Armor Kit",
+      "skill": 135,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Green Leather Belt",
+      "skill": 135,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Guardian Pants",
+      "skill": 135,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Mystic Heavy Armor Kit",
+      "skill": 135,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tanning Rack",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Dusky Leather Leggings",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Raptor Hide Belt",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Raptor Hide Harness",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Barbaric Leggings",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Guardian Belt",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Thick Murloc Armor",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Leather Ball",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mender's Leather Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Prowler's Leather Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skirmisher's Leather Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skulker's Leather Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skycaller's Leather Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Stalker's Leather Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Warden's Leather Belt",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Barbaric Shoulders",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Dusky Leather Armor",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Green Whelp Armor",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Guardian Armor",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Frost Leather Cloak",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Green Leather Bracers",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Void-Touched Leather Gauntlets",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Void-Touched Leather Gloves",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Dusky Bracers",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gem-studded Leather Belt",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Guardian Cloak",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Guardian Pants",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Barbaric Harness",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gloves of the Greatfather",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Green Whelp Bracers",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Guardian Gloves",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Murloc Scale Bracers",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Dusky Belt",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Guardian Belt",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Guardian Leather Bracers",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Cured Thick Hide",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Thick Leather",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Azure Gustwoven Hood",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Gustwoven Spaulders",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Windraveled Cover",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Azure Windraveled Drapes",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Gustwoven Hood",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Gustwoven Spaulders",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Windraveled Cover",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Cloudy Windraveled Drapes",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shadowskin Gloves",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Barbaric Belt",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Comfortable Leather Hat",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Dusky Boots",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mender's Leather Gloves",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Prowler's Leather Gloves",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skirmisher's Leather Gloves",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skulker's Leather Gloves",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skycaller's Leather Gloves",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Stalker's Leather Gloves",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Swift Boots",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Thick Armor Kit",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Warden's Leather Gloves",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Nightscape Headband",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Nightscape Tunic",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Turtle Scale Gloves",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Forceful Thick Armor Kit",
+      "skill": 185,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mystic Thick Armor Kit",
+      "skill": 185,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Nightscape Shoulders",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Turtle Scale Bracers",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Turtle Scale Breastplate",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Big Voodoo Robe",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Big Voodoo Mask",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Guardian Leather Bracers",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Tough Scorpid Bracers",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Tough Scorpid Breastplate",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Wild Leather Shoulders",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Faintly Glowing Leather",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mender's Leather Shoes",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Mender's Mail Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Prowler's Leather Shoes",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Skirmisher's Mail Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Skulker's Leather Shoes",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Skycaller's Leather Shoes",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Skycaller's Mail Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Stalker's Mail Boots",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Warden's Leather Shoes",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Quickdraw Quiver",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Thick Leather Ammo Pouch",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Tough Scorpid Gloves",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Wild Leather Helmet",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Wild Leather Vest",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Nightscape Pants",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Turtle Scale Gloves",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Turtle Scale Helm",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Mender's Mail Shoulders",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skirmisher's Mail Shoulders",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skycaller's Mail Shoulders",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Stalker's Mail Shoulders",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mender's Leather Shoulders",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Nightscape Boots",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Prowler's Leather Shoulders",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skulker's Leather Shoulders",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skycaller's Leather Shoulders",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tough Scorpid Boots",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Turtle Scale Breastplate",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Turtle Scale Leggings",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Warden's Leather Shoulders",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Big Voodoo Pants",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Big Voodoo Cloak",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Big Voodoo Robe",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Tough Scorpid Shoulders",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Big Voodoo Mask",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Tough Scorpid Leggings",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Wild Leather Boots",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Dragonscale Gauntlets",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Mender's Mail Bracers",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skirmisher's Mail Bracers",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skycaller's Mail Bracers",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Stalker's Mail Bracers",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wolfshead Helm",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Rugged Leather",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Cured Rugged Hide",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Glowing Gneuro-Linked Cowl",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Glowing Hyperconductive Scale Coif",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gneuro-Conductive Channeler's Hood",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Rad-Resistant Scale Hood",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Rugged Armor Kit",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Mender's Leather Bracers",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Prowler's Leather Bracers",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skulker's Leather Bracers",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skycaller's Leather Bracers",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tough Scorpid Helm",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Warden's Leather Bracers",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wild Leather Cloak",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Wild Leather Leggings",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Gauntlets of the Sea",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Charged Scorpid Belt",
+      "skill": 230,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Supple Scorpid Boots",
+      "skill": 230,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Forceful Rugged Armor Kit",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mystic Rugged Armor Kit",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Blue Suede Shoes",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Green Dragonscale Breastplate",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mender's Leather Boots",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mender's Mail Sabatons",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Prowler's Leather Boots",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skirmisher's Mail Sabatons",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skulker's Leather Boots",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skycaller's Leather Boots",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skycaller's Mail Sabatons",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Stalker's Mail Sabatons",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tooled Leather Belt",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Warden's Leather Boots",
+      "skill": 235,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wicked Leather Gauntlets",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Blue Suede Gloves",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Charged Scorpid Helm",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Chimeric Gloves",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Heavy Scorpid Vest",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Supple Scorpid Leggings",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Tooled Leather Boots",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Wicked Leather Bracers",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Green Dragonscale Leggings",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Ironfeather Shoulders",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Living Shoulders",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runic Leather Gauntlets",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Volcanic Leggings",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Cacophonous Chain Shoulderguards",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Membrane of Dark Neurosis",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Paranoia Mantle",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Screaming Chain Pauldrons",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Shoulderpads of Obsession",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Shrieking Spaulders",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Wailing Chain Mantle",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Feathered Breastplate",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Helm of Fire",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Mender's Leather Gauntlets",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Mender's Mail Gauntlets",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Prowler's Leather Gauntlets",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Skirmisher's Mail Gauntlets",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Skulker's Leather Gauntlets",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Skycaller's Leather Gauntlets",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Skycaller's Mail Gauntlets",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Stalker's Mail Gauntlets",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Warden's Leather Gauntlets",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Scarlet Huntsman's Clasp",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Huntsman's Wristguards",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Infiltrator's Belt",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Infiltrator's Bracers",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Charged Scorpid Shoulders",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Chimeric Boots",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Frostsaber Boots",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Heavy Scorpid Gauntlets",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mender's Leather Waistguard",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mender's Mail Belt",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Prowler's Leather Waistguard",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runic Leather Bracers",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Skirmisher's Mail Belt",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skulker's Leather Waistguard",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skycaller's Leather Waistguard",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Skycaller's Mail Belt",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Stalker's Mail Belt",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Stormshroud Pants",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Supple Scorpid Bracers",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Warbear Harness",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Warden's Leather Waistguard",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dragonscale Breastplate",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Scorpid Bracers",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Blue Suede Pants",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Charged Scorpid Bracers",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Charged Scorpid Gauntlets",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Chimeric Leggings",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Scorpid Belt",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Scorpid Boots",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Runic Leather Belt",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Supple Scorpid Belt",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Supple Scorpid Shoulders",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Tooled Leather Armor",
+      "skill": 255,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wicked Leather Headband",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Huntsman's Boots",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Huntsman's Handguards",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Infiltrator's Gloves",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Infiltrator's Shoes",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blue Dragonscale Breastplate",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Blue Suede Shoulders",
+      "skill": 260,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Charged Scorpid Vest",
+      "skill": 260,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Frostsaber Leggings",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Scorpid Leggings",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Living Green Dragonscale Breastplate",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Living Leggings",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Stormshroud Armor",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Supple Scorpid Helm",
+      "skill": 260,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Tooled Leather Gauntlets",
+      "skill": 260,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Volcanic Breastplate",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Warbear Woolies",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wicked Leather Boots",
+      "skill": 260,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Black Dragonscale Breastplate",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Blue Suede Armor",
+      "skill": 265,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Chimeric Vest",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Dawn Treaders",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Devilsaur Gauntlets",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Ironfeather Breastplate",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Might of the Timbermaw",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runic Leather Headband",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tooled Leather Crown",
+      "skill": 265,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Wicked Leather Pants",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Wildthorn Mail",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Huntsman's Legguards",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Infiltrator's Trousers",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blue Dragonscale Shoulders",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blue Suede Belt",
+      "skill": 270,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Charged Scorpid Leggings",
+      "skill": 270,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Frostsaber Gloves",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Heavy Scorpid Helm",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Living Green Dragonscale Leggings",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Masterwork Volcanic Leggings",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Stormshroud Shoulders",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Supple Scorpid Vest",
+      "skill": 270,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tooled Leather Bracers",
+      "skill": 270,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Wicked Leather Shoulders",
+      "skill": 270,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Living Green Dragonscale Gauntlets",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Black Dragonscale Shoulders",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Ammo Pouch",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Scarlet Quiver",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Blue Suede Bracers",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Runic Leather Pants",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Tooled Leather Epaulets",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Wicked Leather Belt",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Green Dragonscale Gauntlets",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Scarlet Huntsman's Chain",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Huntsman's Coif",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Huntsman's Pauldrons",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Infiltrator's Bandana",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Infiltrator's Shoulderpads",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scarlet Infiltrator's Vest",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Blue Suede Hat",
+      "skill": 280,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Charged Scorpid Boots",
+      "skill": 280,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Heavy Scorpid Shoulders",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Supple Scorpid Sabatons",
+      "skill": 280,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Tooled Leather Pants",
+      "skill": 280,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Volcanic Shoulders",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Wicked Leather Armor",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Gordok Ogre Suit",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Synthetic Gordok Ogre Suit",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Bileblister Claws",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Broodwatcher's Clenchers",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Hivethrasher's Claws",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Scalegut Clenchers",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Honed Blue Dragonscale Breastplate",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Masterwork Volcanic Breastplate",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runic Leather Armor",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runic Leather Shoulders",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Winter Boots",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Heavy Timbermaw Belt",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bileblister Girdle",
+      "skill": 290,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Broodwatcher's Belt",
+      "skill": 290,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Hivethrasher's Girdle",
+      "skill": 290,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Scalegut Belt",
+      "skill": 290,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Black Dragonscale Leggings",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Devilcore Gauntlets",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Devilsaur Leggings",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Frostsaber Tunic",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Girdle of Insight",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hardened Black Dragonscale Breastplate",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Living Breastplate",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mongoose Boots",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Red Dragonscale Breastplate",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Stormshroud Gloves",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Swift Flight Bracers",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Storm Gauntlets",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Bileblister Boots",
+      "skill": 295,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Broodwatcher's Treaders",
+      "skill": 295,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Hivethrasher's Boots",
+      "skill": 295,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Scalegut Treaders",
+      "skill": 295,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Corehound Boots",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Honed Blue Dragonscale Shoulders",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Timbermaw Brawlers",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Helm of the Great Chief",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Invulnerable Mail",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Sewing Machine",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Heavy Timbermaw Boots",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Elderwild Pants",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Elderwild Waistcord",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Eternity Pauldrons",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Mourning Handguards",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Outlaw's Collar",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Tranquil Wristguards",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Wild Leather Armor Kit",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Blue Dragonscale Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Golden Mantle of the Dawn",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grimstitch Boots",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grimstitch Gloves",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grimstitch Pants",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grimstitch Spaulders",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Boots",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Grips",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Handguards",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Kilt",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Legguards",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Mantle",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Mitts",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Pauldrons",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Sandals",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Shoulderpads",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Spaulderss",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Stompers",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Treads",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Grovekeeper Trousers",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Boots",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Epaulets",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Gloves",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Greaves",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Grips",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Kilt",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Mantle",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Pants",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Spaulders",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Spiritcaller Treads",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wildstalker's Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wildstalker's Greaves",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wildstalker's Legguards",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Wildstalker's Spaulders",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Black Dragonscale Boots",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Black Dragonscale Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Blood Tiger Breastplate",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Blood Tiger Shoulders",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Blue Dragonscale Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Brilliant Chromatic Cloak",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Chromatic Cloak",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Chromatic Gauntlets",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Core Armor Kit",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Corehound Belt",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dawn Armor",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Devilcore Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Girdle of Arcane Insight",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hardened Black Dragonscale Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hardened Black Dragonscale Shoulders",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hide of the Wild",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Ironfeather Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Lava Belt",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Living Crown",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Mastercrafted Shifting Cloak",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Masterwork Volcanic Shoulders",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Molten Belt",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Molten Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Primal Batskin Bracers",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Primal Batskin Gloves",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Primal Batskin Jerkin",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pristine Scorpid Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Red Dragonscale Leggings",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Shifting Cloak",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Swift Flight Vambraces",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Timbermaw Tunic",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Warbear Helm",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Spitfire Gauntlets",
+      "skill": 305,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sandstalker Bracers",
+      "skill": 310,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sandstalker Breastplate",
+      "skill": 310,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sandstalker Gauntlets",
+      "skill": 310,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Spitfire Bracers",
+      "skill": 310,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Spitfire Breastplate",
+      "skill": 310,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Bramblewood Belt",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Bramblewood Belt",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Bramblewood Boots",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Bramblewood Boots",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Bramblewood Helm",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Bramblewood Helm",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Dreamscale Breastplate",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Dreamscale Breastplate",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Dreamscale Kilt",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Glowing Chitin Armor Kit",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Honed Blue Dragonscale Leggings",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icy Scale Bracers",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icy Scale Bracers",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icy Scale Breastplate",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icy Scale Breastplate",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icy Scale Gauntlets",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Icy Scale Gauntlets",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Onyxia Scale Cloak",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Polar Bracers",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Polar Bracers",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Polar Gloves",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Polar Gloves",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Polar Tunic",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Polar Tunic",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Razorbramble Cowl",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Razorbramble Leathers",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Razorbramble Shoulderpads",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sandstalker Bracers",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sandstalker Breastplate",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sandstalker Gauntlets",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Sharpened Chitin Armor Kit",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Spitfire Bracers",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Spitfire Breastplate",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Spitfire Gauntlets",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    }
+  ]
+}

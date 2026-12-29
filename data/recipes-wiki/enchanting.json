@@ -1,0 +1,1794 @@
+{
+  "title": "Forever_enchanting_formulas",
+  "revid": 7012684,
+  "fetched": "2026-12-29",
+  "license": "CC BY-SA 4.0",
+  "url": "https://warcraft.wiki.gg/wiki/Forever_enchanting_formulas",
+  "rows": [
+    {
+      "name": "Runed Copper Rod",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Dust to Motes",
+      "skill": 1,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Novice's Practice Wand",
+      "skill": 1,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lesser Magic Wand",
+      "skill": 10,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Chest - Inferior Stamina",
+      "skill": 15,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Inferior Stamina",
+      "skill": 20,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Enchanted Lute",
+      "skill": 20,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Enchant Chest - Minor Intellect",
+      "skill": 20,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Chest - Minor Absorption",
+      "skill": 40,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Minor Wizard Oil",
+      "skill": 45,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Cloak - Minor Resistance",
+      "skill": 45,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Minor Stamina",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Minor Spirit",
+      "skill": 60,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Chest - Lesser Stamina",
+      "skill": 60,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Minor Intellect",
+      "skill": 70,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Cloak - Minor Protection",
+      "skill": 70,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Greater Magic Wand",
+      "skill": 70,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Minor Deflect",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Bracer - Minor Agility",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Minor Strength",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Chest - Lesser Intellect",
+      "skill": 80,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Bracer - Minor Healing Power",
+      "skill": 90,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Weapon - Minor Beastslayer",
+      "skill": 90,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Weapon - Minor Striking",
+      "skill": 90,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Blackfathom Mana Oil",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Intellect",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant 2H Weapon - Minor Impact",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Runed Silver Rod",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Shield - Minor Stamina",
+      "skill": 105,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Spirit",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Cloak - Minor Agility",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Cloak - Lesser Protection",
+      "skill": 115,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Shield - Lesser Protection",
+      "skill": 115,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Scroll of Spatial Mending",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Spirit",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Chest - Stamina",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Boots - Minor Agility",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Boots - Minor Stamina",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Cloak - Lesser Fire Resistance",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Magic Mushroom",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Polished Driftwood Icon",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tenets of the Silver Hand",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Stamina",
+      "skill": 130,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Shield - Lesser Spirit",
+      "skill": 130,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Cloak - Lesser Shadow Resistance",
+      "skill": 135,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Arcane Salvager",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Weapon - Insight",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Weapon - Recovery",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Weapon - Revelation",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Glimmering Staff",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Orb of Mystic Insight",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Orb of Souls",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Soulstaff",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Agility",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Strength",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Chest - Lesser Absorption",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Weapon - Lesser Striking",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Impact",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Chest - Intellect",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Gloves - Fishing",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Gloves - Herbalism",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Gloves - Mining",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Minor Mana Oil",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Intellect",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Chest - Minor Stats",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Runed Golden Rod",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Cloak - Defense",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Shield - Lesser Stamina",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lesser Mystic Wand",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Boots - Lesser Agility",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Chest - Greater Stamina",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Spirit",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Boots - Lesser Stamina",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Deflection",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Bracer - Stamina",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Cloak - Fire Resistance",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Weapon - Lesser Beastslayer",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Weapon - Lesser Elemental Slayer",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Greater Mystic Wand",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Strength",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Shield - Spirit",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Chest - Greater Intellect",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Twisted Nether Wand",
+      "skill": 185,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Boots - Lesser Spirit",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Weapon - Winter's Might",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Bracer - Agility (Forever)",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Shield - Lesser Block",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Weapon - Striking",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lesser Wizard Oil",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant 2H Weapon - Impact",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Chest - Lesser Stats",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Gloves - Skinning",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Runed Truesilver Rod",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Healing Power",
+      "skill": 205,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Enchant Cloak - Greater Defense",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Cloak - Resistance",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Necklace - Agility",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Necklace - Deflection",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Necklace - Healing Power",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Necklace - Spell Power",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Necklace - Strength",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Talons of Wrath",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Totem of Ancestral Protection",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Agility",
+      "skill": 210,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Bracer - Intellect",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Gloves - Agility",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Shield - Stamina",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Dreambough Wand",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Boots - Stamina",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Gloves - Advanced Mining",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Dreamstaff",
+      "skill": 220,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Chest - Absorption",
+      "skill": 220,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Radiant Staff",
+      "skill": 220,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Truesilver Conduit",
+      "skill": 220,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Twisting Essence Jar",
+      "skill": 220,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Strength",
+      "skill": 220,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Bracer - Greater Spirit",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Chest - Superior Stamina",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Weapon - Dismantle",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Chest - Retricutioner",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Sigil of Innovation",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Boots - Minor Speed",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Gloves - Advanced Herbalism",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Gloves - Strength",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Chest - Superior Intellect",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Shield - Greater Spirit",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Weapon - Demonslaying",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Boots - Agility",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Deflection",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Shield - Frost Resistance",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant 2H Weapon - Greater Impact",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Greater Agility",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Bracer - Greater Strength",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Bracer - Greater Stamina",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Chest - Stats",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Weapon - Greater Striking",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lesser Eternal Wand",
+      "skill": 245,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Sigil of Living Dreams",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Enchanted Leather",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchanted Thorium",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lesser Mana Oil",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Gloves - Advanced Skinning",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Gloves - Minor Haste",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Enchant Gloves - Riding Skill",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Bracer - Greater Intellect",
+      "skill": 255,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Boots - Greater Stamina",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Cloak - Greater Resistance",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Shield - Greater Stamina",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Weapon - Fiery Weapon",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Smoking Heart of the Mountain",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Bracer - Superior Spirit",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Gloves - Greater Agility",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Conductive Shield Coating",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Greater Eternal Wand",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Wizard Oil",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Boots - Spirit",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Chest - Major Stamina",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Brilliant Wand",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Shield - Superior Spirit",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant 2H Weapon - Grand Arcanist",
+      "skill": 280,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant 2H Weapon - Grand Inquisitor",
+      "skill": 280,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant 2H Weapon - Grand Crusader",
+      "skill": 280,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant 2H Weapon - Grand Sorcerer",
+      "skill": 280,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Dormant Heart of the Mountain",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Frozen Heart of the Mountain",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Molten Heart of the Mountain",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Cloak - Superior Defense",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Weapon - Icy Chill",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant 2H Weapon - Strength",
+      "skill": 290,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Sigil of Flowing Waters",
+      "skill": 290,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant 2H Weapon - Agility",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Bracer - Mana Regeneration",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Chest - Major Intellect",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Weapon - Agility",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Weapon - Strength",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Runed Arcanite Rod",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Gloves - Lotus Claw",
+      "skill": 290,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant 2H Weapon - Superior Impact",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Boots - Greater Agility",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Bracer - Superior Agility",
+      "skill": 295,
+      "type": null,
+      "isNew": true,
+      "source": null
+    },
+    {
+      "name": "Enchant Bracer - Superior Strength",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Gloves- Greater Strength",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Weapon - Unholy Weapon",
+      "skill": 295,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Arcane Forge",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": null
+    },
+    {
+      "name": "Idol of Swiftness",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": null
+    },
+    {
+      "name": "Idol of the Ursine Twins",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": null
+    },
+    {
+      "name": "Libram of Infusion",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": null
+    },
+    {
+      "name": "Steadfast Libram",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": null
+    },
+    {
+      "name": "Torch of Light",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": null
+    },
+    {
+      "name": "Totem of Urgency",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": null
+    },
+    {
+      "name": "Brilliant Mana Oil",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Brilliant Wizard Oil",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Magnificant Trollshine",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant 2H Weapon - Major Intellect",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant 2H Weapon - Major Spirit",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant 2H Weapon - Mighty Healing Power",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant 2H Weapon - Might Spell Power",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant 2H Weapon - Spellblasting",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Bracer - Greater Spellpower",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Bracer - Healing Power",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Bracer - Superior Deflection",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Bracer - Superior Intellect",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Bracer - Superior Stamina",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Chest - Greater Stats",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Cloak - Agility",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Cloak - Dodge",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Cloak - Greater Fire Resistance",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Cloak - Greater Nature Resistance",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Cloak - Subtlety",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Gloves - Arcane Power",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Gloves - Fire Power",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Gloves - Frost Power",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Gloves - Holy Power",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Gloves - Natural Power",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Gloves - Shadow Power",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Gloves - Superior Agility",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Gloves - Superior Strength",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Gloves - Threat",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Off-Hand - Excellent Spirit",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Off-Hand - Superior Intellect",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Off-Hand - Wisdom",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Shield - Critical Strike",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Shield - Excellent Stamina",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Shield - Law of Nature",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Weapon - Crusader",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Weapon - Lifestealing",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Weapon - Mighty Intellect",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Weapon - Mighty Spirit",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Weapon - Spell Power",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchant Weapon - Superior Striking",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Enchanted Repellent",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Idol of the Dream",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Libram of Holy Alacrity",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Scroll: Wrath of the Swarm",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Totem of Thunder",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Enchant Bracer - Agility",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Bracer - Spell Power",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchant Chest - Living Stats",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchanted Mushroom",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchanted Prayer Tome",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchanted Stopwatch",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Enchanted Totem",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Idol of Feline Ferocity",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Idol of Sidereal Wrath",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Idol of Ursin Power",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Libram of Righteousness",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Libram of Sanctity",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Libram of the Exorcist",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Lodestone of Retaliation",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Ruby-Encrusted Broach",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Speedstone",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Tear of the Dreamer",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Totem of Flowing Magma",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Totem of Pyroclastic Thunder",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Totem of Thunderous Strikes",
+      "skill": 320,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    }
+  ]
+}

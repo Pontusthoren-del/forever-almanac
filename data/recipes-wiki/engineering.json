@@ -1,0 +1,1899 @@
+{
+  "title": "Forever_engineering_schematics",
+  "revid": 6947409,
+  "fetched": "2026-12-29",
+  "license": "CC BY-SA 4.0",
+  "url": "https://warcraft.wiki.gg/wiki/Forever_engineering_schematics",
+  "rows": [
+    {
+      "name": "Rough Blasting Powder",
+      "skill": 1,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Reagent Bot",
+      "skill": 20,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "SAF-T Tabs",
+      "skill": 25,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "SAF-T Dynamite",
+      "skill": 25,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Crafted Light Shot",
+      "skill": 30,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Rough Dynamite",
+      "skill": 30,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Handful of Copper Bolts",
+      "skill": 30,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Rough Copper Bomb",
+      "skill": 30,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Arclight Spanner",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Copper Tube",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Rough Boomstick",
+      "skill": 50,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "SAF-T Copper Bomb",
+      "skill": 55,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Crude Scope",
+      "skill": 60,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Harvester Override Signalcaster",
+      "skill": 65,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Copper Modulator",
+      "skill": 65,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Coarse Blasting Powder",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Crafted Heavy Shot",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Coarse Dynamite",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Mechanical Squirrel",
+      "skill": 75,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Satchel of Copper Bombs",
+      "skill": 85,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Target Dummy",
+      "skill": 85,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Silver Contact",
+      "skill": 90,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "EZ-Thro Wrap",
+      "skill": 100,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "EZ-Thro Dynamite",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Practice Lock",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Flying Tiger Goggles",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Small Seaforium Charge",
+      "skill": 100,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Bronze Tube",
+      "skill": 105,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Large Copper Bomb",
+      "skill": 105,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Deadly Blunderbuss",
+      "skill": 105,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Standard Scope",
+      "skill": 110,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Small Bronze Bomb",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Sandpaper",
+      "skill": 120,
+      "type": null,
+      "isNew": true,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lovingly Crafted Boomstick",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Shadow Goggles",
+      "skill": 120,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "9-60 Battery Pack",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Crafted Solid Shot",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Blasting Powder",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Heavy Dynamite",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Small Blue Rocket",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Small Green Rocket",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Small Purple Rocket",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Small Red Rocket",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Small White Rocket",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Small Yellow Rocket",
+      "skill": 125,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Flame Deflector",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Whirring Bronze Gizmo",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gnomish Universal Remote",
+      "skill": 125,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "EZ-Thro Copper Bomb XL",
+      "skill": 130,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Silver-Plated Shotgun",
+      "skill": 130,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Shredder Autosalvage Unit",
+      "skill": 135,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Ornate Spyglass",
+      "skill": 135,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Repair Bot",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Big Bronze Bomb",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Hoof-Shaped Foot Pedal",
+      "skill": 140,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Minor Recombobulator",
+      "skill": 140,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "No Slip SAF-T Padding",
+      "skill": 145,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bronze Framework",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "SAF-T Bronze Bomb",
+      "skill": 145,
+      "type": null,
+      "isNew": true,
+      "source": "Drop"
+    },
+    {
+      "name": "Moonsight Rifle",
+      "skill": 145,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Aquadynamic Fish Attractor",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "SAF-T Jumbo Dynamite",
+      "skill": 150,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Blue Firework",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Green Firework",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Red Firework",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gold Power Core",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Explosive Sheep",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Green Tinted Goggles",
+      "skill": 150,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Ice Deflector",
+      "skill": 155,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Iron Strut",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Discombobulator Ray",
+      "skill": 160,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Goblin Jumper Cables",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Satchel of Bronze Bombs",
+      "skill": 165,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Portable Bronze Mortar",
+      "skill": 165,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Gyrochronatom",
+      "skill": 170,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "SAF-T Bell",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Solid Blasting Powder",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Solid Dynamite",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Large Blue Rocket",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Large Green Rocket",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Large Purple Rocket",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Large Red Rocket",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Large White Rocket",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Large Yellow Rocket",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Compact Harvest Reaper Kit",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gyromatic Micro-Adjustor",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Iron Grenade",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Clanking Cord",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gizmo Girdle",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Serrated Strap",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Whimsical Waistwrap",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bright-Eye Goggles",
+      "skill": 175,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Shafety Sheep",
+      "skill": 175,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Accurate Scope",
+      "skill": 180,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Advanced Target Dummy",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Flash Bomb",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Craftsman's Monocle",
+      "skill": 185,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "EZ-Thro Fireproof Fuse",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Centaur Banner Deployment Device",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "Quest"
+    },
+    {
+      "name": "Big Iron Bomb",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Snowmaster 9000",
+      "skill": 190,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "EZ-Thro Bronze Mortar",
+      "skill": 190,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Mithril Tube",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Goblin Land Mine",
+      "skill": 195,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "EZ-Thro Dynamite II",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Polished Truesilver Gears",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "EZ-Thro Grenade",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Large Seaforium Charge",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mechanical Repair Kit",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Unstable Trigger",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Bent Goggles",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dented Goggles",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Floppy Goggles",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Stuckbutton Goggles",
+      "skill": 200,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gnomish Cloaking Device",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mechanical Dragonling",
+      "skill": 200,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Goblin Rocket Fuel Recipe",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Inlaid Mithril Cylinder Plans",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Lil' Smoky",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Pet Bombling",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Soul Vessel",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Goblin Sapper Charge",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Fire Goggles",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gnomish Shrink Ray",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Goblin Construction Helmet",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Goblin Mining Helmet",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Mithril Blunderbuss",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "The Mortar: Reloaded",
+      "skill": 205,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Hi-Impact Mithril Slugs",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Deadly Scope",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gnomish Goggles",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gnomish Net-o-Matic Projector",
+      "skill": 210,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "SAF-T Casing",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "SAF-T Bomb",
+      "skill": 215,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Mithril Casing",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Mithril Frag Bomb",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gnomish Harm Prevention Belt",
+      "skill": 215,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Catseye Ultra Goggles",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mithril Heavy-bore Rifle",
+      "skill": 220,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Goblin Mortar",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Ez-Thro Radiation Bomb",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "High-Yield Radiation Bomb",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Hyperconductive Goldwap",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Whirling Truesilver Gearwall",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Blue Rocket Cluster",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Green Rocket Cluster",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Purple Rocket Cluster",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Red Rocket Cluster",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "White Rocket Cluster",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Yellow Rocket Cluster",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Compact Critter Carrier",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Emergency Field Cloak",
+      "skill": 225,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Firework Launcher",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Gnomish Rocket Boots",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Goblin Rocket Boots",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Parachute Cloak",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Spellpower Goggles Xtreme",
+      "skill": 225,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Goblin Bomb Dispenser",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Satchel of Iron Bombs",
+      "skill": 230,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Deepdive Helmet",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gnomish Battle Chicken",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Rose Colored Goggles",
+      "skill": 230,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Hi-Explosive Bomb",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "The Big One",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Gnomish Mind Control Cap",
+      "skill": 235,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "EZ-Thro Tru-Trigger",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Tru-Trigger Frag Bomb",
+      "skill": 240,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Gnomish Death Ray",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Goblin Dragon Gun",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Sniper Scope",
+      "skill": 240,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Mithril Gyro-Shot",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Goblin Rocket Helmet",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Green Lens",
+      "skill": 245,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Void-Powered Invoker's Vambraces",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Void-Powered Protector's Vambraces",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Void-Powered Slayer's Vambraces",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Gnomish Army Knife",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dense Blasting Powder",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Dense Dynamite",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Snake Burst Firework",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Pop-Up Shrub",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Tinkerbox",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Mithril Mechanical Dragonling",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "SAF-T Disposable Parachute",
+      "skill": 250,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Salt Shaker",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "Trainer"
+    },
+    {
+      "name": "Creepy Censor Sensors",
+      "skill": 250,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "World Enlarger",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Truesilver Transformer",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tinkerbox: Magnetic Displacement",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Tinkerbox: Nitro Boosts",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Tinkerbox: Teleport",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Gyrofreeze Ice Reflector",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Thorium Grenade",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Thorium Rifle",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Thorium Widget",
+      "skill": 260,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Unsanctified Grenade",
+      "skill": 260,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Alarm-O-Bot",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Goblin Jumper Cables XL",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Lifelike Mechanical Toad",
+      "skill": 265,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Spellpower Goggles Xtreme Plus",
+      "skill": 270,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Loot-A-Rang",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "SAF-T Tube",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Large Blue Rocket Cluster",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Large Green Rocket Cluster",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Large Purple Rocket Cluster",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Large Red Rocket Cluster",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Large White Rocket Cluster",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Large Yellow Rocket Cluster",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Powerful Seaforium Charge",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "SAF-T Clever Dynamite",
+      "skill": 275,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Major Recombobulator",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Dark Iron Rifle",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Firework Cluster Launcher",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Masterwork Target Dummy",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Steam Tonk Controller",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Quest"
+    },
+    {
+      "name": "Thorium Tube",
+      "skill": 275,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Tinker: Magnetic Displacement",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Tinker: Nitro Boosts",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Tinker: Teleport",
+      "skill": 280,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Dimensional Ripper - Everlook",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Ultrasafe Transporter - Gadgetzan",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "EZ-Thro Shell",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "EZ-Thro Thorium Grenade",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Satchel of Dark Iron Bombs",
+      "skill": 285,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Dark Iron Bomb",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Delicate Arcanite Converter",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Thorium Shells",
+      "skill": 285,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Hyper-Radiant Flame Reflector",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Master Engineer's Goggles",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Voice Amplification Modulator",
+      "skill": 290,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Anarchist's Workbench",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Semisafe Transporter: New Avalon",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Swiftfeather Arrow",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Swiftstrike Shot",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Hyper Deluxe Sniper Rifle Mk XVII",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "SAF-T Ultra Precision Scope",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Arcane Bomb",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Arcanite Dragonling",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Biznicks 247x128 Accurascope",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Bloodvine Goggles",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Bloodvine Lens",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Vendor"
+    },
+    {
+      "name": "Core Marksman Rifle",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Dimensional Transporter - Mt. Hyjal",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "EZ and SAF Field Transporter: Mt. Hyjal",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "EZ-Thro Dark Bomb",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "EZ-Thro Field Transporter: Gadgetzan",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "EZ-Thro Magnetic Displacer",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "EZ-Thro Mana Bomb",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Field Repair Bot 74A",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Flawless Arcanite Rifle",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Force Reactive Disk",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Gnomish Poultryizer",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Gnomish Weather Machine",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "SAF-T Emergency Ripper: Everlook",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "SAF-T Nitro Boosts",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "SAF-T Teleport",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "?"
+    },
+    {
+      "name": "Stealthman 52",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Ultra-Flash Shadow Reflector",
+      "skill": 300,
+      "type": null,
+      "isNew": false,
+      "source": "Drop"
+    },
+    {
+      "name": "Ultralight Goblin Glider",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Ultrasafe Rechargeable Battery",
+      "skill": 300,
+      "type": null,
+      "isNew": true,
+      "source": "Vendor"
+    },
+    {
+      "name": "Arcane Megabomb",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "G00 DV-1B3 Generator",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Blasting Powder",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Bomb",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "The Fumigator",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Tuned Force Reactive Disk",
+      "skill": 315,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Fiery Core Sharpshooter Rifle",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Scope",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Obsidian Shotgun",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    },
+    {
+      "name": "Tranquil Mechanical Yeti",
+      "skill": 320,
+      "type": null,
+      "isNew": false,
+      "source": "?"
+    }
+  ]
+}
