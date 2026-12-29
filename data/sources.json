@@ -1,0 +1,1032 @@
+{
+ "_doc": "Registry of every source the daily job checks. tier: official | community-data | community-guide. Never copy text from community-guide sources: link and monitor only.",
+ "sources": [
+  {
+   "id": "blizzard-forever-hotfixes",
+   "name": "Blizzard forums – WoW: Forever hotfixes & patch notes",
+   "tier": "official",
+   "kind": "discourse-search",
+   "url": "https://us.forums.blizzard.com/en/wow/",
+   "queries": [
+    "\"Forever Hotfixes\" order:latest",
+    "\"WoW: Forever\" \"patch notes\" order:latest"
+   ],
+   "titleMustMatch": [
+    "forever"
+   ],
+   "section": "updates"
+  },
+  {
+   "id": "wago-forever-client-data",
+   "name": "WoW Forever client data (DB2 exports via wago.tools)",
+   "tier": "official",
+   "tierNote": "Blizzard's own game files; extracted and served by wago.tools.",
+   "kind": "wago-client-data",
+   "url": "https://wago.tools/",
+   "productMatch": [
+    "forever"
+   ],
+   "section": "database"
+  },
+  {
+   "id": "warcraft-wiki-forever",
+   "name": "Warcraft Wiki – Forever pages",
+   "tier": "community-data",
+   "license": "CC BY-SA",
+   "kind": "mediawiki-revisions",
+   "url": "https://warcraft.wiki.gg/",
+   "api": "https://warcraft.wiki.gg/api.php",
+   "pages": [
+    {
+     "title": "WoW_Forever",
+     "section": "guides"
+    },
+    {
+     "title": "Forever_alchemy_recipes",
+     "section": "professions"
+    },
+    {
+     "title": "Forever_blacksmithing_plans",
+     "section": "professions"
+    },
+    {
+     "title": "Forever_cooking_recipes",
+     "section": "professions"
+    },
+    {
+     "title": "Forever_enchanting_formulas",
+     "section": "professions"
+    },
+    {
+     "title": "Forever_engineering_schematics",
+     "section": "professions"
+    },
+    {
+     "title": "Forever_first_aid_recipes",
+     "section": "professions"
+    },
+    {
+     "title": "Forever_leatherworking_patterns",
+     "section": "professions"
+    }
+   ],
+   "section": "professions"
+  },
+  {
+   "id": "warcraft-wiki-recipes",
+   "name": "Warcraft Wiki – Forever recipe tables (where recipes are learned)",
+   "tier": "community-data",
+   "license": "CC BY-SA 4.0",
+   "kind": "mediawiki-recipe-tables",
+   "url": "https://warcraft.wiki.gg/",
+   "api": "https://warcraft.wiki.gg/api.php",
+   "section": "professions",
+   "pages": {
+    "alchemy": "Forever_alchemy_recipes",
+    "blacksmithing": "Forever_blacksmithing_plans",
+    "enchanting": "Forever_enchanting_formulas",
+    "engineering": "Forever_engineering_schematics",
+    "leatherworking": "Forever_leatherworking_patterns",
+    "tailoring": "Forever_tailoring_patterns",
+    "cooking": "Forever_cooking_recipes",
+    "first-aid": "Forever_first_aid_recipes"
+   }
+  },
+  {
+   "id": "monitor-rankedboost-bis",
+   "name": "RankedBoost – WoW Forever BiS lists",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/bis-list/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-icyveins-professions",
+   "name": "Icy Veins – WoW Forever profession guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.icy-veins.com/wow-forever/professions-overview",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wowhead-profession-leveling",
+   "name": "Wowhead – WoW Forever profession leveling guides",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wowhead.com/forever/classicplus-profession-leveling-guides-outro",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-warcrafttavern-forever",
+   "name": "Warcraft Tavern – WoW Forever beginner guides",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.warcrafttavern.com/forever/guides/type/beginner/",
+   "section": "guides"
+  },
+  {
+   "id": "monitor-timesaver-warrior",
+   "name": "Timesaver – Warrior pre-raid BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://timesaver.gg/tools/wow-forever/bis/warrior",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-timesaver-paladin",
+   "name": "Timesaver – Paladin pre-raid BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://timesaver.gg/tools/wow-forever/bis/paladin",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-timesaver-hunter",
+   "name": "Timesaver – Hunter pre-raid BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://timesaver.gg/tools/wow-forever/bis/hunter",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-timesaver-rogue",
+   "name": "Timesaver – Rogue pre-raid BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://timesaver.gg/tools/wow-forever/bis/rogue",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-timesaver-priest",
+   "name": "Timesaver – Priest pre-raid BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://timesaver.gg/tools/wow-forever/bis/priest",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-timesaver-shaman",
+   "name": "Timesaver – Shaman pre-raid BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://timesaver.gg/tools/wow-forever/bis/shaman",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-timesaver-mage",
+   "name": "Timesaver – Mage pre-raid BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://timesaver.gg/tools/wow-forever/bis/mage",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-timesaver-warlock",
+   "name": "Timesaver – Warlock pre-raid BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://timesaver.gg/tools/wow-forever/bis/warlock",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-timesaver-druid",
+   "name": "Timesaver – Druid pre-raid BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://timesaver.gg/tools/wow-forever/bis/druid",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-druid-balance",
+   "name": "RankedBoost – Druid Balance guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/druid/balance/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-druid-feral-combat",
+   "name": "RankedBoost – Druid Feral Combat guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/druid/feral-combat/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-druid-restoration",
+   "name": "RankedBoost – Druid Restoration guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/druid/restoration/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-hunter-beast-mastery",
+   "name": "RankedBoost – Hunter Beast Mastery guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/hunter/beast-mastery/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-hunter-marksmanship",
+   "name": "RankedBoost – Hunter Marksmanship guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/hunter/marksmanship/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-hunter-survival",
+   "name": "RankedBoost – Hunter Survival guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/hunter/survival/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-mage-arcane",
+   "name": "RankedBoost – Mage Arcane guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/mage/arcane/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-mage-fire",
+   "name": "RankedBoost – Mage Fire guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/mage/fire/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-mage-frost",
+   "name": "RankedBoost – Mage Frost guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/mage/frost/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-paladin-holy",
+   "name": "RankedBoost – Paladin Holy guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/paladin/holy/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-paladin-protection",
+   "name": "RankedBoost – Paladin Protection guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/paladin/protection/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-paladin-retribution",
+   "name": "RankedBoost – Paladin Retribution guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/paladin/retribution/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-priest-discipline",
+   "name": "RankedBoost – Priest Discipline guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/priest/discipline/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-priest-holy",
+   "name": "RankedBoost – Priest Holy guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/priest/holy/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-priest-shadow",
+   "name": "RankedBoost – Priest Shadow guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/priest/shadow/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-rogue-assassination",
+   "name": "RankedBoost – Rogue Assassination guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/rogue/assassination/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-rogue-combat",
+   "name": "RankedBoost – Rogue Combat guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/rogue/combat/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-rogue-subtlety",
+   "name": "RankedBoost – Rogue Subtlety guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/rogue/subtlety/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-shaman-elemental",
+   "name": "RankedBoost – Shaman Elemental guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/shaman/elemental/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-shaman-enhancement",
+   "name": "RankedBoost – Shaman Enhancement guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/shaman/enhancement/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-shaman-restoration",
+   "name": "RankedBoost – Shaman Restoration guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/shaman/restoration/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-warlock-affliction",
+   "name": "RankedBoost – Warlock Affliction guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/warlock/affliction/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-warlock-demonology",
+   "name": "RankedBoost – Warlock Demonology guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/warlock/demonology/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-warlock-destruction",
+   "name": "RankedBoost – Warlock Destruction guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/warlock/destruction/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-warrior-arms",
+   "name": "RankedBoost – Warrior Arms guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/warrior/arms/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-warrior-fury",
+   "name": "RankedBoost – Warrior Fury guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/warrior/fury/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-rb-warrior-protection",
+   "name": "RankedBoost – Warrior Protection guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/class/warrior/protection/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-cc-consumables",
+   "name": "ConquestCapped – raid consumables",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://conquestcapped.com/guides/wow-forever/raid-consumables/",
+   "section": "guides"
+  },
+  {
+   "id": "monitor-cc-warrior-arms",
+   "name": "ConquestCapped – Arms Warrior rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-arms-warrior-rotation/",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-cc-warrior-fury",
+   "name": "ConquestCapped – Fury Warrior rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-fury-warrior-guide/",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-cc-warrior-protection",
+   "name": "ConquestCapped – Protection Warrior rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-protection-warrior-guide/",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-cc-paladin-holy",
+   "name": "ConquestCapped – Holy Paladin rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-holy-paladin-guide/",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-cc-paladin-protection",
+   "name": "ConquestCapped – Protection Paladin rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-protection-paladin-guide/",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-cc-paladin-retribution",
+   "name": "ConquestCapped – Retribution Paladin rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-retribution-paladin-guide/",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-cc-hunter-beast-mastery",
+   "name": "ConquestCapped – Beast Mastery Hunter rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-beast-mastery-hunter-guide/",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-gamingcy-preraid",
+   "name": "Gamingcy – WoW Forever pre-raid BiS",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://gamingcy.com/blog/wow-forever-pre-raid-bis",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-skycoach-p1",
+   "name": "Skycoach – WoW Forever Phase 1 BiS",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-epiccarry-bis",
+   "name": "EpicCarry – WoW Forever BiS list",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://epiccarry.com/blogs/wow-forever-bis-list/",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-warrior-arms",
+   "name": "Kovarel – warrior/arms Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/warrior/arms",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-warrior-fury",
+   "name": "Kovarel – warrior/fury Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/warrior/fury",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-warrior-protection",
+   "name": "Kovarel – warrior/protection Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/warrior/protection",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-paladin-holy",
+   "name": "Kovarel – paladin/holy Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/paladin/holy",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-paladin-protection",
+   "name": "Kovarel – paladin/protection Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/paladin/protection",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-paladin-retribution",
+   "name": "Kovarel – paladin/retribution Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/paladin/retribution",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-hunter-beast-mastery",
+   "name": "Kovarel – hunter/beast-mastery Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/hunter/beast-mastery",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-hunter-marksmanship",
+   "name": "Kovarel – hunter/marksmanship Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/hunter/marksmanship",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-hunter-survival",
+   "name": "Kovarel – hunter/survival Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/hunter/survival",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-rogue-assassination",
+   "name": "Kovarel – rogue/assassination Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/rogue/assassination",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-rogue-combat",
+   "name": "Kovarel – rogue/combat Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/rogue/combat",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-rogue-subtlety",
+   "name": "Kovarel – rogue/subtlety Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/rogue/subtlety",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-priest-discipline",
+   "name": "Kovarel – priest/discipline Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/priest/discipline",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-priest-holy",
+   "name": "Kovarel – priest/holy Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/priest/holy",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-priest-shadow",
+   "name": "Kovarel – priest/shadow Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/priest/shadow",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-shaman-elemental",
+   "name": "Kovarel – shaman/elemental Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/shaman/elemental",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-shaman-enhancement",
+   "name": "Kovarel – shaman/enhancement Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/shaman/enhancement",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-shaman-restoration",
+   "name": "Kovarel – shaman/restoration Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/shaman/restoration",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-mage-arcane",
+   "name": "Kovarel – mage/arcane Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/mage/arcane",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-mage-fire",
+   "name": "Kovarel – mage/fire Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/mage/fire",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-mage-frost",
+   "name": "Kovarel – mage/frost Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/mage/frost",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-warlock-affliction",
+   "name": "Kovarel – warlock/affliction Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/warlock/affliction",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-warlock-destruction",
+   "name": "Kovarel – warlock/destruction Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/warlock/destruction",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-druid-balance",
+   "name": "Kovarel – druid/balance Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/druid/balance",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-druid-feral",
+   "name": "Kovarel – druid/feral Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/druid/feral-cat",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-druid-restoration",
+   "name": "Kovarel – druid/restoration Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/druid/restoration",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-kv-warlock-demonology",
+   "name": "Kovarel – warlock/demonology Phase 1 BiS",
+   "tier": "community-data",
+   "kind": "page-monitor",
+   "url": "https://kovarel.com/wow-forever/bis/warlock/demonology",
+   "section": "bis"
+  },
+  {
+   "id": "monitor-wp-alchemy",
+   "name": "WoW-Professions – alchemy guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/alchemy-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-blacksmithing",
+   "name": "WoW-Professions – blacksmithing guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-enchanting",
+   "name": "WoW-Professions – enchanting guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/enchanting-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-engineering",
+   "name": "WoW-Professions – engineering guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/engineering-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-leatherworking",
+   "name": "WoW-Professions – leatherworking guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/leatherworking-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-tailoring",
+   "name": "WoW-Professions – tailoring guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/tailoring-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-first-aid",
+   "name": "WoW-Professions – first-aid guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/first-aid-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-cooking",
+   "name": "WoW-Professions – cooking guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/cooking-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-mining",
+   "name": "WoW-Professions – mining guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/mining-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-herbalism",
+   "name": "WoW-Professions – herbalism guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/herbalism-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-skinning",
+   "name": "WoW-Professions – skinning guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/skinning-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-fishing",
+   "name": "WoW-Professions – fishing guide",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/fishing-leveling-guide",
+   "section": "professions"
+  },
+  {
+   "id": "monitor-wp-farm-light-leather",
+   "name": "WoW-Professions – Light Leather farming",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/light-leather-farming",
+   "section": "guides"
+  },
+  {
+   "id": "monitor-wp-farm-medium-leather",
+   "name": "WoW-Professions – Medium Leather farming",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/medium-leather-farming",
+   "section": "guides"
+  },
+  {
+   "id": "monitor-wp-farm-heavy-leather",
+   "name": "WoW-Professions – Heavy Leather farming",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/heavy-leather-farming",
+   "section": "guides"
+  },
+  {
+   "id": "monitor-wp-farm-thick-leather",
+   "name": "WoW-Professions – Thick Leather farming",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/thick-leather-farming",
+   "section": "guides"
+  },
+  {
+   "id": "monitor-wp-farm-rugged-leather",
+   "name": "WoW-Professions – Rugged Leather farming",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/rugged-leather-farming",
+   "section": "guides"
+  },
+  {
+   "id": "monitor-wp-farm-wool-cloth",
+   "name": "WoW-Professions – Wool Cloth farming",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/wool-cloth-farming",
+   "section": "guides"
+  },
+  {
+   "id": "monitor-wp-farm-silk-cloth",
+   "name": "WoW-Professions – Silk Cloth farming",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.wow-professions.com/forever/silk-cloth-farming",
+   "section": "guides"
+  },
+  {
+   "id": "monitor-method-mage-arcane",
+   "name": "Method – mage/arcane rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/arcane-mage/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-mage-fire",
+   "name": "Method – mage/fire rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/fire-mage/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-mage-frost",
+   "name": "Method – mage/frost rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/frost-mage/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-warlock-affliction",
+   "name": "Method – warlock/affliction rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/affliction-warlock/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-warlock-demonology",
+   "name": "Method – warlock/demonology rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/demonology-warlock/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-priest-shadow",
+   "name": "Method – priest/shadow rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/shadow-priest/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-shaman-elemental",
+   "name": "Method – shaman/elemental rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/elemental-shaman/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-rogue-assassination",
+   "name": "Method – rogue/assassination rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/assassination-rogue/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-rogue-combat",
+   "name": "Method – rogue/combat rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/combat-rogue/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-rogue-subtlety",
+   "name": "Method – rogue/subtlety rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/subtlety-rogue/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-hunter-marksmanship",
+   "name": "Method – hunter/marksmanship rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/marksmanship-hunter/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-hunter-survival",
+   "name": "Method – hunter/survival rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/survival-hunter/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-druid-balance",
+   "name": "Method – druid/balance rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/balance-druid/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-druid-feral",
+   "name": "Method – druid/feral rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/feral-dps-druid/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-druid-restoration",
+   "name": "Method – druid/restoration rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/restoration-druid/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-shaman-enhancement",
+   "name": "Method – shaman/enhancement rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/enhancement-shaman/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-warlock-destruction",
+   "name": "Method – warlock/destruction rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/destruction-warlock/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-priest-holy",
+   "name": "Method – priest/holy rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/holy-priest/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-shaman-restoration",
+   "name": "Method – shaman/restoration rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/restoration-shaman/rotation-and-playstyle",
+   "section": "classes"
+  },
+  {
+   "id": "monitor-method-priest-discipline",
+   "name": "Method – priest/discipline rotation",
+   "tier": "community-guide",
+   "kind": "page-monitor",
+   "url": "https://www.method.gg/wow-forever/class-guides/discipline-priest/rotation-and-playstyle",
+   "section": "classes"
+  }
+ ]
+}

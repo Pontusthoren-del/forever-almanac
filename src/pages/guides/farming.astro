@@ -1,0 +1,31 @@
+---
+import Base from "../../layouts/Base.astro";
+import Tier from "../../components/Tier.astro";
+import { load, url, fmtDate } from "../../lib/data";
+const F = load("farming.json");
+const groups = [["Leather", /leather/], ["Cloth", /cloth/]] as const;
+---
+<Base title="Farming locations" section="guides" description="Where to farm leather and cloth in WoW Forever: zones, mobs and levels for each material, with sources.">
+  <p class="crumbs"><a href={url("/guides/")}>Guides</a> › Farming locations</p>
+  <h1>Farming locations</h1>
+  <p><Tier tier={F.source.tier} /> <span class="muted">From <a href={F.source.url} target="_blank" rel="noopener">{F.source.name}</a>, checked {fmtDate(F.source.checked)}.</span></p>
+  <p class="lead">Where to farm each leather and cloth type. The source reports that drop rates are almost the same as in Classic, so the usual mob types still work.</p>
+  <p>{F.materials.map((m: any) => <a class="pill" href={`#${m.id}`}>{m.name}</a>)}</p>
+  {groups.map(([label, re]) => (
+    <>
+      <h2>{label}</h2>
+      {F.materials.filter((m: any) => re.test(m.id)).map((m: any) => (
+        <section id={m.id} style="scroll-margin-top:80px">
+          <h3>{m.name}</h3>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Zone</th><th>Mobs</th><th>Level</th><th>Faction</th></tr></thead>
+            <tbody>{m.spots.map(([zone, mobs, lvl, fac]: any) => <tr><td style="white-space:nowrap"><b>{zone}</b></td><td>{mobs}</td><td style="white-space:nowrap">{lvl}</td><td class="muted">{fac || "Both"}</td></tr>)}</tbody>
+          </table></div>
+          {m.tips?.length > 0 && <ul class="muted" style="font-size:13.5px">{m.tips.map((t: string) => <li>{t}</li>)}</ul>}
+          <p class="muted" style="font-size:12.5px">Source: <a href={m.url} target="_blank" rel="noopener">WoW-Professions – {m.name} farming</a></p>
+        </section>
+      ))}
+    </>
+  ))}
+  <p class="muted">Use these with the <a href={url("/professions/skinning/")}>Skinning</a>, <a href={url("/professions/leatherworking/")}>Leatherworking</a>, <a href={url("/professions/tailoring/")}>Tailoring</a> and <a href={url("/professions/first-aid/")}>First Aid</a> pages.</p>
+</Base>

@@ -1,0 +1,40 @@
+---
+import Base from "../../layouts/Base.astro";
+import Tier from "../../components/Tier.astro";
+import { guides, url, fmtDate, load } from "../../lib/data";
+const all = guides();
+const PLANNED = ["Attunements", "Raids", "Dungeons", "Reputation", "Gold farming", "Leveling", "Farming locations", "Rare recipes", "World buffs", "Consumables", "Addons", "Important quests", "Mounts"];
+const covered = new Set(all.map((g: any) => g.category));
+const farm = load("farming.json");
+covered.add("Farming locations"); covered.add("Raids"); covered.add("Rare recipes");
+---
+<Base title="Guides" section="guides" description="WoW Forever guides: differences from Classic, attunements, world buffs, riding, and more, each with sources.">
+  <div class="kicker">Guides</div>
+  <h1>Guides</h1>
+  <p class="lead">Short, sourced guides. Each one states when it was last verified and links every source it relies on.</p>
+  <div class="grid g2">
+    {all.map((g: any) => (
+      <a class="card" href={url(`/guides/${g.slug}/`)}>
+        <div class="kicker">{g.category}</div>
+        <h3>{g.title}</h3>
+        <p>{g.summary}</p>
+        <p style="margin-top:8px"><Tier tier={g.tier} /> <span class="muted" style="font-size:12px">verified {fmtDate(g.verified)} · {g.sources.length} sources</span></p>
+      </a>
+    ))}
+    <a class="card" href={url("/guides/farming/")}>
+      <div class="kicker">Farming locations</div>
+      <h3>Farming locations</h3>
+      <p>Where to farm {farm.materials.length} leather and cloth types: zone, mobs and level for each.</p>
+      <p style="margin-top:8px"><Tier tier={farm.source.tier} /> <span class="muted" style="font-size:12px">checked {fmtDate(farm.source.checked)} · 1 source</span></p>
+    </a>
+    <a class="card" href={url("/raids/")}>
+      <div class="kicker">Raids</div>
+      <h3>Phase 1 raids</h3>
+      <p>Barrow Deeps, Hyjal Summit and Onyxia's Lair: bosses, loot sources and tier tokens.</p>
+    </a>
+  </div>
+  <p class="muted" style="font-size:13px">Rare recipes are listed on each <a href={url("/professions/")}>profession page</a>.</p>
+  <h2>Coverage</h2>
+  <p class="muted">Topics we are working through. A topic is marked once it has at least one verified guide.</p>
+  <p>{PLANNED.map((t) => <span class="pill" style={covered.has(t) ? "color:var(--official);border-color:var(--official)" : ""}>{covered.has(t) ? "✓ " : ""}{t}</span>)}</p>
+</Base>

@@ -1,0 +1,141 @@
+{
+  "_doc": "Raids and roadmap. Source: Warcraft Wiki (checked 2026-12-21).",
+  "source": {
+    "name": "Warcraft Wiki \u2013 WoW Forever",
+    "url": "https://warcraft.wiki.gg/wiki/WoW_Forever",
+    "tier": "community-data",
+    "checked": "2026-12-21"
+  },
+  "raids": [
+    {
+      "id": "barrow-deeps",
+      "name": "Barrow Deeps",
+      "size": 10,
+      "isNew": true,
+      "opened": "2026-12-09",
+      "bosses": [
+        {
+          "value": 8,
+          "src": "RankedBoost, Blazing Boost"
+        },
+        {
+          "value": 9,
+          "src": "GuildOrder"
+        }
+      ],
+      "notes": [
+        "The first five bosses drop brooch fragments; a sealed door stands before the last three (Brooch of the Wardens).",
+        "Three entrances: Mount Hyjal, Winterspring and Blackmaw Hold.",
+        "No attunement announced."
+      ],
+      "knownDrops": {
+        "value": 50,
+        "src": "GuildOrder"
+      },
+      "tierTokens": "None known"
+    },
+    {
+      "id": "hyjal-summit",
+      "name": "Hyjal Summit",
+      "size": 20,
+      "isNew": true,
+      "opened": "2026-12-09",
+      "bosses": [
+        {
+          "value": 13,
+          "src": "RankedBoost, Blazing Boost, ConquestCapped, GuildOrder"
+        }
+      ],
+      "notes": [
+        "Not the 25-player Hyjal raid from The Burning Crusade: a new 20-player raid near Nordrassil.",
+        "No attunement. Most loot is item level 65.",
+        "Tier tokens: Corrupted Pauldrons (Kathris the Haunted), Corrupted Chestguard (The Wild King), Corrupted Boots (Tracker Stillwind)."
+      ],
+      "knownDrops": {
+        "value": 168,
+        "src": "GuildOrder"
+      },
+      "tierTokens": "Shoulders, chest, boots"
+    },
+    {
+      "id": "onyxias-lair",
+      "name": "Onyxia's Lair",
+      "size": 40,
+      "isNew": false,
+      "opened": "2026-12-09",
+      "attunement": true,
+      "bosses": [
+        {
+          "value": 1,
+          "src": "GuildOrder"
+        }
+      ],
+      "notes": [
+        "Attunement required.",
+        "Bring fire resistance: see the consumables guide.",
+        "RankedBoost notes Onyxia's named drops come from the original game and are not all confirmed in Forever yet."
+      ],
+      "knownDrops": {
+        "value": 27,
+        "src": "GuildOrder"
+      },
+      "tierTokens": "Helm"
+    }
+  ],
+  "attunements": [
+    "Upper Blackrock Spire",
+    "Onyxia's Lair"
+  ],
+  "newDungeonsExamples": [
+    "Hall of Thanes",
+    "Ruins of Lordaeron",
+    "City of Dalaran",
+    "Krol'dok Stronghold"
+  ],
+  "roadmap": [
+    {
+      "when": "Spring 2027",
+      "what": "Two new raids, two new dungeons, new quests and playable area, a legendary questline, PvP season refresh.",
+      "tier": "official",
+      "via": "Blizzard roadmap as listed on Warcraft Wiki"
+    },
+    {
+      "when": "Summer 2027",
+      "what": "A revamped iconic raid, another new raid, expanded world content, two new dungeons, PvP refresh, professions and Legacy updates.",
+      "tier": "official",
+      "via": "Blizzard roadmap as listed on Warcraft Wiki"
+    }
+  ],
+  "lootSources": [
+    {
+      "name": "GuildOrder \u2013 Phase 1 raid loot (245 known drops)",
+      "url": "https://guildorder.com/games/wow_forever/guides/wow-forever-phase-1-raid-loot",
+      "tier": "community-data"
+    },
+    {
+      "name": "ConquestCapped \u2013 Hyjal Summit loot",
+      "url": "https://conquestcapped.com/guides/wow-forever/hyjal-summit-loot/",
+      "tier": "community-data"
+    },
+    {
+      "name": "ConquestCapped \u2013 Barrow Deeps loot",
+      "url": "https://conquestcapped.com/guides/wow-forever/barrow-deeps-loot/",
+      "tier": "community-data"
+    },
+    {
+      "name": "RankedBoost \u2013 WoW Forever raid loot",
+      "url": "https://rankedboost.com/world-of-warcraft/forever/raids/loot/",
+      "tier": "community-data"
+    },
+    {
+      "name": "Blazing Boost \u2013 Barrow Deeps loot table",
+      "url": "https://blazingboost.com/wow-forever-classic/barrow-deeps-loot-table",
+      "tier": "community-guide"
+    },
+    {
+      "name": "Blazing Boost \u2013 Hyjal Summit loot table",
+      "url": "https://blazingboost.com/wow-forever-classic/hyjal-summit-loot-table",
+      "tier": "community-guide"
+    }
+  ]
+}

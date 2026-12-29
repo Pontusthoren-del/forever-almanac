@@ -1,0 +1,803 @@
+{
+  "class": "hunter",
+  "spec": "marksmanship",
+  "generated": "2026-12-28",
+  "builds": [
+    {
+      "id": "default",
+      "name": "Marksmanship",
+      "phases": {
+        "pre-raid": {
+          "name": "Pre-raid",
+          "sources": [
+            {
+              "id": "gamingcy",
+              "name": "Gamingcy",
+              "description": "WoW Forever pre-raid BiS (items checked in the Forever item database; includes reputation and world-boss items)",
+              "tier": "community-guide",
+              "url": "https://gamingcy.com/blog/wow-forever-pre-raid-bis",
+              "updated": "2026-12-26"
+            },
+            {
+              "id": "rankedboost",
+              "name": "RankedBoost",
+              "description": "WoW Forever class guides (own stat weights)",
+              "tier": "community-guide",
+              "url": "https://rankedboost.com/world-of-warcraft/forever/class/hunter/marksmanship/",
+              "updated": "2026-12-19"
+            },
+            {
+              "id": "timesaver",
+              "name": "Timesaver",
+              "description": "WoW Forever Pre-Raid BiS (stat-weight engine; Alliance table; source type only)",
+              "tier": "community-data",
+              "url": "https://timesaver.gg/tools/wow-forever/bis/hunter",
+              "updated": "2026-12-21"
+            }
+          ],
+          "sourceCount": 3,
+          "agreement": 65,
+          "slots": [
+            {
+              "slot": "Head",
+              "label": "Head",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Black Dragonscale Helm",
+                  "location": "Crafted (Leatherworking 300)",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Beastmaster's Cap",
+                  "location": "Vendor",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Neck",
+              "label": "Neck",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Beads of Ogre Might",
+                  "location": "Quest: Falrin's Vendetta, Dire Maul",
+                  "sources": [
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Mark of Fordring",
+                  "location": "Quest: In Dreams",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Shoulder",
+              "label": "Shoulder",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Stratholme Militia Shoulderguard",
+                  "location": "Stratholme",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Theramore Epaulets",
+                  "location": "Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Truestrike Shoulders",
+                  "location": "Pyroguard Emberseer, Blackrock Spire",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Back",
+              "label": "Back (cloak)",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Cape of the Black Baron",
+                  "location": "Baron Rivendare, Stratholme",
+                  "sources": [
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Howler's Furs",
+                  "location": "Vendor, Booty Bay (Tarnished Undermine Reals)",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Chest",
+              "label": "Chest",
+              "status": "agree",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Dawn Armor",
+                  "location": "Crafted (Leatherworking 300)",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Wrist",
+              "label": "Wrist",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Bracers of the Eclipse",
+                  "location": "Prince Tortheldrin, Dire Maul",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Marksman Bands",
+                  "location": "Dire Maul (Warpwood Quarter)",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Slashclaw Bracers",
+                  "location": "Dungeon",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Hands",
+              "label": "Hands",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Trueaim Gauntlets",
+                  "location": "Lower Blackrock Spire",
+                  "sources": [
+                    "gamingcy",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Mourning Handguards",
+                  "location": "Crafted (Leatherworking)",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Waist",
+              "label": "Waist",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Marksman's Girdle",
+                  "location": "Lower Blackrock Spire",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Ranger's Belt",
+                  "location": "Vendor: Pix Xizzix, Booty Bay (100 Tarnished Undermine Reals)",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Sash of the Grand Hunt",
+                  "location": "Dungeon",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Legs",
+              "label": "Legs",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Infernal Trickster Leggings",
+                  "location": "Dungeon",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Plaguehound Leggings",
+                  "location": "Stratholme",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Sentinel's Chain Leggings",
+                  "location": "Reputation: Silverwing Sentinels / Warsong Outriders, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Feet",
+              "label": "Feet",
+              "status": "agree",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Windreaver Greaves",
+                  "location": "Kirtonos the Herald, Scholomance",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Finger",
+              "label": "Rings",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Cutthroat's Signet",
+                  "location": "Vendor, Booty Bay (Tarnished Undermine Reals)",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Tarnished Elven Ring",
+                  "location": "Dire Maul North",
+                  "sources": [
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Blackstone Ring",
+                  "location": "Princess Theradras, Maraudon",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Don Julio's Band",
+                  "location": "Reputation: Stormpike Guard / Frostwolf Clan, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Trinket",
+              "label": "Trinkets",
+              "status": "partial",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Cleansed Vilebranch Medallion",
+                  "location": "Quest: Saving Sharpbeak (Alliance)",
+                  "sources": [
+                    "gamingcy",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Behemoth Bones",
+                  "location": "Blackmaw Behemoth, Blackmaw Hold",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Counterattack Lodestone",
+                  "location": "Dire Maul North",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Rune of the Guard Captain",
+                  "location": "Quest: Job Opening: Guard Captain of Revantusk Village (Horde)",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Smolderweb's Eye",
+                  "location": "Mother Smolderweb, Blackrock Spire",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "MainHand",
+              "label": "Main hand",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Shadowblade",
+                  "location": "World drop",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": "dual-wield"
+                },
+                {
+                  "name": "Tooth of the Matriarch",
+                  "location": "Direhorn Matriarch, The Shaper's Terrace",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": "dual-wield"
+                }
+              ]
+            },
+            {
+              "slot": "OffHand",
+              "label": "Off hand",
+              "status": "single",
+              "coveredBy": 1,
+              "picks": [
+                {
+                  "name": "Scepter of Interminable Focus",
+                  "location": "Stratholme",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": "dual-wield"
+                }
+              ]
+            },
+            {
+              "slot": "TwoHand",
+              "label": "Two-hand",
+              "status": "agree",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Legionite Glaive",
+                  "location": "Crafted (Blacksmithing 300)",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Ranged",
+              "label": "Ranged / relic",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Core Marksman Rifle",
+                  "location": "Crafted (Engineering 300)",
+                  "sources": [
+                    "gamingcy",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Hyper Deluxe Sniper Rifle Mk XVII",
+                  "location": "Crafted (Engineering)",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                }
+              ]
+            }
+          ]
+        },
+        "raid": {
+          "name": "Phase 1 raid",
+          "sources": [
+            {
+              "id": "raid-kovarel",
+              "name": "Kovarel",
+              "description": "WoW Forever Phase 1 BiS (sim-optimised per spec)",
+              "tier": "community-data",
+              "url": "https://kovarel.com/wow-forever/bis/hunter/marksmanship",
+              "updated": "2026-12-28"
+            },
+            {
+              "id": "raid-skycoach",
+              "name": "Skycoach",
+              "description": "WoW Forever Phase 1 BiS for all 27 specs",
+              "tier": "community-guide",
+              "url": "https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide",
+              "updated": "2026-12-22"
+            }
+          ],
+          "sourceCount": 2,
+          "agreement": 75,
+          "slots": [
+            {
+              "slot": "Head",
+              "label": "Head",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Black Dragonscale Helm",
+                  "location": "Crafted (Leatherworking 300)",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Neck",
+              "label": "Neck",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Locket of Forbidden Love",
+                  "location": "Ravus and Darlissa, Barrow Deeps",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Shoulder",
+              "label": "Shoulder",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Wildstalker's Spaulders",
+                  "location": "Tier set vendor: Loren Ravenlock",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Back",
+              "label": "Back (cloak)",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Omenfur Pelt",
+                  "location": "Elder Tangleclaw, Barrow Deeps",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Phantom Commander Cloak",
+                  "location": "Time-Lost Battalion, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Chest",
+              "label": "Chest",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Dawn Armor",
+                  "location": "Crafted (Leatherworking 300)",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Wrist",
+              "label": "Wrist",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Kindred Bands",
+                  "location": "Sylvestris Dusksong, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Hands",
+              "label": "Hands",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Longwatch Handguards",
+                  "location": "Bandalar, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Waist",
+              "label": "Waist",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Moonsplitter Cord",
+                  "location": "Anara Chillwind, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Legs",
+              "label": "Legs",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Leggings of Borrowed Flesh",
+                  "location": "Gharalis the Abyssal, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Feet",
+              "label": "Feet",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Wildstalker's Greaves",
+                  "location": "Tier set vendor: Loren Ravenlock",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Finger",
+              "label": "Rings",
+              "status": "partial",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Loop of Lingering Echoes",
+                  "location": "Gharalis the Abyssal, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Band of Fallen Ambition",
+                  "location": "The Wild King, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Gloomrunner's Ring",
+                  "location": "Old Gloomlurker, Hyjal Summit",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Trinket",
+              "label": "Trinkets",
+              "status": "partial",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Blackhand's Breadth",
+                  "location": "Quest: For The Horde! / General Drakkisath's Demise",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Cleansed Vilebranch Medallion",
+                  "location": "Quest: Saving Sharpbeak (Alliance)",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Heart of Wyrmthalak",
+                  "location": "Overlord Wyrmthalak, Lower Blackrock Spire",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "TwoHand",
+              "label": "Two-hand",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Blackmaw Chopper",
+                  "location": "Elder Tangleclaw, Barrow Deeps",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Ranged",
+              "label": "Ranged / relic",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Crystalstring Hornbow",
+                  "location": "Chillhowl, Barrow Deeps",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Featherstorm Longbow",
+                  "location": "Sylvestris Dusksong, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "stats": "Agility 2.32 > Hit 2.08 > Crit 1.22 > Intellect 1.12 > Attack Power 1.00 > Haste 0.86",
+      "statnote": "Assumes a 9% hit cap; Blizzard has not announced Forever's hit cap.",
+      "talents": "5/41/5 | Sniper Shot, Trueshot Aura, Rapid Recuperation, Improved Arcane Shot 5/5, Lone Wolf, Rapid Killing, Careful Aim, Efficiency 3/5",
+      "enchants": "Neck Agility; Cloak Agility; Chest Greater Stats; Wrist Superior Agility; Hands Superior Agility; Feet Greater Agility; Two-hand Agility; One-hand Agility",
+      "statsSource": {
+        "name": "RankedBoost",
+        "url": "https://rankedboost.com/world-of-warcraft/forever/class/hunter/marksmanship/",
+        "updated": "2026-12-19",
+        "tier": "community-guide"
+      }
+    }
+  ]
+}

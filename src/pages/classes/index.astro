@@ -1,0 +1,19 @@
+---
+import Base from "../../layouts/Base.astro";
+import Crest from "../../components/Crest.astro";
+import { load, url } from "../../lib/data";
+const { classes } = load("classes.json");
+---
+<Base title="Classes" section="classes" description="WoW Forever class guides: builds, talents, stats, rotation, consumables, enchants and professions for all 9 classes.">
+  <div class="kicker">Class guides</div>
+  <h1>Classes</h1>
+  <p class="lead">Talent trees were rebalanced in Forever so that every spec is viable, and dual spec unlocks at level 40. Pick a class for builds, stats, rotation, consumables and more.</p>
+  <div class="grid g3">
+    {classes.map((c: any) => (
+      <a class="card" href={url(`/classes/${c.id}/`)}>
+        <div class="card-row"><Crest name={c.name} color={c.color} size={50} /><div><h3 style={`color:${c.color}`}>{c.name}</h3><p>{c.roles.join(" · ")}</p></div></div>
+        <p style="margin-top:10px">{c.specs.map((s: any) => <span class="pill">{s.name}</span>)}</p>
+      </a>
+    ))}
+  </div>
+</Base>

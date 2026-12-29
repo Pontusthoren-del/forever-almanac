@@ -1,0 +1,262 @@
+{
+ "_doc": "Farming spots per material from wow-professions.com Forever farming guides (zone, mobs, level). The guides say drop rates are almost unchanged from Classic.",
+ "source": {
+  "name": "WoW-Professions.com \u2013 WoW Forever farming guides",
+  "url": "https://www.wow-professions.com/forever",
+  "tier": "community-guide",
+  "checked": "2026-12-28"
+ },
+ "materials": [
+  {
+   "id": "light-leather",
+   "name": "Light Leather",
+   "url": "https://www.wow-professions.com/forever/light-leather-farming",
+   "spots": [
+    [
+     "The Barrens",
+     "Sunscale Scytheclaws, Zhevra Chargers, Ornery Plainstriders (raptor camp west of Northwatch Hold)",
+     "16\u201318"
+    ],
+    [
+     "Darkshore",
+     "Moonstalker Matriarchs, Giant Foreststriders, Grizzled Thistle Bears",
+     "16\u201320"
+    ],
+    [
+     "Ashenvale",
+     "Wild Bucks, Ghostpaw Runners",
+     "18\u201320"
+    ],
+    [
+     "Loch Modan",
+     "Elder Mountain Boars, Black Bear Patriarchs",
+     "16\u201317"
+    ],
+    [
+     "Silverpine Forest",
+     "Moonrage Darksouls, Moonrage Gluttons",
+     "12\u201313"
+    ]
+   ],
+   "tips": [
+    "The Barrens raptor camp respawns quickly."
+   ]
+  },
+  {
+   "id": "medium-leather",
+   "name": "Medium Leather",
+   "url": "https://www.wow-professions.com/forever/medium-leather-farming",
+   "spots": [
+    [
+     "Duskwood",
+     "Roland's Doom cave and Rotting Orchard",
+     "28\u201331"
+    ],
+    [
+     "Ashenvale",
+     "Terrowulf Fleshrippers, Terrowulf Shadow Weavers",
+     "28\u201330"
+    ],
+    [
+     "Hillsbrad Foothills",
+     "Cave Yetis, Ferocious Yetis (Foothill Caverns)",
+     "30\u201332"
+    ],
+    [
+     "Wetlands",
+     "Mottled Scytheclaws, Mottled Razormaws (Whelgar's Excavation Site)",
+     "25\u201327"
+    ],
+    [
+     "Stonetalon Mountains",
+     "Pridewing Skyhunters, Wyverns, Consorts",
+     "22\u201324"
+    ]
+   ],
+   "tips": [
+    "Hillsbrad's cave suits leveling characters; high-level players clear it faster than it respawns."
+   ]
+  },
+  {
+   "id": "heavy-leather",
+   "name": "Heavy Leather",
+   "url": "https://www.wow-professions.com/forever/heavy-leather-farming",
+   "spots": [
+    [
+     "Stranglethorn Vale",
+     "Jungle Stalkers, Young Jungle Stalkers",
+     "40\u201341"
+    ],
+    [
+     "Dustwallow Marsh",
+     "Mobs at Stonemaul Ruins",
+     "40\u201344"
+    ],
+    [
+     "Feralas",
+     "Feral Scars, Feral Scar Yetis (yeti cave)",
+     "43\u201346"
+    ],
+    [
+     "Feralas",
+     "Frayfeather Hippogryphs",
+     "43\u201347"
+    ],
+    [
+     "Alterac Mountains",
+     "Mountain Yetis, Giant Yetis",
+     "32\u201334"
+    ]
+   ],
+   "tips": [
+    "Stranglethorn gives the most Heavy Leather; Dustwallow gives more leather in total."
+   ]
+  },
+  {
+   "id": "thick-leather",
+   "name": "Thick Leather",
+   "url": "https://www.wow-professions.com/forever/thick-leather-farming",
+   "spots": [
+    [
+     "Dustwallow Marsh",
+     "Mobs at Stonemaul Ruins (often two leathers each)",
+     "40\u201344"
+    ],
+    [
+     "Un'Goro Crater",
+     "Ravasaurs",
+     "48\u201351"
+    ],
+    [
+     "Searing Gorge",
+     "Incendosaurs (cave)",
+     "47\u201349"
+    ],
+    [
+     "Stranglethorn Vale",
+     "Ironjaw and Thrashtail Basilisks (cave)",
+     "41\u201344"
+    ]
+   ],
+   "tips": [
+    "In Un'Goro, keep A Mangled Journal and take its quest."
+   ]
+  },
+  {
+   "id": "rugged-leather",
+   "name": "Rugged Leather",
+   "url": "https://www.wow-professions.com/forever/rugged-leather-farming",
+   "spots": [
+    [
+     "Winterspring",
+     "Ice Thistle Patriarchs, Matriarchs and Yetis south of Everlook",
+     "55\u201358"
+    ],
+    [
+     "Eastern Plaguelands (north)",
+     "Frenzied Plaguehounds, Monstrous Plaguebats",
+     "56\u201358"
+    ],
+    [
+     "Eastern Plaguelands (south)",
+     "Plaguehound Runts, Plaguebats",
+     "53\u201355"
+    ],
+    [
+     "Un'Goro Crater (west)",
+     "Frenzied Pterrordaxes, Elder Diemetradons",
+     "52\u201355"
+    ],
+    [
+     "Felwood",
+     "Felpaw Wolves, Angerclaw Bears",
+     "47\u201350"
+    ]
+   ],
+   "tips": [
+    "Felwood is the best choice for characters below 55."
+   ]
+  },
+  {
+   "id": "wool-cloth",
+   "name": "Wool Cloth",
+   "url": "https://www.wow-professions.com/forever/wool-cloth-farming",
+   "spots": [
+    [
+     "The Barrens",
+     "Bael'dun Excavators and Foremen",
+     "21\u201325",
+     "Horde"
+    ],
+    [
+     "Duskwood",
+     "Skeletal Warriors, Skeletal Mages",
+     "21\u201323",
+     "Alliance"
+    ],
+    [
+     "Hillsbrad Foothills",
+     "Syndicate at Durnholde Keep",
+     "20\u201322",
+     "Both"
+    ],
+    [
+     "Wetlands",
+     "Mosshide Gnolls, Mongrels",
+     "20\u201322",
+     "Alliance"
+    ],
+    [
+     "Stonetalon Mountains",
+     "Bloodfury harpies",
+     "23\u201325",
+     "Both"
+    ]
+   ],
+   "tips": [
+    "Wool drops equally often from every mob in a five-level band, so kill the lowest-level ones."
+   ]
+  },
+  {
+   "id": "silk-cloth",
+   "name": "Silk Cloth",
+   "url": "https://www.wow-professions.com/forever/silk-cloth-farming",
+   "spots": [
+    [
+     "Riverglades",
+     "Redridge Scouts, Mystics, Trappers, Brutes (west)",
+     "35\u201338",
+     "Both"
+    ],
+    [
+     "Stranglethorn Vale",
+     "Bloodscalp trolls at the ruins northwest of Grom'gol",
+     "34\u201337",
+     "Both"
+    ],
+    [
+     "Arathi Highlands",
+     "Witherbark trolls, outside and in the cave",
+     "32\u201336",
+     "Both"
+    ],
+    [
+     "Alterac Mountains",
+     "Crushridge Ogres and Brutes, northern Ruins of Alterac",
+     "34\u201336",
+     "Both"
+    ],
+    [
+     "Hillsbrad Foothills",
+     "Mudsnout Gnolls at Nethander Stead",
+     "26\u201328",
+     "Both"
+    ]
+   ],
+   "tips": [
+    "Riverglades is one of Forever's new zones.",
+    "Mudsnout gnolls' Sling Mud halves your hit chance."
+   ]
+  }
+ ]
+}

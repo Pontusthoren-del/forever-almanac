@@ -1,0 +1,34 @@
+{
+  "_doc": "Raid consumables per role. 'agreed' = the flask/elixir is named by both ConquestCapped and RankedBoost.",
+  "sources": [
+    { "name": "ConquestCapped – WoW Forever raid consumables", "url": "https://conquestcapped.com/guides/wow-forever/raid-consumables/", "tier": "community-guide", "updated": "2026-12-16" },
+    { "name": "RankedBoost – best WoW Forever consumables", "url": "https://rankedboost.com/world-of-warcraft/forever/buffs/consumables/", "tier": "community-guide", "updated": "2026-11-10" },
+    { "name": "Skycoach – WoW Forever raid consumables", "url": "https://skycoach.gg/blog/wow-forever/articles/best-consumables", "tier": "community-guide" }
+  ],
+  "roles": [
+    { "id": "tank", "name": "Tank", "flask": "Flask of the Titans", "elixirs": "Elixir of the Phalanx + a threat elixir", "food": "Dirge's Kickin' Chimaerok Chops or Savory Turtle Stew", "potion": "Greater Stoneshield Potion", "weapon": "Dense Sharpening Stone / Dense Weightstone", "agreed": ["Elixir of the Phalanx", "Greater Stoneshield Potion", "Savory Turtle Stew"], "agreedNote": "Tank elixir, potion and food also named by Skycoach." },
+    { "id": "melee-str", "name": "Melee (Strength)", "flask": "Flask of the Titans (Natural Aggression in Hyjal raids)", "elixirs": "Elixir of the Grizzly + Elixir of the Mongoose", "food": "Steaming Stag Steak or Smoked Desert Dumplings", "potion": "Mighty Rage Potion or Major Frenzy Potion", "weapon": "Elemental Sharpening Stone", "agreed": ["Flask of the Titans", "Elixir of the Grizzly"] },
+    { "id": "melee-agi", "name": "Melee (Agility) & Hunter", "flask": "Flask of the Titans (Natural flask in Hyjal raids)", "elixirs": "Elixir of the Mongoose (Hunters add Elixir of Cunning)", "food": "Swiftstrike Steak", "potion": "Major Frenzy Potion", "weapon": "Elemental Sharpening Stone or poisons", "agreed": ["Flask of the Titans", "Elixir of the Mongoose"] },
+    { "id": "caster", "name": "Caster", "flask": "Flask of Supreme Power", "elixirs": "Greater Arcane Elixir + school elixir (Shadow Power / Nature Power)", "food": "Baked Salmon or Lobster Stew", "potion": "Major Spellblasting Potion", "weapon": "Wizard Oil", "agreed": ["Flask of Supreme Power", "Greater Arcane Elixir"] },
+    { "id": "healer", "name": "Healer", "flask": "Flask of Distilled Wisdom", "elixirs": "Greater Cleric's Elixir + Greater Mageblood Elixir", "food": "Sage's Tea, Soaring Pamplona or Bat Hachee", "potion": "Major Mender's Potion or Major Mana Potion", "weapon": "Lesser Mana Oil", "agreed": ["Flask of Distilled Wisdom", "Greater Cleric's Elixir"] }
+  ],
+  "rules": [
+    "Only one flask at a time; it lasts 2 hours and survives death.",
+    "One elixir per stat: two elixirs for the same stat don't add up. Elixirs end when you die.",
+    "Only one Well Fed food buff applies (Dragonbreath Chili is the exception).",
+    "All potions share one 2-minute cooldown.",
+    "Each weapon takes one oil, stone or imbue.",
+    "Skip elixirs that copy a class buff you already get in the raid (e.g. Intellect with Arcane Intellect)."
+  ],
+  "newFlasks": {
+    "note": "New in Forever, Alchemy 300. +30 Stamina everywhere; the 2% bonus works only on Mount Hyjal, in Hyjal Summit and in Barrow Deeps.",
+    "flasks": [ ["Natural Aggression", "+2% crit"], ["Natural Accuracy", "+2% hit"], ["Natural Precision", "2% less chance to be dodged or parried"], ["Natural Swiftness", "+2% haste"] ]
+  },
+  "onyxia": [
+    "Fire resistance helps; Blizzard advises building some, without a number.",
+    "Flask of Chromatic Resistance (+25 all resistances) replaces your normal flask.",
+    "Juju Ember (+15 Fire resistance, 10 min) and Drakefire Amulet (+15 Fire resistance).",
+    "Greater Fire Protection Potion before the pull, another for phase 2 (shares the potion cooldown).",
+    "Natural flasks give only their Stamina in Onyxia's Lair."
+  ]
+}

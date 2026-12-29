@@ -1,0 +1,40 @@
+{
+  "_doc": "Profession facts. Each fact carries its source. Where sources disagree we show every figure instead of picking one.",
+  "maxSkill": { "value": 300, "sources": [
+    { "name": "Overgear – WoW Forever profession changes", "url": "https://overgear.com/guides/wow-forever/professions-changes/", "tier": "community-guide" },
+    { "name": "Metabot – WoW Forever professions", "url": "https://metabot.gg/en/wow-forever/professions", "tier": "community-data" } ] },
+  "rules": [
+    { "text": "Each character can learn two primary professions plus the secondary skills (Cooking, First Aid, Fishing).", "source": { "name": "Overgear – WoW Forever profession changes", "url": "https://overgear.com/guides/wow-forever/professions-changes/", "tier": "community-guide" } },
+    { "text": "Recipes keep fixed materials and fixed item stats, as in Classic.", "source": { "name": "Overgear – WoW Forever profession changes", "url": "https://overgear.com/guides/wow-forever/professions-changes/", "tier": "community-guide" } },
+    { "text": "Many recipes turn grey at different skill levels than in Classic, so Classic leveling guides only partly work.", "source": { "name": "Wowhead – WoW Forever profession leveling guides", "url": "https://www.wowhead.com/forever/classicplus-profession-leveling-guides-outro", "tier": "community-guide" } },
+    { "text": "Blizzard announced over 600 new recipes across professions and level ranges.", "source": { "name": "RankedBoost – WoW Forever professions", "url": "https://rankedboost.com/world-of-warcraft/forever/professions/", "tier": "community-data" } }
+  ],
+  "recipeCounts": {
+    "_note": "Community counts from the game files. They disagree slightly, so all are shown.",
+    "figures": [
+      { "total": 2528, "newInForever": 945, "source": { "name": "Metabot", "url": "https://metabot.gg/en/wow-forever/professions", "tier": "community-data" } },
+      { "total": 2519, "newInForever": null, "source": { "name": "Recipe Registry addon (CurseForge)", "url": "https://www.curseforge.com/wow/addons/recipe-registry", "tier": "community-data" } },
+      { "total": null, "newInForever": 884, "source": { "name": "RankedBoost (excludes six moved Healing Potions)", "url": "https://rankedboost.com/world-of-warcraft/forever/professions/", "tier": "community-data" } }
+    ]
+  },
+  "professions": [
+    { "id": "alchemy", "name": "Alchemy", "type": "primary-crafting", "wikiPage": "Forever_alchemy_recipes" },
+    { "id": "blacksmithing", "name": "Blacksmithing", "type": "primary-crafting", "wikiPage": "Forever_blacksmithing_plans", "counts": [ { "recipes": 512, "new": 197, "src": "Metabot" }, { "recipes": null, "new": 194, "src": "RankedBoost" } ] },
+    { "id": "enchanting", "name": "Enchanting", "type": "primary-crafting", "wikiPage": "Forever_enchanting_formulas" },
+    { "id": "engineering", "name": "Engineering", "type": "primary-crafting", "wikiPage": "Forever_engineering_schematics" },
+    { "id": "leatherworking", "name": "Leatherworking", "type": "primary-crafting", "wikiPage": "Forever_leatherworking_patterns", "counts": [ { "recipes": 595, "new": 271, "src": "Metabot" }, { "recipes": null, "new": 267, "src": "RankedBoost" } ] },
+    { "id": "tailoring", "name": "Tailoring", "type": "primary-crafting" },
+    { "id": "herbalism", "name": "Herbalism", "type": "primary-gathering" },
+    { "id": "mining", "name": "Mining", "type": "primary-gathering" },
+    { "id": "skinning", "name": "Skinning", "type": "primary-gathering" },
+    { "id": "cooking", "name": "Cooking", "type": "secondary", "wikiPage": "Forever_cooking_recipes" },
+    { "id": "first-aid", "name": "First Aid", "type": "secondary", "wikiPage": "Forever_first_aid_recipes" },
+    { "id": "fishing", "name": "Fishing", "type": "secondary" }
+  ],
+  "guides": [
+    { "name": "Wowhead – profession leveling (Forever)", "url": "https://www.wowhead.com/forever/classicplus-profession-leveling-guides-outro", "tier": "community-guide" },
+    { "name": "Icy Veins – profession overview (Forever)", "url": "https://www.icy-veins.com/wow-forever/professions-overview", "tier": "community-guide" },
+    { "name": "Warcraft Tavern – Cooking 1–300 (Forever)", "url": "https://www.warcrafttavern.com/forever/guides/cooking-leveling/", "tier": "community-guide" },
+    { "name": "Conquest Capped – Forever recipe database", "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-recipes/", "tier": "community-data" }
+  ]
+}

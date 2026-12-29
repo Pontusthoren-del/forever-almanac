@@ -1,0 +1,7 @@
+---
+import { TIERS, type Tier } from "../lib/data";
+interface Props { tier: Tier }
+const { tier } = Astro.props;
+const t = TIERS[tier] ?? { label: tier, help: "" };
+---
+<span class={`tier tier-${tier}`} title={t.help}>{t.label}</span>

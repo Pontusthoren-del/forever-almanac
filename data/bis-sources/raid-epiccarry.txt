@@ -1,0 +1,53 @@
+# source: EpicCarry – WoW Forever BiS (stats from Wowhead Forever tooltips, scored by spec stat order; raid lists only for three specs)
+# tier: community-guide
+# phase: raid
+## warrior/fury | updated=2026-12-28 | url=https://epiccarry.com/blogs/wow-forever-bis-list/
+Head | Lionheart Helm | Crafted (Blacksmithing)
+Neck | Seed of Unreason | Ancient of Decay, Hyjal Summit
+Shoulder | Thundercrest Pauldrons | Sylvestris Dusksong, Hyjal Summit
+Back | Cloak of the Unerring | Tracker Stillwind, Hyjal Summit
+Chest | Timbermaw Tunic | Crafted (Leatherworking)
+Wrist | Forest Stalker's Bracers | PvP reputation vendor
+Hands | Grips of Fading Life | Ancient of Decay, Hyjal Summit
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Titanic Leggings | Crafted (Blacksmithing)
+Feet | Pulsewalker Boots | Amethrax, Barrow Deeps
+Finger | Ring of Violet Diamonds | Amethrax, Barrow Deeps
+Finger | Don Julio's Band | PvP reputation vendor
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+Trinket | Blackhand's Breadth | Quest reward
+MainHand | Persuader | Crafted (Blacksmithing)
+OffHand | Flurry Axe | World drop
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## rogue/combat | updated=2026-12-28 | url=https://epiccarry.com/blogs/wow-forever-bis-list/
+Head | Thaloruun, Crown of the Wild King | The Wild King, Hyjal Summit
+Neck | Locket of Forbidden Love | Ravus and Darlissa, Barrow Deeps
+Shoulder | Grimstitch Spaulders | Tier set
+Back | Eskhandar's Pelt | Chillhowl, Barrow Deeps
+Chest | Grimstitch Chestpiece | Tier set
+Wrist | Nightwarden Bindings | Sonya Darkhallow, Barrow Deeps
+Hands | Grimstitch Gloves | Tier set
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Grimstitch Pants | Tier set
+Feet | Grimstitch Boots | Tier set
+Finger | Loop of Lingering Echoes | Gharalis the Abyssal, Hyjal Summit
+Finger | Band of Fallen Ambition | The Wild King, Hyjal Summit
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+Trinket | Darkmoon Card: Maelstrom | Darkmoon Faire
+MainHand | Deathbringer | Onyxia, Onyxia's Lair
+OffHand | Rumination | Time-Lost Battalion, Hyjal Summit
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## mage/arcane | updated=2026-12-28 | url=https://epiccarry.com/blogs/wow-forever-bis-list/
+Head | Tempestwing Circlet | Sylvestris Dusksong, Hyjal Summit
+Neck | King's Covenant | The Wild King, Hyjal Summit
+Shoulder | Dreamless Sky Epaulets | Nythus the Dreambound, Hyjal Summit
+Back | Astral Veil | Time-Lost Battalion, Hyjal Summit
+Chest | Robe of Withered Boughs | Ancient of Decay, Hyjal Summit
+Wrist | Moonwake Bands | Bandalar, Hyjal Summit
+Hands | Manaflare Gloves | Tier set
+Waist | Belt of Restorative Gales | Sylvestris Dusksong, Hyjal Summit
+Legs | Manaflare Pants | Tier set
+Feet | Footwraps of Serenity | Council of Thorns, Hyjal Summit
+Finger | Band of the Bound Wyrm | Nythus the Dreambound, Hyjal Summit
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit

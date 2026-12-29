@@ -1,0 +1,952 @@
+{
+  "class": "warrior",
+  "spec": "protection",
+  "generated": "2026-12-28",
+  "builds": [
+    {
+      "id": "default",
+      "name": "Protection",
+      "phases": {
+        "pre-raid": {
+          "name": "Pre-raid",
+          "sources": [
+            {
+              "id": "gamingcy",
+              "name": "Gamingcy",
+              "description": "WoW Forever pre-raid BiS (items checked in the Forever item database; includes reputation and world-boss items)",
+              "tier": "community-guide",
+              "url": "https://gamingcy.com/blog/wow-forever-pre-raid-bis",
+              "updated": "2026-12-26"
+            },
+            {
+              "id": "rankedboost",
+              "name": "RankedBoost",
+              "description": "WoW Forever class guides (own stat weights)",
+              "tier": "community-guide",
+              "url": "https://rankedboost.com/world-of-warcraft/forever/class/warrior/protection/",
+              "updated": "2026-12-19"
+            },
+            {
+              "id": "timesaver",
+              "name": "Timesaver",
+              "description": "WoW Forever Pre-Raid BiS (stat-weight engine; Alliance table; source type only)",
+              "tier": "community-data",
+              "url": "https://timesaver.gg/tools/wow-forever/bis/warrior",
+              "updated": "2026-12-19"
+            }
+          ],
+          "sourceCount": 3,
+          "agreement": 29,
+          "slots": [
+            {
+              "slot": "Head",
+              "label": "Head",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Enchanted Thorium Helm",
+                  "location": "Crafted (Blacksmithing 300)",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Faceguard of Heroism",
+                  "location": "Quest: Saving the Best for Last, Ironforge/Orgrimmar",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Lionheart Helm",
+                  "location": "Crafted (Blacksmithing 300)",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Neck",
+              "label": "Neck",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Horn of Ve'han",
+                  "location": "Quest, Mount Hyjal",
+                  "sources": [
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Amulet of the Darkmoon",
+                  "location": "Darkmoon Faire, 1200 tickets",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Shoulder",
+              "label": "Shoulder",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Lightforge Spaulders",
+                  "location": "Dungeon",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Pauldrons of Glory",
+                  "location": "Tier token, Kathris the Haunted",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Theramore Spaulders",
+                  "location": "Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Back",
+              "label": "Back (cloak)",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Redoubt Cloak",
+                  "location": "Dire Maul North",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Shifting Cloak",
+                  "location": "Crafted",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Stalwart Cloak",
+                  "location": "Vendor, Booty Bay (Tarnished Undermine Reals)",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Chest",
+              "label": "Chest",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Breastplate of Bloodthirst",
+                  "location": "Quest",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Breastplate of the Chromatic Flight",
+                  "location": "Quest chain: Catalogue of the Wayward",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Chestguard of Heroism",
+                  "location": "Quest: Saving the Best for Last",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Wrist",
+              "label": "Wrist",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Spike Crested Bracers",
+                  "location": "Bonesnout the Unbroken, Blackmaw Hold",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Vigorsteel Vambraces",
+                  "location": "Darkmaster Gandling, Scholomance",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Wristguards of Heroism",
+                  "location": "Quest: An Earnest Proposition",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Hands",
+              "label": "Hands",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Heavy Thorium Gauntlets",
+                  "location": "Crafted (Blacksmithing 300)",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Voone's Vice Grips",
+                  "location": "Quest",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Waist",
+              "label": "Waist",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Brigam Girdle",
+                  "location": "General Drakkisath, Upper Blackrock Spire",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Valiant's Waistguard",
+                  "location": "Vendor, Booty Bay (Tarnished Undermine Reals)",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Waistguard of Heroism",
+                  "location": "Quest: Just Compensation",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Legs",
+              "label": "Legs",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Legguards of Glory",
+                  "location": "Crafted (Blacksmithing)",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Sentinel's Plate Legguards",
+                  "location": "Reputation: Silverwing Sentinels / Warsong Outriders, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Titanic Leggings",
+                  "location": "Crafted (Blacksmithing)",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Feet",
+              "label": "Feet",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Depleted Thorium Sabatons",
+                  "location": "Crafted (Blacksmithing 300)",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Greaves of Glory",
+                  "location": "Tier set vendor: Loren Ravenlock",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Sabatons of Heroism",
+                  "location": "Quest: Anthion's Parting Words",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Finger",
+              "label": "Rings",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Band of the Steadfast Hero",
+                  "location": "Kormok, Scholomance",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Blackstone Ring",
+                  "location": "Princess Theradras, Maraudon",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Magni's Will / Thrall's Resolve",
+                  "location": "Quest: The Princess's Surprise (A) / The Princess Saved? (H)",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Ring of Awareness",
+                  "location": "Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Venomvessel Ring",
+                  "location": "Dungeon",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Warden's Signet of Vigilance",
+                  "location": "Reputation: The Watchers, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Trinket",
+              "label": "Trinkets",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Defender's Grip Stabilizer",
+                  "location": "Vendor, Booty Bay (Tarnished Undermine Reals)",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "The Lion Horn of Stormwind",
+                  "location": "World drop",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Cleansed Vilebranch Medallion",
+                  "location": "Quest: Saving Sharpbeak (Alliance)",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Smolderweb's Eye",
+                  "location": "Mother Smolderweb, Blackrock Spire",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "MainHand",
+              "label": "Main hand",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Dal'Rend's Sacred Charge",
+                  "location": "Upper Blackrock Spire",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Greenhammer",
+                  "location": "Crafted (Blacksmithing)",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Ironwood Blade",
+                  "location": "Crafted (Blacksmithing 300)",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "OffHand",
+              "label": "Off hand",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Evergreen Shield",
+                  "location": "Crafted (Blacksmithing 300)",
+                  "sources": [
+                    "gamingcy",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Draconian Deflector",
+                  "location": "General Drakkisath, Blackrock Spire",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Ranged",
+              "label": "Ranged / relic",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Outrider's Bow",
+                  "location": "Reputation: Silverwing Sentinels / Warsong Outriders, Revered",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Satyr's Bow",
+                  "location": "Dire Maul (Warpwood Quarter)",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Willey's Portable Howitzer",
+                  "location": "Cannon Master Willey, Stratholme",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                }
+              ]
+            }
+          ]
+        },
+        "raid": {
+          "name": "Phase 1 raid",
+          "sources": [
+            {
+              "id": "raid-kovarel",
+              "name": "Kovarel",
+              "description": "WoW Forever Phase 1 BiS (sim-optimised per spec)",
+              "tier": "community-data",
+              "url": "https://kovarel.com/wow-forever/bis/warrior/protection",
+              "updated": "2026-12-28"
+            },
+            {
+              "id": "raid-skycoach",
+              "name": "Skycoach",
+              "description": "WoW Forever Phase 1 BiS for all 27 specs",
+              "tier": "community-guide",
+              "url": "https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide",
+              "updated": "2026-12-22"
+            }
+          ],
+          "sourceCount": 2,
+          "agreement": 12,
+          "slots": [
+            {
+              "slot": "Head",
+              "label": "Head",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Greathelm of Glory",
+                  "location": "Tier token, Onyxia",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Premier Warlord's Mortarplate Headpiece",
+                  "location": "PvP vendor: Lady Palanseer",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Neck",
+              "label": "Neck",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Gorget of Remorse",
+                  "location": "Nythus the Dreambound, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Horn of Ve'han",
+                  "location": "Quest, Mount Hyjal",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Shoulder",
+              "label": "Shoulder",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Pauldrons of Glory",
+                  "location": "Tier token, Kathris the Haunted",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Thundercrest Pauldrons",
+                  "location": "Sylvestris Dusksong, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Back",
+              "label": "Back (cloak)",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Eskhandar's Pelt",
+                  "location": "Chillhowl, Barrow Deeps",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Regent's Veil",
+                  "location": "Onyxia, Onyxia's Lair",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Chest",
+              "label": "Chest",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Breastplate of Glory",
+                  "location": "Tier set vendor: Loren Ravenlock",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Chestguard of Glory",
+                  "location": "Tier token, The Wild King",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Wrist",
+              "label": "Wrist",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Armplates of Dominion",
+                  "location": "",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Vambraces of Bound Spirit",
+                  "location": "Kathris the Haunted, Hyjal Summit",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Hands",
+              "label": "Hands",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Handguards of Glory",
+                  "location": "Tier token, Ravus and Darlissa",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Premier Champion's Mortarplate Gauntlets",
+                  "location": "PvP vendor: Lady Palanseer",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Waist",
+              "label": "Waist",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Brigam Girdle",
+                  "location": "General Drakkisath, Upper Blackrock Spire",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Shattering Star Girdle",
+                  "location": "Anara Chillwind, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Legs",
+              "label": "Legs",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Legplates of Glory",
+                  "location": "Tier set vendor: Loren Ravenlock",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Mortal King Legguards",
+                  "location": "Valdrus Blackthorne, Hyjal Summit",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Feet",
+              "label": "Feet",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Sabatons of Glory",
+                  "location": "Tier set vendor: Loren Ravenlock",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Finger",
+              "label": "Rings",
+              "status": "partial",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Warden's Signet of Vigilance",
+                  "location": "Reputation: The Watchers, Exalted",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Basaltus' Seal",
+                  "location": "Time-Lost Battalion, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Gloomrunner's Ring",
+                  "location": "Old Gloomlurker, Hyjal Summit",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Trinket",
+              "label": "Trinkets",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Defender's Grip Stabilizer",
+                  "location": "Vendor, Booty Bay (Tarnished Undermine Reals)",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Onyxia Blood Talisman",
+                  "location": "Quest: For All To See",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Seed of Eternity",
+                  "location": "Bandalar, Hyjal Summit",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "The Hanging Thread",
+                  "location": "Khalith the Dreadspinner, Barrow Deeps",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "MainHand",
+              "label": "Main hand",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Ironwood Blade",
+                  "location": "Crafted (Blacksmithing 300)",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Premier High Warlord's Blade",
+                  "location": "PvP vendor: Sergeant Thunderhorn",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "OffHand",
+              "label": "Off hand",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Bulwark of Lost Seasons",
+                  "location": "Ancient of Decay, Hyjal Summit",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Force Reactive Disk",
+                  "location": "Crafted (Engineering)",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Ranged",
+              "label": "Ranged / relic",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Crystalstring Hornbow",
+                  "location": "Chillhowl, Barrow Deeps",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Wraithfang Knives",
+                  "location": "Time-Lost Battalion, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "stats": "Defense 1.54 > Stamina 1.00 > Dodge 0.58 > Strength 0.50 > Hit 0.50 > Block 0.49",
+      "statnote": "Defense value follows the original game; not confirmed for Forever.",
+      "talents": "4/15/32 | Shield Slam, Last Stand, Unbridled Wrath 5/5, Concussion Blow, Focused Rage 3/3, Improved Shield Wall 2/2, Vanguard, Defiance 3/3",
+      "enchants": "Neck Strength; Cloak Dodge; Chest Major Stamina; Wrist Superior Deflection; Hands Superior Strength; Feet Greater Stamina; One-hand Crusader; Shield Excellent Stamina",
+      "statsSource": {
+        "name": "RankedBoost",
+        "url": "https://rankedboost.com/world-of-warcraft/forever/class/warrior/protection/",
+        "updated": "2026-12-19",
+        "tier": "community-guide"
+      }
+    }
+  ]
+}

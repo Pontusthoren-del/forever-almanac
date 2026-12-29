@@ -1,0 +1,302 @@
+{
+ "_doc": "Rotation / spell priority per spec from Method's WoW Forever class guides (community guide). Short ability lists only; see the linked page for detail.",
+ "source": {
+  "name": "Method \u2013 WoW Forever class guides",
+  "tier": "community-guide"
+ },
+ "specs": {
+  "mage/arcane": {
+   "updated": "2026-12-02",
+   "url": "https://www.method.gg/wow-forever/class-guides/arcane-mage/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Arcane Power",
+    "Pyroblast at 3 Heating Up and 4 Arcane Blast stacks",
+    "Fire Blast",
+    "Arcane Missiles with Missile Barrage",
+    "Presence of Mind for Arcane Wrath or Pyroblast",
+    "Arcane Wrath at 4 Arcane Blast stacks",
+    "Arcane Blast as filler"
+   ],
+   "aoe": "Arcane Explosion; precast Flamestrike when safe (high threat, long cast).",
+   "note": "Arcane/Pyroblast build."
+  },
+  "mage/fire": {
+   "updated": "2026-12-02",
+   "url": "https://www.method.gg/wow-forever/class-guides/fire-mage/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Combustion",
+    "Scorch to keep 5 Fire Vulnerability stacks",
+    "Arcane Blast to keep its buff",
+    "Pyroblast at 3 Heating Up",
+    "Fire Blast",
+    "Arcane Missiles with Missile Barrage",
+    "Fireball"
+   ],
+   "aoe": null,
+   "note": "Fireball/Arcane build. Use Mana Ruby or Evocation for mana."
+  },
+  "mage/frost": {
+   "updated": "2026-12-02",
+   "url": "https://www.method.gg/wow-forever/class-guides/frost-mage/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Keep Ice Barrier up",
+    "Mana Ruby or Evocation when needed",
+    "Ice Lance on Fingers of Frost or frozen targets",
+    "Arcane Missiles with Missile Barrage",
+    "Frostbolt"
+   ],
+   "aoe": "Flamestrike if safe, Blizzard, Cone of Cold (with Winter's Chill), Arcane Explosion.",
+   "note": null
+  },
+  "warlock/affliction": {
+   "updated": "2026-11-29",
+   "url": "https://www.method.gg/wow-forever/class-guides/affliction-warlock/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Send pet in",
+    "Your assigned Curse",
+    "Shadow Bolt on Nightfall procs",
+    "Amplify Curse, then Bane of Agony",
+    "Corruption",
+    "Siphon Life",
+    "Immolate"
+   ],
+   "aoe": null,
+   "note": "Filler Shadow Bolt or Wrack; Life Tap below 30% mana, not in the last minute."
+  },
+  "warlock/demonology": {
+   "updated": "2026-11-29",
+   "url": "https://www.method.gg/wow-forever/class-guides/demonology-warlock/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Bane of Doom if it can run its full duration",
+    "Corruption",
+    "Immolate",
+    "Soul Fire on Decimation procs",
+    "Searing Pain",
+    "Life Tap below 30% mana"
+   ],
+   "aoe": null,
+   "note": null
+  },
+  "priest/shadow": {
+   "updated": "2026-12-04",
+   "url": "https://www.method.gg/wow-forever/class-guides/shadow-priest/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Mind Blast (pre-cast)",
+    "Shadow Word: Pain when under 3 sec left",
+    "Devouring Plague",
+    "Mind Blast",
+    "Shadow Word: Death",
+    "Mind Flay"
+   ],
+   "aoe": "Shadow Word: Pain on as many targets as possible, direct damage on cooldown; Devouring Plague on the target that dies soonest.",
+   "note": null
+  },
+  "shaman/elemental": {
+   "updated": "2026-12-08",
+   "url": "https://www.method.gg/wow-forever/class-guides/elemental-shaman/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Searing Totem and utility totems in advance",
+    "Flame Shock, refreshed before it ends",
+    "Lightning Mastery plus racial",
+    "Lightning Bolt as filler"
+   ],
+   "aoe": "Magma Totem, Fire Nova on cooldown, Lightning Mastery, Chain Lightning spam during Mastery, then on cooldown.",
+   "note": null
+  },
+  "rogue/assassination": {
+   "updated": "2026-12-10",
+   "url": "https://www.method.gg/wow-forever/class-guides/assassination-rogue/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Vanish to re-apply Garrote",
+    "Slice and Dice up at 1 combo point",
+    "Mutilate as main builder",
+    "Shank as often as energy allows",
+    "Eviscerate at 5 combo points"
+   ],
+   "aoe": null,
+   "note": "Mutilate version; the Combat Venom variant uses Sinister Strike instead."
+  },
+  "rogue/combat": {
+   "updated": "2026-12-10",
+   "url": "https://www.method.gg/wow-forever/class-guides/combat-rogue/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Vanish to re-apply Garrote",
+    "Slice and Dice with as few combo points as possible",
+    "Shank without capping energy",
+    "Sinister Strike as main builder",
+    "Eviscerate at 5 combo points"
+   ],
+   "aoe": "Blade Flurry in the opener.",
+   "note": "Sinister Strike version; the Backstab version uses Eviscerate at 4."
+  },
+  "rogue/subtlety": {
+   "updated": "2026-12-10",
+   "url": "https://www.method.gg/wow-forever/class-guides/subtlety-rogue/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Garrote with Ghostly Strike; Vanish if Ghostly Strike misses",
+    "Slice and Dice at low combo points",
+    "Rupture up, at 3 combo points",
+    "Death Mark at 5 combo points",
+    "Shank when energy isn't capped",
+    "Hemorrhage as main builder"
+   ],
+   "aoe": null,
+   "note": "Death Mark build; the Hemo Seal Fate variant uses Eviscerate instead."
+  },
+  "hunter/marksmanship": {
+   "updated": "2026-11-29",
+   "url": "https://www.method.gg/wow-forever/class-guides/marksmanship-hunter/rotation-and-playstyle",
+   "kind": "habits",
+   "rotation": [
+    "Rapid Fire plus racial",
+    "Sniper Shot",
+    "Arcane Shot",
+    "Multi-Shot"
+   ],
+   "aoe": "Multi-Shot.",
+   "note": "Opener order; after that press what's off cooldown while Auto Shot does the steady damage."
+  },
+  "hunter/survival": {
+   "updated": "2026-11-29",
+   "url": "https://www.method.gg/wow-forever/class-guides/survival-hunter/rotation-and-playstyle",
+   "kind": "habits",
+   "rotation": [
+    "Rapid Fire plus racial",
+    "Aimed Shot to open",
+    "Raptor Strike and Strider Kick on cooldown",
+    "Mongoose Bite whenever possible",
+    "Immolation Trap",
+    "Mongoose Bite right away on Expose Prey",
+    "Multi-Shot"
+   ],
+   "aoe": "Explosive Trap with Multi-Shot.",
+   "note": "Weaving build; the source doesn't rank these strictly."
+  },
+  "druid/balance": {
+   "updated": "2026-12-23",
+   "url": "https://www.method.gg/wow-forever/class-guides/balance-druid/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Elune's Light (Night Elf only)",
+    "Moonfire if missing",
+    "Insect Swarm if missing",
+    "Starfire during Eclipse",
+    "Wrath"
+   ],
+   "aoe": "2\u20133 targets: both DoTs on all, then Starfire/Wrath; 4\u20135: DoTs then Hurricane; 6+: Hurricane.",
+   "note": null
+  },
+  "druid/feral": {
+   "updated": "2026-12-02",
+   "url": "https://www.method.gg/wow-forever/class-guides/feral-dps-druid/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Keep Faerie Fire up",
+    "Ferocious Bite at 4\u20135 CP if Rip has 3+ sec left and energy is pooled",
+    "Shifting Power on cooldown without capping energy",
+    "Shred on Omen procs",
+    "Rip up, ideally at 5 CP",
+    "Rake up; never overwrite it",
+    "Shred with extra energy (Claw if you can't get behind)"
+   ],
+   "aoe": "Shifting Power under 55 energy, 5-CP Rip on priority targets, spread Rake, then Shred.",
+   "note": "Cat (Mono Cat) priority."
+  },
+  "druid/restoration": {
+   "updated": "2026-12-13",
+   "url": "https://www.method.gg/wow-forever/class-guides/restoration-druid/rotation-and-playstyle",
+   "kind": "habits",
+   "rotation": [
+    "Rejuvenation before damage lands",
+    "Regrowth for quick spot heals",
+    "Healing Touch sparingly on the tank",
+    "Swiftmend in emergencies on targets with your HoTs",
+    "Nature's Swiftness for an instant Healing Touch or Wild Growth"
+   ],
+   "aoe": "Wild Growth (best on Omen procs) and Tranquility as the big group cooldown.",
+   "note": "An overview rather than a strict order."
+  },
+  "shaman/enhancement": {
+   "updated": "2026-12-03",
+   "url": "https://www.method.gg/wow-forever/class-guides/enhancement-shaman/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Keep Flame Shock up",
+    "Keep Searing or Magma Totem up",
+    "Stormstrike on cooldown",
+    "Lightning Bolt at 5 Maelstrom Weapon stacks",
+    "Earth Shock",
+    "Fire Nova"
+   ],
+   "aoe": "Fire Nova moves above Stormstrike and goes on cooldown.",
+   "note": null
+  },
+  "warlock/destruction": {
+   "updated": "2026-11-29",
+   "url": "https://www.method.gg/wow-forever/class-guides/destruction-warlock/rotation-and-playstyle",
+   "kind": "priority",
+   "rotation": [
+    "Your assigned Curse",
+    "Bane of Doom if the fight lasts its full duration",
+    "Bane of Agony plus Amplify Curse (under 1 min left)",
+    "Immolate, then Corruption, if missing",
+    "Conflagrate while Immolate is up",
+    "Shadowburn",
+    "Life Tap under 30% mana, otherwise Incinerate"
+   ],
+   "aoe": "Bane of Havoc on a much healthier main target; Corruption and Bane of Agony on targets living 15+ sec; Rain of Fire or Hellfire.",
+   "note": null
+  },
+  "priest/holy": {
+   "updated": "2026-12-16",
+   "url": "https://www.method.gg/wow-forever/class-guides/holy-priest/rotation-and-playstyle",
+   "kind": "habits",
+   "rotation": [
+    "Prayer of Mending on the tank every 10 sec",
+    "Power Word: Shield and Penance ahead of predictable damage",
+    "Flash Heal with Holy Binding when someone is low",
+    "Alternate downranked Greater Heal/Heal with Renew or Prayer of Mending",
+    "Don't repeat the same heal (Litany of Light)",
+    "Cancel unneeded heals to keep 5-second-rule regen"
+   ],
+   "aoe": "Prayer of Healing with Inner Focus for group spikes.",
+   "note": null
+  },
+  "shaman/restoration": {
+   "updated": "2026-12-03",
+   "url": "https://www.method.gg/wow-forever/class-guides/restoration-shaman/rotation-and-playstyle",
+   "kind": "habits",
+   "rotation": [
+    "Keep the best totems up (Strength of Earth, Searing, Windfury)",
+    "Riptide on targets taking steady damage, often tanks",
+    "Healing Wave for efficient single-target heals",
+    "Downrank Healing Wave when overhealing",
+    "Rank 2\u20133 Healing Wave on the main tank for Ancestral Healing",
+    "Match the spell rank to the healing needed"
+   ],
+   "aoe": "Chain Heal on injured targets with Riptide; Fire Resistance Totem for heavy fire damage.",
+   "note": null
+  },
+  "priest/discipline": {
+   "updated": null,
+   "url": "https://www.method.gg/wow-forever/class-guides/discipline-priest/rotation-and-playstyle",
+   "kind": "habits",
+   "rotation": [
+    "Shield incoming damage proactively with Power Word: Shield (60% cheaper for Discipline)",
+    "Heal targets that have Weakened Soul with Penance and Greater Heal, to trigger Renewed Hope and Divine Aegis"
+   ],
+   "aoe": null,
+   "note": "Partial: the source lists four habits and only these two could be read. Open the guide for the rest."
+  }
+ }
+}

@@ -1,0 +1,43 @@
+---
+import Base from "../../layouts/Base.astro";
+import Tier from "../../components/Tier.astro";
+import { load, TIERS, SECTIONS } from "../../lib/data";
+const { sources } = load("sources.json");
+---
+<Base title="How we source data" description="Where Forever Almanac's data comes from and how it is checked every day.">
+  <h1>How we source data</h1>
+  <div class="prose">
+    <p>WoW Forever is different enough from Classic that old data is often wrong. So we follow three rules:</p>
+    <ol>
+      <li><b>Every fact has a source and a label.</b></li>
+      <li><b>No guessing.</b> If we have no verified information, the page says so.</li>
+      <li><b>Real checks, not changed dates.</b> "Last data check" only moves when the nightly job actually ran, and "Last content change" only moves when a source really changed.</li>
+    </ol>
+    <h2>Labels</h2>
+    <ul>{Object.entries(TIERS).map(([k, v]) => <li><Tier tier={k as any} /> {v.help}</li>)}</ul>
+    <h2>What the nightly job does</h2>
+    <ul>
+      <li><b>Official posts:</b> finds new WoW: Forever hotfix and patch-note posts on the Blizzard forums and lists them (title, date, link).</li>
+      <li><b>Game data:</b> checks for a new WoW Forever client build and, when there is one, re-imports the item table from the game files.</li>
+      <li><b>Wiki:</b> checks the revision of each tracked Warcraft Wiki page and flags edits with a link to the exact diff.</li>
+      <li><b>Community guides:</b> detects when a tracked guide or BiS page changes and flags it for review. We never copy their text.</li>
+    </ul>
+    <p>Everything the job sees is on the <a href="../updates/">Updates</a> page, including sources that failed.</p>
+    <h2>Where each section comes from</h2>
+    <ul>
+      <li><b>Pre-raid BiS:</b> Gamingcy, RankedBoost and Timesaver lists, merged slot by slot. Stat weights, talents and enchants: RankedBoost.</li>
+      <li><b>Phase 1 raid BiS:</b> Skycoach and Kovarel for all specs, EpicCarry for Fury Warrior, Combat Rogue and Arcane Mage.</li>
+      <li><b>Rotations:</b> short priority lists summarised in our own words from Method (20 specs) and ConquestCapped (7 specs).</li>
+      <li><b>Professions:</b> recipes and skill levels from the game files and Warcraft Wiki (once the nightly job has imported them); routes, trainers and Forever notes from WoW-Professions; the calculated leveling route is our own.</li>
+      <li><b>Farming:</b> WoW-Professions farming guides.</li>
+    </ul>
+    <p>Where only one source covers something, the page says so. Where sources disagree, we show every pick rather than choosing one.</p>
+    <h2>Sources checked daily ({sources.length})</h2>
+    {Object.keys(SECTIONS).filter((k) => sources.some((s: any) => s.section === k)).map((k) => (
+      <details><summary><b>{SECTIONS[k]}</b> <span class="muted">({sources.filter((s: any) => s.section === k).length})</span></summary>
+        <ul>{sources.filter((s: any) => s.section === k).map((s: any) => <li><Tier tier={s.tier} /> <a href={s.url} target="_blank" rel="noopener">{s.name}</a></li>)}</ul>
+      </details>
+    ))}
+    <p class="muted">Item tooltips and icons are provided by Wowhead's tooltip widget.</p>
+  </div>
+</Base>

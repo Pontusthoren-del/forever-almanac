@@ -1,0 +1,803 @@
+{
+  "class": "priest",
+  "spec": "shadow",
+  "generated": "2026-12-28",
+  "builds": [
+    {
+      "id": "default",
+      "name": "Shadow",
+      "phases": {
+        "pre-raid": {
+          "name": "Pre-raid",
+          "sources": [
+            {
+              "id": "gamingcy",
+              "name": "Gamingcy",
+              "description": "WoW Forever pre-raid BiS (items checked in the Forever item database; includes reputation and world-boss items)",
+              "tier": "community-guide",
+              "url": "https://gamingcy.com/blog/wow-forever-pre-raid-bis",
+              "updated": "2026-12-26"
+            },
+            {
+              "id": "rankedboost",
+              "name": "RankedBoost",
+              "description": "WoW Forever class guides (own stat weights)",
+              "tier": "community-guide",
+              "url": "https://rankedboost.com/world-of-warcraft/forever/class/priest/shadow/",
+              "updated": "2026-12-19"
+            },
+            {
+              "id": "timesaver",
+              "name": "Timesaver",
+              "description": "WoW Forever Pre-Raid BiS (stat-weight engine; Alliance table; source type only)",
+              "tier": "community-data",
+              "url": "https://timesaver.gg/tools/wow-forever/bis/priest",
+              "updated": "2026-12-21"
+            }
+          ],
+          "sourceCount": 3,
+          "agreement": 71,
+          "slots": [
+            {
+              "slot": "Head",
+              "label": "Head",
+              "status": "agree",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Spellweaver's Turban",
+                  "location": "General Drakkisath, Upper Blackrock Spire",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Neck",
+              "label": "Neck",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Nacreous Shell Necklace",
+                  "location": "Cannon Master Willey, Stratholme",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Orb of the Darkmoon",
+                  "location": "Darkmoon Faire, 1200 tickets",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Shoulder",
+              "label": "Shoulder",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Mantle of Conviction",
+                  "location": "Crafted",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Rugged Mantle of the Timbermaw",
+                  "location": "Vendor (needs Tailoring 290 to wear)",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Virtuous Epaulets",
+                  "location": "Quest: Anthion's Parting Words, Ironforge/Orgrimmar",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Back",
+              "label": "Back (cloak)",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Arcanoweave Cloak",
+                  "location": "Vendor, Booty Bay (Tarnished Undermine Reals)",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Fel Cape",
+                  "location": "Crafted",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Chest",
+              "label": "Chest",
+              "status": "agree",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Robes of Dark Summons",
+                  "location": "Impaan the Imprisoner, Blackmaw Hold",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Wrist",
+              "label": "Wrist",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Dryad's Wrist Bindings",
+                  "location": "Reputation: Silverwing Sentinels / Warsong Outriders, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Netherpearl Cuffs",
+                  "location": "Crafted (Tailoring)",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Sublime Wristguards",
+                  "location": "Guard Mol'dar, Dire Maul",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Hands",
+              "label": "Hands",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Felcloth Gloves",
+                  "location": "Crafted (Tailoring 280)",
+                  "sources": [
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Gloves of Spell Mastery",
+                  "location": "Crafted (Tailoring 295)",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Waist",
+              "label": "Waist",
+              "status": "differ",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Ban'thok Sash",
+                  "location": "Ok'thor the Breaker, Blackrock Depths",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Belt of the Archmage",
+                  "location": "Crafted (Tailoring)",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Knowledge of the Timbermaw",
+                  "location": "Vendor (needs Tailoring 290 to wear)",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Legs",
+              "label": "Legs",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Leggings of Torment",
+                  "location": "Lord Valthalak, Blackrock Spire",
+                  "sources": [
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Sentinel's Silk Leggings",
+                  "location": "Reputation: Silverwing Sentinels / Warsong Outriders, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Feet",
+              "label": "Feet",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Treads of Conviction",
+                  "location": "Crafted (Tailoring)",
+                  "sources": [
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Omnicast Boots",
+                  "location": "Golem Lord Argelmach, Blackrock Depths",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Finger",
+              "label": "Rings",
+              "status": "partial",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Rune Band of Wizardry",
+                  "location": "Lord Valthalak, Blackrock Spire",
+                  "sources": [
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Channeler's Ring",
+                  "location": "Vendor, Booty Bay (Tarnished Undermine Reals)",
+                  "sources": [
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Don Mauricio's Band of Domination",
+                  "location": "Dungeon",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Mindtear Band",
+                  "location": "World boss: Taerar",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Warden's Signet of Brilliance",
+                  "location": "Reputation: The Watchers, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Trinket",
+              "label": "Trinkets",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Cleansed Vilebranch Icon",
+                  "location": "Quest: Saving Sharpbeak (Alliance)",
+                  "sources": [
+                    "gamingcy",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Eye of the Beast",
+                  "location": "Quest: For The Horde! / General Drakkisath's Demise",
+                  "sources": [
+                    "gamingcy",
+                    "rankedboost"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Smolderweb's Eye",
+                  "location": "Mother Smolderweb, Blackrock Spire",
+                  "sources": [
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "MainHand",
+              "label": "Main hand",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Blade of the New Moon",
+                  "location": "Immol'thar, Dire Maul",
+                  "sources": [
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Sageclaw",
+                  "location": "Reputation: League of Arathor / The Defilers, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "OffHand",
+              "label": "Off hand",
+              "status": "majority",
+              "coveredBy": 3,
+              "picks": [
+                {
+                  "name": "Book of the Dead",
+                  "location": "Balnazzar, Stratholme",
+                  "sources": [
+                    "rankedboost",
+                    "timesaver"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Tome of Shadow Force",
+                  "location": "Reputation: Stormpike Guard / Frostwolf Clan, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "TwoHand",
+              "label": "Two-hand",
+              "status": "single",
+              "coveredBy": 1,
+              "picks": [
+                {
+                  "name": "Ironbark Staff",
+                  "location": "Reputation: League of Arathor / The Defilers, Exalted",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": "two-hand"
+                }
+              ]
+            },
+            {
+              "slot": "Ranged",
+              "label": "Ranged / relic",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Skul's Ghastly Touch",
+                  "location": "Skul, Stratholme",
+                  "sources": [
+                    "gamingcy"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Torch of Light",
+                  "location": "Crafted (Enchanting 300)",
+                  "sources": [
+                    "timesaver"
+                  ],
+                  "option": null
+                }
+              ]
+            }
+          ]
+        },
+        "raid": {
+          "name": "Phase 1 raid",
+          "sources": [
+            {
+              "id": "raid-kovarel",
+              "name": "Kovarel",
+              "description": "WoW Forever Phase 1 BiS (sim-optimised per spec)",
+              "tier": "community-data",
+              "url": "https://kovarel.com/wow-forever/bis/priest/shadow",
+              "updated": "2026-12-28"
+            },
+            {
+              "id": "raid-skycoach",
+              "name": "Skycoach",
+              "description": "WoW Forever Phase 1 BiS for all 27 specs",
+              "tier": "community-guide",
+              "url": "https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide",
+              "updated": "2026-12-22"
+            }
+          ],
+          "sourceCount": 2,
+          "agreement": 69,
+          "slots": [
+            {
+              "slot": "Head",
+              "label": "Head",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Crown of the Hollow Queen",
+                  "location": "Chillhowl, Barrow Deeps",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Neck",
+              "label": "Neck",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "King's Covenant",
+                  "location": "The Wild King, Hyjal Summit",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Shockseed Amulet",
+                  "location": "Sylvestris Dusksong, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Shoulder",
+              "label": "Shoulder",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Deepburn Mantle",
+                  "location": "Umbrinoth, Barrow Deeps",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Back",
+              "label": "Back (cloak)",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Decayer's Drape",
+                  "location": "Ancient of Decay, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Chest",
+              "label": "Chest",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Robe of Withered Boughs",
+                  "location": "Ancient of Decay, Hyjal Summit",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Vest of Unshackled Beasts",
+                  "location": "Elder Minderel, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Wrist",
+              "label": "Wrist",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Bracers of the Unmade King",
+                  "location": "Valdrus Blackthorne, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Hands",
+              "label": "Hands",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Gloves of Distant Self",
+                  "location": "Del'lynar Songwood",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Waist",
+              "label": "Waist",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Belt of the Archmage",
+                  "location": "Crafted (Tailoring)",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Legs",
+              "label": "Legs",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Leggings of Overwhelming Power",
+                  "location": "Well of Sorrow, Barrow Deeps",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Feet",
+              "label": "Feet",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Shriekstep Slippers",
+                  "location": "Kathris the Haunted, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Finger",
+              "label": "Rings",
+              "status": "partial",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Signet of Darkhallow",
+                  "location": "Cache after Sonya Darkhallow, Barrow Deeps",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Band of the Bound Wyrm",
+                  "location": "Nythus the Dreambound, Hyjal Summit",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Warden's Signet of Brilliance",
+                  "location": "Reputation: The Watchers, Exalted",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Trinket",
+              "label": "Trinkets",
+              "status": "differ",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Jewel of the Guard Captain",
+                  "location": "Quest: Job Opening: Guard Captain of Revantusk Village (Horde)",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Prism of Duality",
+                  "location": "Anara Chillwind, Hyjal Summit",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Rune of Perfection",
+                  "location": "Vendor (Alliance): Illiyana Moonblaze",
+                  "sources": [
+                    "raid-kovarel"
+                  ],
+                  "option": null
+                },
+                {
+                  "name": "Weakness Analyzer",
+                  "location": "Vendor, Booty Bay (Tarnished Undermine Reals)",
+                  "sources": [
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "TwoHand",
+              "label": "Two-hand",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Soulrip Staff",
+                  "location": "Kathris the Haunted, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            },
+            {
+              "slot": "Ranged",
+              "label": "Ranged / relic",
+              "status": "agree",
+              "coveredBy": 2,
+              "picks": [
+                {
+                  "name": "Wand of Forgotten Wails",
+                  "location": "Old Gloomlurker, Hyjal Summit",
+                  "sources": [
+                    "raid-kovarel",
+                    "raid-skycoach"
+                  ],
+                  "option": null
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "stats": "Hit 1.98 > Haste 1.31 > Spell Power 1.00 > Crit 0.55 > MP5 0.53 > Intellect 0.35",
+      "statnote": "Assumes an 11% spell hit cap from gear; Blizzard has not announced Forever's hit cap.",
+      "talents": "14/3/34 | Shadowform, Silence, Vampiric Embrace, Mind Flay, Devouring Contagion 2/2, Dark Inspiration 5/5, Shadow Weaving 3/3, Improved Mind Flay 2/2",
+      "enchants": "Neck Spell Power; Wrist Greater Spellpower; Hands Shadow Power; Feet Greater Stamina; One-hand Spell Power; Off-hand Superior Intellect",
+      "statsSource": {
+        "name": "RankedBoost",
+        "url": "https://rankedboost.com/world-of-warcraft/forever/class/priest/shadow/",
+        "updated": "2026-12-19",
+        "tier": "community-guide"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+---
+import Base from "../../layouts/Base.astro";
+import Tier from "../../components/Tier.astro";
+import Unverified from "../../components/Unverified.astro";
+import { load, url, fmtDate, QUALITY, INVTYPE } from "../../lib/data";
+const items = load("items/items.json", null);
+const { classes } = load("classes.json");
+---
+<Base title="Database" section="database" description="Search every WoW Forever item from the game's own data: slot, item level, required level, quality and stats.">
+  <div class="kicker">Database</div>
+  <h1>Item database</h1>
+  {items ? (
+    <>
+      <p class="lead">{items.count.toLocaleString("en")} items from the WoW Forever game files, client build <b>{items.build}</b> (imported {fmtDate(items.fetched)}). <Tier tier="official" /></p>
+      <p class="notice">About 40% of Forever's items ship without stats until a player discovers them. An item with no stats below may just not be revealed yet. <a href={url("/guides/hidden-items/")}>Why?</a></p>
+      <div class="filters">
+        <input type="search" id="q" placeholder="Filter by name…" />
+        <select id="slot"><option value="">Any slot</option>{Object.entries(INVTYPE).filter(([k]) => k !== "0").map(([k, v]) => <option value={k}>{v}</option>)}</select>
+        <select id="quality"><option value="">Any quality</option>{QUALITY.slice(0, 6).map((q, i) => <option value={i}>{q}</option>)}</select>
+        <select id="cls"><option value="">Any class</option>{classes.map((c: any, i: number) => <option value={c.id}>{c.name}</option>)}</select>
+        <input type="number" id="minlvl" placeholder="Min item lvl" style="width:120px" />
+      </div>
+      <p class="muted" id="count" style="font-size:13px"></p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Item</th><th>Slot</th><th>Item lvl</th><th>Req lvl</th><th>Stats</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+      <p><button class="search-trigger" id="more" style="margin:12px 0;width:auto">Show more</button></p>
+      <script define:vars={{ invtype: INVTYPE, classIds: classes.map((c: any) => c.id) }}>
+        // Class bit masks in the game data: warrior=1, paladin=2, hunter=4, rogue=8, priest=16, shaman=64, mage=128, warlock=256, druid=1024
+        const MASK = { warrior: 1, paladin: 2, hunter: 4, rogue: 8, priest: 16, shaman: 64, mage: 128, warlock: 256, druid: 1024 };
+        const STAT = { 3: "Agility", 4: "Strength", 5: "Intellect", 6: "Spirit", 7: "Stamina", 12: "Defense", 13: "Dodge", 14: "Parry", 15: "Block", 31: "Hit", 32: "Crit", 35: "Resilience", 36: "Haste", 38: "Attack Power", 39: "Ranged AP", 41: "Healing", 42: "Spell Damage", 43: "Mana regen", 45: "Spell Power" };
+        const base = document.body.dataset.base.replace(/\/$/, "");
+        let all = [], shown = 100;
+        const $ = (id) => document.getElementById(id);
+        const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+        function apply() {
+          const q = $("q").value.trim().toLowerCase(), slot = $("slot").value, qual = $("quality").value, cls = $("cls").value, min = +$("minlvl").value || 0;
+          const res = all.filter((it) => (!q || it[1].toLowerCase().includes(q)) && (!slot || it[5] == slot) && (qual === "" || it[2] == qual) && it[3] >= min &&
+            (!cls || it[6] <= 0 || (it[6] & MASK[cls]) !== 0));
+          $("count").textContent = `${res.length.toLocaleString("en")} items match`;
+          $("rows").innerHTML = res.slice(0, shown).map((it) => `<tr>
+            <td><a class="q${it[2]}" href="https://www.wowhead.com/forever/item=${it[0]}" target="_blank" rel="noopener">${esc(it[1])}</a></td>
+            <td>${invtype[it[5]] || "–"}</td><td>${it[3]}</td><td>${it[4] || "–"}</td>
+            <td class="muted">${it[7].length ? it[7].map(([t, v]) => `${v > 0 ? "+" : ""}${v} ${STAT[t] || "stat #" + t}`).join(", ") : "–"}</td></tr>`).join("");
+          $("more").hidden = res.length <= shown;
+          if (window.$WowheadPower) window.$WowheadPower.refreshLinks();
+        }
+        fetch(base + "/data/items.json").then((r) => r.json()).then((d) => { all = d.items.sort((a, b) => b[3] - a[3]); apply(); });
+        ["q", "slot", "quality", "cls", "minlvl"].forEach((id) => $(id).addEventListener("input", () => { shown = 100; apply(); }));
+        $("more").addEventListener("click", () => { shown += 200; apply(); });
+      </script>
+    </>
+  ) : (
+    <>
+      <p class="lead">Every item in WoW Forever, straight from the game files: slot, item level, required level, quality and stats.</p>
+      <Unverified what="The item table has not been imported yet. The nightly job imports it from the WoW Forever game files on its first run after deployment." />
+    </>
+  )}
+  <h2>Coming to the database</h2>
+  <p>{["Recipes", "Spells", "NPCs", "Quests", "Item sources & drop locations"].map((x) => <span class="pill">{x}</span>)}</p>
+</Base>

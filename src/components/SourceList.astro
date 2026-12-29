@@ -1,0 +1,14 @@
+---
+import Tier from "./Tier.astro";
+interface Src { name: string; url: string; tier: any; checked?: string }
+interface Props { sources: Src[]; title?: string }
+const { sources, title = "Sources" } = Astro.props;
+---
+<aside class="sources">
+  <h4>{title}</h4>
+  <ul>
+    {sources.map((s) => (
+      <li><Tier tier={s.tier} /> <a href={s.url} rel="noopener" target="_blank">{s.name}</a>{s.checked && <span class="muted"> · checked {s.checked}</span>}</li>
+    ))}
+  </ul>
+</aside>

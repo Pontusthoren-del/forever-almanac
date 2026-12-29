@@ -1,0 +1,82 @@
+---
+import Base from "../../../layouts/Base.astro";
+import Crest from "../../../components/Crest.astro";
+import Tier from "../../../components/Tier.astro";
+import Unverified from "../../../components/Unverified.astro";
+import { load, url, fmtDate, BIS_SHORT } from "../../../lib/data";
+
+export function getStaticPaths() {
+  const { classes } = load("classes.json");
+  return classes.flatMap((c: any) => c.specs.map((s: any) => ({ params: { cls: c.id, spec: s.id }, props: { c, s } })));
+}
+const { c, s } = Astro.props as any;
+const data = load(`specs/${c.id}-${s.id}.json`, null);
+const wh = (name: string) => `https://www.wowhead.com/forever/search?q=${encodeURIComponent(name)}`;
+const STATUS: Record<string, [string, string]> = {
+  agree: ["All agree", "ok"], "agree-partial": ["All that list it agree", "ok"], majority: ["Majority pick", "ok"],
+  partial: ["Partly agree", "warn"], differ: ["Sources differ", "muted"], single: ["One source", "muted"],
+};
+const PH = [
+  { id: "pre-raid", label: "Pre-raid", empty: "No source has a pre-raid list for this spec yet." },
+  { id: "raid", label: "Phase 1 raid", empty: "No source has a Phase 1 raid list for this spec yet." },
+];
+const hasRaid = data?.builds.some((b: any) => b.phases.raid);
+---
+<Base title={`${s.name} ${c.name} BiS`} section="bis" description={`WoW Forever ${s.name} ${c.name} BiS: pre-raid and Phase 1 raid, every slot compared across independent sources, with where each item drops.`}>
+  <p class="crumbs"><a href={url("/bis/")}>BiS lists</a> › {c.name} › {s.name}</p>
+  <div class="card-row"><Crest name={c.name} color={c.color} size={54} /><div><h1 style="margin:0">{s.name} {c.name} BiS</h1><span class="muted">{s.role} · <a href={url(`/classes/${c.id}/#${s.id}`)}>{c.name} guide</a></span></div></div>
+  <div class="tabs">{c.specs.map((x: any) => <a class={x.id === s.id ? "on" : ""} href={url(`/bis/${c.id}/${x.id}/`)}>{x.name}</a>)}</div>
+
+  <div class="tabs" id="phase-tabs" role="tablist">
+    {PH.map((p, i) => <button class={i === 0 ? "on" : ""} data-p={p.id}>{p.label}</button>)}
+  </div>
+
+  {PH.map((ph, pi) => (
+    <section class="phase" data-p={ph.id} hidden={pi > 0}>
+      {ph.id === "raid" && (
+        <p class="notice">Phase 1 covers Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40), open since {fmtDate("2026-12-09")}. Forever hides raid item stats until someone loots the item, so these lists are a few weeks old at most and still moving. Sources sometimes name the same boss differently; each location is shown as its source wrote it.</p>
+      )}
+      {data && data.builds.some((b: any) => b.phases[ph.id]) ? data.builds.map((b: any, bi: number) => {
+        const P = b.phases[ph.id];
+        if (!P) return data.builds.length > 1 ? <div class="build"><h2>{b.name}</h2><Unverified what={ph.empty} /></div> : null;
+        return (
+          <div class="build" style={bi > 0 ? "margin-top:36px" : ""}>
+            {data.builds.length > 1 && <h2 style="margin-top:0">{b.name}</h2>}
+            <p class="muted" style="font-size:13.5px">
+              Compared from {P.sources.map((x: any, i: number) => <>{i > 0 && (i === P.sources.length - 1 ? " and " : ", ")}<Tier tier={x.tier} /> <a href={x.url} target="_blank" rel="noopener">{x.name}</a> <span class="pill" title={x.name}>{BIS_SHORT[x.id] || x.id}</span> <span>(updated {fmtDate(x.updated)})</span></>)}.
+              {P.agreement != null ? <> Where at least two sources cover a slot, they share <b style="color:var(--text)">{P.agreement}%</b> of picks.</> : <> Only one source so far, so nothing has been cross-checked yet.</>}
+            </p>
+            <div class="table-wrap"><table class="bis">
+              <thead><tr><th>Slot</th><th>Item</th><th>Where to get it</th><th>Picked by</th></tr></thead>
+              <tbody>
+                {P.slots.map((sl: any) => sl.picks.map((p: any, i: number) => (
+                  <tr class={i === 0 ? "slot-first" : "slot-alt"}>
+                    {i === 0 && <td rowspan={sl.picks.length}><b>{sl.label}</b><br /><span class={`pill ${STATUS[sl.status][1]}`}>{STATUS[sl.status][0]}</span></td>}
+                    <td><a href={wh(p.name)} target="_blank" rel="noopener" class={p.sources.length > 1 ? "consensus" : ""}>{p.name}</a>{p.sources.length > 1 && <span class="star" title={`Picked by ${p.sources.length} sources`}> ★{p.sources.length > 2 ? p.sources.length : ""}</span>}{p.option && <span class="muted" style="font-size:12px"> ({p.option} option)</span>}</td>
+                    <td class="muted">{p.location || <i>source gives no location</i>}</td>
+                    <td>{p.sources.map((x: string) => <span class="pill" title={x}>{BIS_SHORT[x] || x}</span>)}</td>
+                  </tr>
+                )))}
+              </tbody>
+            </table></div>
+            <p class="muted" style="font-size:12.5px">★ = picked by more than one source (★3 = three sources): the safest item to go for first. Picks are sorted by how many sources chose them; where sources differ, each pick is a good option. Item links open a Wowhead Forever search.</p>
+            {ph.id === "pre-raid" && b.stats && <p><b>Stat weights ({b.statsSource?.name}):</b> {b.stats}<br /><span class="muted" style="font-size:13px">{b.statnote}</span></p>}
+          </div>
+        );
+      }) : <Unverified what={ph.empty} links={[{ name: "Raid loot overview", url: url("/raids/") }]} />}
+    </section>
+  ))}
+
+  <script>
+    const t = document.getElementById("phase-tabs")!;
+    const show = (p: string) => {
+      t.querySelectorAll<HTMLElement>("button").forEach((x) => x.classList.toggle("on", x.dataset.p === p));
+      document.querySelectorAll<HTMLElement>(".phase").forEach((d) => (d.hidden = d.dataset.p !== p));
+    };
+    t.addEventListener("click", (e) => {
+      const b = (e.target as HTMLElement).closest("button"); if (!b) return;
+      show(b.dataset.p!); history.replaceState(null, "", b.dataset.p === "raid" ? "#raid" : location.pathname);
+    });
+    if (location.hash === "#raid") show("raid");
+  </script>
+</Base>

@@ -1,0 +1,15 @@
+---
+// Shown wherever we do not (yet) have verified information. Never replace this with guessed content.
+interface Props { what: string; links?: { name: string; url: string }[] }
+const { what, links = [] } = Astro.props;
+---
+<div class="unverified">
+  <div class="unverified-head"><span class="dot"></span> No verified data yet</div>
+  <p>{what}</p>
+  {links.length > 0 && (
+    <p class="muted">Meanwhile, community sources (not verified by us):{" "}
+      {links.map((l, i) => (<>{i > 0 && " · "}<a href={l.url} target="_blank" rel="noopener">{l.name}</a></>))}
+    </p>
+  )}
+  <slot />
+</div>

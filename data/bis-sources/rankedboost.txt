@@ -1,0 +1,598 @@
+# source: RankedBoost – WoW Forever class guides (own stat weights)
+# tier: community-guide
+## warrior/fury | updated=2026-12-13 | url=https://rankedboost.com/world-of-warcraft/forever/class/warrior/fury/
+Head | Lionheart Helm | Crafted (Blacksmithing)
+Neck | Beads of Ogre Might | Quest: Falrin's Vendetta, Dire Maul
+Shoulder | Truestrike Shoulders | Pyroguard Emberseer, Blackrock Spire
+Back | Howler's Furs | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Timbermaw Tunic | Crafted (Leatherworking)
+Wrist | Spike Crested Bracers | Bonesnout the Unbroken, Blackmaw Hold
+Hands | Gauntlets of Heroism | Quest: Just Compensation, Ironforge/Orgrimmar
+Waist | Might of the Timbermaw | Crafted (Leatherworking)
+Legs | Titanic Leggings | Crafted (Blacksmithing)
+Feet | Battleboots of Heroism | Quest: Anthion's Parting Words, Ironforge/Orgrimmar
+Finger | Blackstone Ring | Princess Theradras, Maraudon
+Finger | Cutthroat's Signet | Vendor: Pix Xizzix, Booty Bay
+Trinket | Behemoth Bones | Blackmaw Behemoth, Blackmaw Hold
+Trinket | Counterattack Lodestone | Dire Maul North
+TwoHand | Forest Defender's Axe | Crafted (Blacksmithing)
+OffHand | Ironwood Blade | Crafted (Blacksmithing) – one-hand option
+Ranged | Satyr's Bow | Zevrim Thornhoof, Dire Maul
+stats: Hit 2.34 > Strength 2.00 > Crit 1.30 > Haste 1.04 > Attack Power 1.00 > Agility 0.91
+statnote: Hit cap assumed 9%; Blizzard has not announced Forever's hit cap.
+talents: 17/34/0 | Bloodthirst, Flurry 3/3, Death Wish, Reckless Swings (new), Unbridled Wrath 5/5, Improved Whirlwind 2/2, Improved Berserker Rage 2/2, Dual Wield Specialization 5/5, Impale (Arms)
+enchants: Neck Strength; Cloak Agility; Chest Greater Stats; Wrist Superior Strength; Hands Superior Strength; Feet Greater Agility; Two-hand Strength; One-hand Crusader
+## warrior/protection | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/warrior/protection/
+Head | Faceguard of Heroism | Quest: Saving the Best for Last, Ironforge/Orgrimmar
+Neck | Horn of Ve'han | Quest: Work Well Done, Mount Hyjal
+Shoulder | Pauldrons of Glory | Crafted (Blacksmithing)
+Back | Redoubt Cloak | Dire Maul North
+Chest | Chestguard of Heroism | Quest: Saving the Best for Last
+Wrist | Wristguards of Heroism | Quest: An Earnest Proposition
+Hands | Heavy Thorium Gauntlets | Crafted (Blacksmithing)
+Waist | Waistguard of Heroism | Quest: Just Compensation
+Legs | Legguards of Glory | Crafted (Blacksmithing)
+Feet | Sabatons of Heroism | Quest: Anthion's Parting Words
+Finger | Ring of Awareness | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Band of the Steadfast Hero | Kormok, Scholomance
+Trinket | Defender's Grip Stabilizer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | The Lion Horn of Stormwind | World drop
+MainHand | Ironwood Blade | Crafted (Blacksmithing)
+OffHand | Draconian Deflector | General Drakkisath, Blackrock Spire
+Ranged | Willey's Portable Howitzer | Cannon Master Willey, Stratholme
+stats: Defense 1.54 > Stamina 1.00 > Dodge 0.58 > Strength 0.50 > Hit 0.50 > Block 0.49
+statnote: Defense value follows the original game; not confirmed for Forever.
+talents: 4/15/32 | Shield Slam, Last Stand, Unbridled Wrath 5/5, Concussion Blow, Focused Rage 3/3, Improved Shield Wall 2/2, Vanguard, Defiance 3/3
+enchants: Neck Strength; Cloak Dodge; Chest Major Stamina; Wrist Superior Deflection; Hands Superior Strength; Feet Greater Stamina; One-hand Crusader; Shield Excellent Stamina
+## paladin/holy | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/paladin/holy/
+Head | Living Crown | Crafted (Leatherworking)
+Neck | Jeweled Amulet of Cainwyn | World drop
+Shoulder | Dawnbringer Shoulders | Crafted (Blacksmithing)
+Back | Hide of the Wild | Crafted (Leatherworking)
+Chest | Red Dragonscale Breastplate | Crafted (Leatherworking)
+Wrist | Loomguard Armbraces | Kirtonos the Herald, Scholomance
+Hands | Prefect's Gloves | Crafted (Blacksmithing)
+Waist | Sash of Mercy | World drop
+Legs | Martyr's Legplates | Crafted (Blacksmithing)
+Feet | Justice Treads | Crafted (Blacksmithing)
+Finger | Fordring's Seal | Quest: In Dreams, Western Plaguelands
+Finger | Band of Mending | Stratholme
+Trinket | Royal Seal of Eldre'Thalas | Quest: The Light and How To Swing It, Dire Maul
+Trinket | Serenity Field | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+MainHand | Hand of Edward the Odd | World drop
+OffHand | Tome of Divine Right | Blackrock Spire
+TwoHand | Stormcarver | Crafted (Blacksmithing) – two-hand option
+stats: MP5 1.54 > Haste 1.09 > Spell Power 1.00 > Intellect 0.89 > Crit 0.72 > Stamina 0.12
+statnote: Intellect value follows the original game; not confirmed for Forever.
+talents: 31/7/13 | Light's Vigil, Holy Shock, Oath of Light, Divine Favor, Holy Power, Boundless Light, Divine Precision, Infusion of Light
+enchants: Neck Healing Power; Chest Major Intellect; Wrist Healing Power; Hands Healing Power; Feet Greater Stamina; Two-hand Mighty Healing Power; One-hand Healing Power; Off-hand Critical Strike
+## paladin/protection | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/paladin/protection/
+Head | Soulforge Faceguard | Quest: Saving the Best for Last, Ironforge/Orgrimmar
+Neck | Horn of Ve'han | Quest: Work Well Done, Mount Hyjal
+Shoulder | Stockade Pauldrons | World drop
+Back | Redoubt Cloak | Dire Maul North
+Chest | Breastplate of the Chromatic Flight | Quest: Breastplate of the Chromatic Flight, Western Plaguelands
+Wrist | Soulforge Wristguards | Quest: An Earnest Proposition, Ironforge/Orgrimmar
+Hands | Heavy Thorium Gauntlets | Crafted (Blacksmithing)
+Waist | Warder's Waistguard | Crafted (Blacksmithing)
+Legs | Legplates of Vigilance | Stratholme
+Feet | Soulforge Sabatons | Quest: Anthion's Parting Words, Ironforge/Orgrimmar
+Finger | Ring of Awareness | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Band of the Steadfast Hero | Kormok, Scholomance
+Trinket | Defender's Grip Stabilizer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | The Lion Horn of Stormwind | World drop
+MainHand | Greenhammer | Crafted (Blacksmithing)
+OffHand | Draconian Deflector | General Drakkisath, Blackrock Spire
+stats: Defense 1.57 > Stamina 1.00 > Block 0.63 > Dodge 0.58 > Parry 0.47 > Hit 0.40
+statnote: Defense value follows the original game; not confirmed for Forever.
+talents: 0/35/16 | Holy Shield (changed), Swift Judgement, Templar's Bulwark, Shieldsworn, Iron Creed 3/3, Reckoning 5/5, Anticipation 5/5, Improved Righteous Fury 3/3, Sacred Arbiter
+enchants: Neck Agility; Cloak Dodge; Chest Major Stamina; Wrist Superior Deflection; Hands Superior Agility; Feet Greater Stamina; One-hand Spell Power; Shield Excellent Stamina
+## paladin/retribution | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/paladin/retribution/
+Head | Lionheart Helm | Crafted (Blacksmithing)
+Neck | Beads of Ogre Might | Quest: Falrin's Vendetta, Dire Maul
+Shoulder | Justice Spaulders | Crafted (Blacksmithing)
+Back | Howler's Furs | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Timbermaw Tunic | Crafted (Leatherworking)
+Wrist | Spike Crested Bracers | Bonesnout the Unbroken, Blackmaw Hold
+Hands | Justice Gauntlets | Crafted (Blacksmithing)
+Waist | Vindicator's Belt | Vendor: Pix Xizzix, Booty Bay (100 Tarnished Undermine Reals)
+Legs | Titanic Leggings | Crafted (Blacksmithing)
+Feet | Justice Greaves | Crafted (Blacksmithing)
+Finger | Blackstone Ring | Princess Theradras, Maraudon
+Finger | Engraved Band | Quest: Blackmaw Reclamation, Blackmaw Hold
+Trinket | Behemoth Bones | Blackmaw Behemoth, Blackmaw Hold
+Trinket | Counterattack Lodestone | Dire Maul North
+TwoHand | Forest Defender's Axe | Crafted (Blacksmithing)
+stats: Hit 2.29 > Strength 2.20 > Crit 1.28 > Attack Power 1.00 > Haste 0.95 > Agility 0.91
+statnote: Assumes a 6% hit cap; Blizzard has not announced Forever's hit cap.
+talents: 12/8/31 | Seal of Command, Unsealed Wrath, Repentance, Champion of the Light 5/5, Vengeance 3/3, Sacred Arbiter, Two-Handed Weapon Specialization 3/3, Holy Conduit 2/2
+enchants: Neck Strength; Cloak Agility; Chest Greater Stats; Wrist Superior Strength; Hands Superior Strength; Feet Greater Agility; Two-hand Strength
+## warrior/arms | updated=2026-12-13 | url=https://rankedboost.com/world-of-warcraft/forever/class/warrior/arms/
+# RankedBoost states Arms uses the same pre-raid picks as Fury (warrior BiS hub).
+Head | Lionheart Helm | Crafted (Blacksmithing)
+Neck | Beads of Ogre Might | Quest: Falrin's Vendetta, Dire Maul
+Shoulder | Truestrike Shoulders | Pyroguard Emberseer, Blackrock Spire
+Back | Howler's Furs | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Timbermaw Tunic | Crafted (Leatherworking)
+Wrist | Spike Crested Bracers | Bonesnout the Unbroken, Blackmaw Hold
+Hands | Gauntlets of Heroism | Quest: Just Compensation, Ironforge/Orgrimmar
+Waist | Might of the Timbermaw | Crafted (Leatherworking)
+Legs | Titanic Leggings | Crafted (Blacksmithing)
+Feet | Battleboots of Heroism | Quest: Anthion's Parting Words, Ironforge/Orgrimmar
+Finger | Blackstone Ring | Princess Theradras, Maraudon
+Finger | Cutthroat's Signet | Vendor: Pix Xizzix, Booty Bay
+Trinket | Behemoth Bones | Blackmaw Behemoth, Blackmaw Hold
+Trinket | Counterattack Lodestone | Dire Maul North
+TwoHand | Forest Defender's Axe | Crafted (Blacksmithing)
+Ranged | Satyr's Bow | Zevrim Thornhoof, Dire Maul
+stats: Hit 2.29 > Strength 2.00 > Crit 1.38 > Attack Power 1.00 > Agility 0.96 > Haste 0.84
+statnote: Assumes a 9% hit cap; Blizzard has not announced Forever's hit cap.
+talents: 32/17/2 | Mortal Strike, Reckless Swings (new), Spearing Strike, Unbridled Wrath 5/5, Sweeping Strikes, Improved Slam 2/2, Bloodthrill 2/2, Weaponmaster 5/5
+enchants: Neck Strength; Cloak Agility; Chest Greater Stats; Wrist Superior Strength; Hands Superior Strength; Feet Greater Agility; Two-hand Strength
+## priest/discipline | updated=2026-12-13 | url=https://rankedboost.com/world-of-warcraft/forever/class/priest/discipline/
+# Only crafted picks were ranked on the page; other slots not confirmed by this source.
+Head | Mooncloth Circlet | Crafted (Tailoring)
+Shoulder | Mantle of the Timbermaw | Crafted (Tailoring)
+Back | Hide of the Wild | Crafted (Leatherworking)
+Chest | Truefaith Vestments | Crafted (Tailoring)
+Hands | Mooncloth Gloves | Crafted (Tailoring)
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Mooncloth Leggings | Crafted (Tailoring)
+Feet | Swarmtender's Footpads | Crafted (Tailoring)
+MainHand | Persuader | Crafted (Blacksmithing)
+stats: MP5 1.77 > Haste 1.12 > Intellect 1.01 > Spell Power 1.00 > Crit 0.79 > Spirit 0.17
+statnote: Intellect and Spirit values follow the original game; not confirmed for Forever.
+talents: 31/20/0 | Power Infusion, Penance, Holy Nova, Inner Focus, Divine Aegis, Renewed Hope, Searing Light, Soul Warding
+enchants: Neck Healing Power; Chest Major Intellect; Wrist Healing Power; Hands Healing Power; Feet Greater Stamina; One-hand Healing Power; Off-hand Superior Intellect
+## priest/holy | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/priest/holy/
+Head | Virtuous Crown | Quest: Saving the Best for Last, Ironforge/Orgrimmar
+Neck | Jeweled Amulet of Cainwyn | World drop
+Shoulder | Pauldrons of Conviction | Crafted (Tailoring)
+Back | Hide of the Wild | Crafted (Leatherworking)
+Chest | Truefaith Vestments | Crafted (Tailoring)
+Wrist | Virtuous Bracers | Quest: An Earnest Proposition, Ironforge/Orgrimmar
+Hands | Desert Bloom Gloves | Quest: Armaments of War, Silithus
+Waist | Wisdom of the Timbermaw | Crafted (Tailoring)
+Legs | Padre's Trousers | Illyanna Ravenoak, Dire Maul
+Feet | Virtuous Sandals | Quest: Anthion's Parting Words, Ironforge/Orgrimmar
+Finger | Fordring's Seal | Quest: In Dreams, Western Plaguelands
+Finger | Band of Mending | Stratholme
+Trinket | Serenity Field | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Royal Seal of Eldre'Thalas | Quest: Holy Bologna, Dire Maul
+MainHand | Hand of Edward the Odd | World drop
+OffHand | Tome of Divine Right | Blackrock Spire
+stats: MP5 1.77 > Haste 1.12 > Spell Power 1.00 > Intellect 0.90 > Crit 0.70 > Spirit 0.47
+statnote: Intellect and Spirit values follow the original game; not confirmed for Forever.
+talents: 17/34/0 | Prayer of Mending, Inner Focus, Spiritual Healing 3/3, Litany of Light 2/2, Spirit of Redemption, Spiritual Guidance 5/5, Holy Binding, Meditation 3/3
+enchants: Neck Healing Power; Chest Major Intellect; Wrist Healing Power; Hands Healing Power; Feet Spirit; One-hand Healing Power; Off-hand Superior Intellect
+## priest/shadow | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/priest/shadow/
+Head | Spellweaver's Turban | General Drakkisath, Blackrock Spire
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Virtuous Epaulets | Quest: Anthion's Parting Words, Ironforge/Orgrimmar
+Back | Arcanoweave Cloak | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Robes of Dark Summons | Impaan the Imprisoner, Blackmaw Hold
+Wrist | Netherpearl Cuffs | Crafted (Tailoring)
+Hands | Felcloth Gloves | Crafted (Tailoring)
+Waist | Ban'thok Sash | Ok'thor the Breaker, Blackrock Depths
+Legs | Leggings of Torment | Lord Valthalak, Blackrock Spire
+Feet | Treads of Conviction | Crafted (Tailoring)
+Finger | Channeler's Ring | Vendor: Pix Xizzix, Booty Bay
+Finger | Rune Band of Wizardry | Lord Valthalak, Blackrock Spire
+Trinket | Eye of the Beast | Quest: General Drakkisath's Demise / For The Horde!
+Trinket | Smolderweb's Eye | Mother Smolderweb, Blackrock Spire
+MainHand | Blade of the New Moon | Immol'thar, Dire Maul
+OffHand | Book of the Dead | Balnazzar, Stratholme
+stats: Hit 1.98 > Haste 1.31 > Spell Power 1.00 > Crit 0.55 > MP5 0.53 > Intellect 0.35
+statnote: Assumes an 11% spell hit cap from gear; Blizzard has not announced Forever's hit cap.
+talents: 14/3/34 | Shadowform, Silence, Vampiric Embrace, Mind Flay, Devouring Contagion 2/2, Dark Inspiration 5/5, Shadow Weaving 3/3, Improved Mind Flay 2/2
+enchants: Neck Spell Power; Wrist Greater Spellpower; Hands Shadow Power; Feet Greater Stamina; One-hand Spell Power; Off-hand Superior Intellect
+## shaman/elemental | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/shaman/elemental/
+Head | Blue Dragonscale Helm | Crafted (Leatherworking)
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Pauldrons of The Five Thunders | Quest: Anthion's Parting Words, Ironforge/Orgrimmar
+Back | Arcanoweave Cloak | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Robes of Dark Summons | Impaan the Imprisoner, Blackmaw Hold
+Wrist | Brazecore Armguards | War Master Voone, Blackrock Spire
+Hands | Gauntlets of The Five Thunders | Quest: Just Compensation, Ironforge/Orgrimmar
+Waist | Sash of the Windreaver | World drop
+Legs | Ironfeather Leggings | Crafted (Leatherworking)
+Feet | Spiritcaller Boots | Crafted (Leatherworking)
+Finger | Channeler's Ring | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Rune Band of Wizardry | Lord Valthalak, Blackrock Spire
+Trinket | Eye of the Beast | Quest: General Drakkisath's Demise / For The Horde!
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+MainHand | Persuader | Crafted (Blacksmithing)
+OffHand | Obsidian Bauble | Pusillin, Dire Maul East
+TwoHand | Stormcarver | Crafted (Blacksmithing) – two-hand option
+stats: Hit 1.21 > Spell Power 1.00 = MP5 1.00 > Haste 0.91 > Crit 0.64 > Intellect 0.57
+statnote: Assumes an 11% spell hit cap; Blizzard has not announced Forever's hit cap.
+talents: 32/8/11 | Lightning Mastery, Water Shield, Elemental Fury 5/5, Call of Thunder, Lightning Overload 3/3, Eye of the Storm 3/3, Trial by Fire 2/2, Call of Flame 3/3
+enchants: Neck Spell Power; Chest Major Intellect; Wrist Greater Spellpower; Hands Natural Power; Feet Greater Stamina; Two-hand Spellblasting; One-hand Spell Power; Off-hand Critical Strike
+## shaman/enhancement | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/shaman/enhancement/
+Head | Skyfury Helm | Quest: A More Fitting Reward (Horde)
+Neck | Beads of Ogre Might | Quest: Falrin's Vendetta, Dire Maul
+Shoulder | Truestrike Shoulders | Pyroguard Emberseer, Blackrock Spire
+Back | Howler's Furs | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Timbermaw Tunic | Crafted (Leatherworking)
+Wrist | Tranquil Wristguards | Crafted (Leatherworking)
+Hands | Bloodmail Gauntlets | Doctor Theolen Krastinov, Scholomance
+Waist | Girdle of The Five Thunders | Quest: Just Compensation, Ironforge/Orgrimmar
+Legs | Warbear Woolies | Crafted (Leatherworking)
+Feet | Bloodmail Boots | Doctor Theolen Krastinov, Scholomance
+Finger | Engraved Band | Quest: Blackmaw Reclamation, Blackmaw Hold
+Finger | Cutthroat's Signet | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Trinket | Behemoth Bones | Blackmaw Behemoth, Blackmaw Hold
+Trinket | Counterattack Lodestone | Dire Maul North
+TwoHand | Forest Defender's Axe | Crafted (Blacksmithing)
+stats: Hit 2.29 > Strength 2.00 > Crit 1.28 > Haste 1.16 > Intellect 1.08 > Attack Power 1.00
+statnote: Assumes a 4% hit cap; Blizzard has not announced Forever's hit cap.
+talents: 12/34/5 | Rage of the Farseer, Stormstrike, Maelstrom Weapon 5/5, Improved Stormstrike 2/2, Mental Quickness 2/2, Elemental Devastation 3/3
+enchants: Neck Strength; Cloak Agility; Chest Greater Stats; Wrist Superior Strength; Hands Superior Strength; Feet Greater Agility; Two-hand Crusader (most used) or Strength
+## shaman/restoration | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/shaman/restoration/
+Head | Living Crown | Crafted (Leatherworking)
+Neck | Animated Chain Necklace | Ramstein the Gorger, Stratholme
+Shoulder | Mantle of Lost Hope | Lord Roccor, Blackrock Depths
+Back | Hide of the Wild | Crafted (Leatherworking)
+Chest | Tunic of The Five Thunders | Quest: Saving the Best for Last
+Wrist | Loomguard Armbraces | Kirtonos the Herald, Scholomance
+Hands | Spiritcaller Gauntlets | Crafted (Leatherworking)
+Waist | Sash of Mercy | World drop
+Legs | Padre's Trousers | Illyanna Ravenoak, Dire Maul
+Feet | Verdant Footpads | Stonespine, Stratholme
+Finger | Fordring's Seal | Quest: In Dreams, Western Plaguelands
+Finger | Band of Mending | Stratholme
+Trinket | Serenity Field | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Royal Seal of Eldre'Thalas | Quest: Frost Shock and You, Dire Maul
+MainHand | Charstone Dirk | Princess Theradras, Maraudon
+OffHand | Tome of Divine Right | Blackrock Spire
+TwoHand | Trindlehaven Staff | Overlord Wyrmthalak, Blackrock Spire – two-hand option
+stats: MP5 1.73 > Spell Power 1.00 > Haste 0.95 > Intellect 0.87 > Crit 0.63 > Stamina 0.12
+statnote: Intellect value follows the original game; not confirmed for Forever.
+talents: 0/10/41 | Riptide, Mana Tide Totem, Water Shield, Healing Way 3/3, Restorative Totems 5/5, Healing Focus 3/3, Mindfulness 3/3, Nature's Swiftness, Ancestral Knowledge
+enchants: Neck Healing Power; Chest Major Intellect; Wrist Healing Power; Hands Healing Power; Feet Greater Stamina; Two-hand Mighty Healing Power; One-hand Healing Power; Off-hand Critical Strike
+## mage/arcane | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/mage/arcane/
+Head | Spellweaver's Turban | General Drakkisath, Blackrock Spire
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Mantle of the Timbermaw | Crafted (Tailoring)
+Back | Arcanoweave Cloak | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Robe of the Archmage | Crafted (Tailoring)
+Wrist | Sublime Wristguards | Guard Mol'dar, Dire Maul
+Hands | Gloves of Spell Mastery | Crafted (Tailoring)
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Sorcerer's Leggings | Quest: Anthion's Parting Words, Ironforge/Orgrimmar
+Feet | Manaflare Boots | Crafted (Tailoring)
+Finger | Channeler's Ring | Vendor: Pix Xizzix, Booty Bay
+Finger | Rune Band of Wizardry | Lord Valthalak, Blackrock Spire
+Trinket | Royal Seal of Eldre'Thalas | Quest: The Arcanist's Cookbook, Dire Maul
+Trinket | Eye of the Beast | Quest: General Drakkisath's Demise, Blackrock Spire
+MainHand | Sageblade | Crafted (Blacksmithing)
+OffHand | Obsidian Bauble | Pusillin, Dire Maul East
+stats: Hit 1.48 > Spell Power 1.00 > Haste 0.86 > Crit 0.79 > MP5 0.71 > Intellect 0.53
+statnote: Assumes a 10% spell hit cap; Blizzard has not announced Forever's hit cap.
+talents: 32/16/3 | Arcane Power, Arcane Wrath, Arcane Blast, Pyroblast, Presence of Mind, Arcane Instability 3/3, Arcane Mind 5/5, Arcane Meditation 3/3
+enchants: Neck Spell Power; Chest Major Intellect; Wrist Greater Spellpower; Hands Arcane Power; Feet Greater Stamina; One-hand Spell Power; Off-hand Superior Intellect
+## mage/fire | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/mage/fire/
+Head | Eye of Flame | World drop
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Mantle of the Timbermaw | Crafted (Tailoring)
+Back | Arcanoweave Cloak | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Robe of the Archmage | Crafted (Tailoring)
+Wrist | Sublime Wristguards | Guard Mol'dar, Dire Maul
+Hands | Inferno Gloves | Crafted (Tailoring)
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Sorcerer's Leggings | Quest: Anthion's Parting Words, Ironforge/Orgrimmar
+Feet | Manaflare Boots | Crafted (Tailoring)
+Finger | Channeler's Ring | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Rune Band of Wizardry | Lord Valthalak, Blackrock Spire
+Trinket | Eye of the Beast | Quest: General Drakkisath's Demise / For The Horde!
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+MainHand | Sageblade | Crafted (Blacksmithing)
+OffHand | Obsidian Bauble | Pusillin, Dire Maul East
+stats: Hit 1.26 > Spell Power 1.00 > Haste 0.89 > Crit 0.81 > MP5 0.67 > Intellect 0.47
+statnote: Assumes a 10% spell hit cap; Blizzard has not announced Forever's hit cap.
+talents: 16/32/3 | Combustion, Pyroblast, Fire Power 3/3, Master of Elements 3/3, Heating Up, Improved Fire Blast 2/2, Arcane Blast, Precision (Frost)
+enchants: Neck Spell Power; Chest Major Intellect; Wrist Greater Spellpower; Hands Fire Power; Feet Greater Stamina; One-hand Spell Power; Off-hand Superior Intellect
+## mage/frost | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/mage/frost/
+Head | Spellweaver's Turban | General Drakkisath, Blackrock Spire
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Mantle of the Timbermaw | Crafted (Tailoring)
+Back | Arcanoweave Cloak | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Robe of the Archmage | Crafted (Tailoring)
+Wrist | Sublime Wristguards | Guard Mol'dar, Dire Maul
+Hands | Sorcerer's Gauntlets | Quest: Just Compensation, Ironforge/Orgrimmar
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Sorcerer's Leggings | Quest: Anthion's Parting Words, Ironforge/Orgrimmar
+Feet | Manaflare Boots | Crafted (Tailoring)
+Finger | Channeler's Ring | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Rune Band of Wizardry | Lord Valthalak, Blackrock Spire
+Trinket | Eye of the Beast | Quest: General Drakkisath's Demise, Blackrock Spire
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+MainHand | Sageblade | Crafted (Blacksmithing)
+OffHand | Obsidian Bauble | Pusillin, Dire Maul East
+stats: Hit 1.31 > Spell Power 1.00 > Haste 0.92 > MP5 0.84 > Crit 0.69 > Intellect 0.51
+statnote: Assumes a 10% spell hit cap; Blizzard has not announced Forever's hit cap.
+talents: 18/0/33 | Ice Barrier, Ice Lance (new), Cold Snap, Ice Block, Winter's Chill 4/5 (changed), Fingers of Frost 2/2 (new), Arcane Meditation 3/3, Shatter 3/3 (changed)
+enchants: Neck Spell Power; Chest Major Intellect; Wrist Greater Spellpower; Hands Frost Power; Feet Greater Stamina; One-hand Spell Power; Off-hand Superior Intellect
+## warlock/affliction | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/warlock/affliction/
+Head | Eye of Flame | World drop
+Neck | Orb of the Darkmoon | Darkmoon Faire: 1,200 Prize Tickets (Gelvas Grimegate)
+Shoulder | Demonheart Spaulders | Crafted (Tailoring)
+Back | Arcanoweave Cloak | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Robes of Servitude | Quest: Trolls of a Feather
+Wrist | Netherpearl Cuffs | Crafted (Tailoring)
+Hands | Felcloth Gloves | Crafted (Tailoring)
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Leggings of Torment | Lord Valthalak, Blackrock Spire
+Feet | Fire Striders | Balnazzar, Stratholme
+Finger | Rune Band of Wizardry | Lord Valthalak, Blackrock Spire
+Finger | Flaming Band | Pyroguard Emberseer, Blackrock Spire
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Royal Seal of Eldre'Thalas | Quest: Harnessing Shadows, Dire Maul
+MainHand | Blade of the New Moon | Immol'thar, Dire Maul
+OffHand | Tome of the Lost | General Drakkisath, Blackrock Spire
+stats: Hit 1.04 > Spell Power 1.00 > Crit 0.55 > Haste 0.43 > Stamina 0.29 > Intellect 0.21
+statnote: Assumes an 11% spell hit cap; Blizzard has not announced Forever's hit cap.
+talents: 35/11/5 | Wrack, Siphon Life, Demonic Sacrifice, Amplify Curse, Soul Siphon 3/3, Malevolence 5/5, Improved Bane of Agony 2/2, Pandemic 3/3
+enchants: Neck Spell Power; Chest Major Stamina; Wrist Greater Spellpower; Hands Fire Power; Feet Greater Stamina; One-hand Spell Power; Off-hand Superior Intellect
+## warlock/demonology | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/warlock/demonology/
+Head | Eye of Flame | World drop
+Neck | Orb of the Darkmoon | Darkmoon Faire: 1,200 Prize Tickets (Gelvas Grimegate)
+Shoulder | Demonheart Spaulders | Crafted (Tailoring)
+Back | Arcanoweave Cloak | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Robes of Servitude | Quest: Trolls of a Feather
+Wrist | Netherpearl Cuffs | Crafted (Tailoring)
+Hands | Felcloth Gloves | Crafted (Tailoring)
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Leggings of Torment | Lord Valthalak, Blackrock Spire
+Feet | Fire Striders | Balnazzar, Stratholme
+Finger | Rune Band of Wizardry | Lord Valthalak, Blackrock Spire
+Finger | Flaming Band | Pyroguard Emberseer, Blackrock Spire
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Royal Seal of Eldre'Thalas | Quest: Harnessing Shadows, Dire Maul
+MainHand | Blade of the New Moon | Immol'thar, Dire Maul
+OffHand | Book of the Dead | Balnazzar, Stratholme
+stats: Spell Power 1.00 > Hit 0.98 > Haste 0.69 > Crit 0.55 > Stamina 0.25 > MP5 0.24
+statnote: Assumes a 15% hit cap; Blizzard has not announced Forever's hit cap.
+talents: 2/31/18 | Demonic Sacrifice, Master Demonologist 5/5, Soul Link, Demonic Pact, Demonic Knowledge 3/3, Agonizing Flames 3/3, Decimation 2/2, Demonic Brand 3/3
+enchants: Neck Spell Power; Chest Major Stamina; Wrist Greater Spellpower; Hands Fire Power; Feet Greater Stamina; One-hand Spell Power; Off-hand Superior Intellect
+## warlock/destruction | updated=2026-12-13 | url=https://rankedboost.com/world-of-warcraft/forever/class/warlock/destruction/
+Head | Eye of Flame | World drop
+Neck | Orb of the Darkmoon | Darkmoon Faire: 1,200 Prize Tickets (Gelvas Grimegate)
+Shoulder | Demonheart Spaulders | Crafted (Tailoring)
+Back | Arcanoweave Cloak | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Robes of Servitude | Quest: Trolls of a Feather
+Wrist | Netherpearl Cuffs | Crafted (Tailoring)
+Hands | Felcloth Gloves | Crafted (Tailoring)
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Leggings of Torment | Lord Valthalak, Blackrock Spire
+Feet | Fire Striders | Balnazzar, Stratholme
+Finger | Rune Band of Wizardry | Lord Valthalak, Blackrock Spire
+Finger | Flaming Band | Pyroguard Emberseer, Blackrock Spire
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Royal Seal of Eldre'Thalas | Quest: Harnessing Shadows, Dire Maul
+MainHand | Blade of the New Moon | Immol'thar, Dire Maul
+OffHand | Tome of the Lost | General Drakkisath, Blackrock Spire
+stats: Spell Power 1.00 > Hit 0.98 > Haste 0.69 > Crit 0.52 > Stamina 0.29 > MP5 0.24
+statnote: Assumes an 11% spell hit cap; Blizzard has not announced Forever's hit cap.
+talents: 7/11/33 | Incinerate, Bane of Havoc, Conflagrate, Demonic Sacrifice, Shadowburn, Shadow and Flame 5/5, Fire and Brimstone 3/3, Agonizing Flames 3/3
+enchants: Neck Spell Power; Chest Major Stamina; Wrist Greater Spellpower; Hands Fire Power; Feet Greater Stamina; One-hand Spell Power; Off-hand Superior Intellect
+## hunter/beast-mastery | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/hunter/beast-mastery/
+Head | Black Dragonscale Helm | Crafted (Leatherworking)
+Neck | Beads of Ogre Might | Quest: Falrin's Vendetta, Dire Maul
+Shoulder | Stratholme Militia Shoulderguard | Stratholme
+Back | Cape of the Black Baron | Baron Rivendare, Stratholme
+Chest | Dawn Armor | Crafted (Leatherworking)
+Wrist | Bracers of the Eclipse | Prince Tortheldrin, Dire Maul
+Hands | Mourning Handguards | Crafted (Leatherworking)
+Waist | Ranger's Belt | Vendor: Pix Xizzix, Booty Bay (100 Tarnished Undermine Reals)
+Legs | Plaguehound Leggings | Stratholme
+Feet | Windreaver Greaves | Kirtonos the Herald, Scholomance
+Finger | Cutthroat's Signet | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Tarnished Elven Ring | Dire Maul North
+Trinket | Behemoth Bones | Blackmaw Behemoth, Blackmaw Hold
+Trinket | Counterattack Lodestone | Dire Maul North
+TwoHand | Legionite Glaive | Crafted (Blacksmithing)
+Ranged | Hyper Deluxe Sniper Rifle Mk XVII | Crafted (Engineering)
+MainHand | Tooth of the Matriarch | Direhorn Matriarch, The Shaper's Terrace – dual-wield option
+OffHand | Scepter of Interminable Focus | Stratholme – dual-wield option
+stats: Agility 2.32 > Hit 2.08 > Crit 1.20 > Intellect 1.12 > Attack Power 1.00 > Haste 0.86
+statnote: Assumes a 9% hit cap; Blizzard has not announced Forever's hit cap.
+talents: 31/20/0 | Bestial Wrath, Intimidation, Summon Hawk, Trueshot Aura, Bestial Discipline, Ferocity, Rapid Killing, Unleashed Fury
+enchants: Neck Agility; Cloak Agility; Chest Greater Stats; Wrist Superior Agility; Hands Superior Agility; Feet Greater Agility; Two-hand Agility; One-hand Agility
+## hunter/marksmanship | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/hunter/marksmanship/
+Head | Black Dragonscale Helm | Crafted (Leatherworking)
+Neck | Beads of Ogre Might | Quest: Falrin's Vendetta, Dire Maul
+Shoulder | Stratholme Militia Shoulderguard | Stratholme
+Back | Cape of the Black Baron | Baron Rivendare, Stratholme
+Chest | Dawn Armor | Crafted (Leatherworking)
+Wrist | Bracers of the Eclipse | Prince Tortheldrin, Dire Maul
+Hands | Mourning Handguards | Crafted (Leatherworking)
+Waist | Ranger's Belt | Vendor: Pix Xizzix, Booty Bay (100 Tarnished Undermine Reals)
+Legs | Plaguehound Leggings | Stratholme
+Feet | Windreaver Greaves | Kirtonos the Herald, Scholomance
+Finger | Cutthroat's Signet | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Tarnished Elven Ring | Dire Maul North
+Trinket | Behemoth Bones | Blackmaw Behemoth, Blackmaw Hold
+Trinket | Counterattack Lodestone | Dire Maul North
+TwoHand | Legionite Glaive | Crafted (Blacksmithing)
+Ranged | Hyper Deluxe Sniper Rifle Mk XVII | Crafted (Engineering)
+MainHand | Tooth of the Matriarch | Direhorn Matriarch, The Shaper's Terrace – dual-wield option
+OffHand | Scepter of Interminable Focus | Stratholme – dual-wield option
+stats: Agility 2.32 > Hit 2.08 > Crit 1.22 > Intellect 1.12 > Attack Power 1.00 > Haste 0.86
+statnote: Assumes a 9% hit cap; Blizzard has not announced Forever's hit cap.
+talents: 5/41/5 | Sniper Shot, Trueshot Aura, Rapid Recuperation, Improved Arcane Shot 5/5, Lone Wolf, Rapid Killing, Careful Aim, Efficiency 3/5
+enchants: Neck Agility; Cloak Agility; Chest Greater Stats; Wrist Superior Agility; Hands Superior Agility; Feet Greater Agility; Two-hand Agility; One-hand Agility
+## hunter/survival | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/hunter/survival/
+Head | Black Dragonscale Helm | Crafted (Leatherworking)
+Neck | Amulet of the Darkmoon | Darkmoon Faire: 1,200 Prize Tickets (Gelvas Grimegate)
+Shoulder | Stratholme Militia Shoulderguard | Stratholme
+Back | Cape of the Black Baron | Baron Rivendare, Stratholme
+Chest | Dawn Armor | Crafted (Leatherworking)
+Wrist | Bracers of the Eclipse | Prince Tortheldrin, Dire Maul
+Hands | Mourning Handguards | Crafted (Leatherworking)
+Waist | Ranger's Belt | Vendor: Pix Xizzix, Booty Bay (100 Tarnished Undermine Reals)
+Legs | Plaguehound Leggings | Stratholme
+Feet | Windreaver Greaves | Kirtonos the Herald, Scholomance
+Finger | Cutthroat's Signet | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Tarnished Elven Ring | Dire Maul North
+Trinket | Behemoth Bones | Blackmaw Behemoth, Blackmaw Hold
+Trinket | Counterattack Lodestone | Dire Maul North
+TwoHand | Legionite Glaive | Crafted (Blacksmithing)
+Ranged | Hyper Deluxe Sniper Rifle Mk XVII | Crafted (Engineering)
+MainHand | Ironwood Blade | Crafted (Blacksmithing) – dual-wield option
+OffHand | Tooth of the Matriarch | Direhorn Matriarch, The Shaper's Terrace – dual-wield option
+stats: Agility 2.65 > Hit 2.08 > Crit 1.16 > Intellect 1.12 > Attack Power 1.00 > Haste 0.86
+statnote: Assumes a 9% hit cap; Blizzard has not announced Forever's hit cap.
+talents: 5/13/33 | Strider Kick, Lacerating Strikes, Expose Prey, Resourcefulness, Survivalist's Discipline, Predator's Edge, Lone Wolf, Rapid Killing
+enchants: Neck Agility; Cloak Agility; Chest Greater Stats; Wrist Superior Agility; Hands Superior Agility; Feet Greater Agility; Two-hand Agility; One-hand Agility
+## rogue/assassination | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/rogue/assassination/
+Head | Mask of the Unforgiven | The Unforgiven, Stratholme
+Neck | Beads of Ogre Might | Quest: Falrin's Vendetta, Dire Maul
+Shoulder | Truestrike Shoulders | Pyroguard Emberseer, Blackrock Spire
+Back | Howler's Furs | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Dawn Armor | Crafted (Leatherworking)
+Wrist | Bracers of the Eclipse | Prince Tortheldrin, Dire Maul
+Hands | Grimstitch Gloves | Crafted (Leatherworking)
+Waist | Assassin's Waistguard | Vendor: Pix Xizzix, Booty Bay (100 Tarnished Undermine Reals)
+Legs | Grimstitch Pants | Crafted (Leatherworking)
+Feet | Grimstitch Boots | Crafted (Leatherworking)
+Finger | Cutthroat's Signet | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Blackstone Ring | Princess Theradras, Maraudon
+Trinket | Behemoth Bones | Blackmaw Behemoth, Blackmaw Hold
+Trinket | Counterattack Lodestone | Dire Maul North
+Ranged | Satyr's Bow | Zevrim Thornhoof, Dire Maul
+MainHand | Felstriker | Warchief Rend Blackhand, Blackrock Spire
+OffHand | Bonescraper | Baron Rivendare, Stratholme
+stats: Hit 2.31 > Agility 1.59 > Crit 1.23 > Strength 1.00 = Attack Power 1.00 > Haste 0.94
+statnote: Assumes a 6% hit cap; Blizzard has not announced Forever's hit cap.
+talents: 31/19/1 | Mutilate, Cold Blood, Seal Fate 3/3, Relentless Strikes 5/5, Venom, Aggression 3/3, Flawless Execution, Improved Poisons 2/5
+enchants: Neck Agility; Cloak Agility; Chest Greater Stats; Wrist Superior Agility; Hands Superior Agility; Feet Greater Agility; Weapons Superior Striking
+## rogue/combat | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/rogue/combat/
+Head | Mask of the Unforgiven | The Unforgiven, Stratholme
+Neck | Beads of Ogre Might | Quest: Falrin's Vendetta, Dire Maul
+Shoulder | Truestrike Shoulders | Pyroguard Emberseer, Blackrock Spire
+Back | Howler's Furs | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Dawn Armor | Crafted (Leatherworking)
+Wrist | Bracers of the Eclipse | Prince Tortheldrin, Dire Maul
+Hands | Grimstitch Gloves | Crafted (Leatherworking)
+Waist | Assassin's Waistguard | Vendor: Pix Xizzix, Booty Bay (100 Tarnished Undermine Reals)
+Legs | Grimstitch Pants | Crafted (Leatherworking)
+Feet | Grimstitch Boots | Crafted (Leatherworking)
+Finger | Cutthroat's Signet | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Blackstone Ring | Princess Theradras, Maraudon
+Trinket | Behemoth Bones | Blackmaw Behemoth, Blackmaw Hold
+Trinket | Counterattack Lodestone | Dire Maul North
+Ranged | Satyr's Bow | Zevrim Thornhoof, Dire Maul
+MainHand | Greenhammer | Crafted (Blacksmithing)
+OffHand | Persuader | Crafted (Blacksmithing)
+stats: Hit 2.31 > Agility 1.56 > Crit 1.16 > Strength 1.00 = Attack Power 1.00 > Haste 0.94
+statnote: Assumes a 6% hit cap; Blizzard has not announced Forever's hit cap.
+talents: 16/35/0 | Adrenaline Rush, Blade Flurry, Cold Blood
+enchants: Neck Agility; Cloak Agility; Chest Greater Stats; Wrist Superior Agility; Hands Superior Agility; Feet Greater Agility; Weapons Agility
+## rogue/subtlety | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/rogue/subtlety/
+Head | Mask of the Unforgiven | The Unforgiven, Stratholme
+Neck | Beads of Ogre Might | Quest: Falrin's Vendetta, Dire Maul
+Shoulder | Truestrike Shoulders | Pyroguard Emberseer, Blackrock Spire
+Back | Howler's Furs | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Dawn Armor | Crafted (Leatherworking)
+Wrist | Bracers of the Eclipse | Prince Tortheldrin, Dire Maul
+Hands | Grimstitch Gloves | Crafted (Leatherworking)
+Waist | Assassin's Waistguard | Vendor: Pix Xizzix, Booty Bay (100 Tarnished Undermine Reals)
+Legs | Grimstitch Pants | Crafted (Leatherworking)
+Feet | Grimstitch Boots | Crafted (Leatherworking)
+Finger | Cutthroat's Signet | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Blackstone Ring | Princess Theradras, Maraudon
+Trinket | Behemoth Bones | Blackmaw Behemoth, Blackmaw Hold
+Trinket | Counterattack Lodestone | Dire Maul North
+Ranged | Satyr's Bow | Zevrim Thornhoof, Dire Maul
+MainHand | Greenhammer | Crafted (Blacksmithing)
+OffHand | Persuader | Crafted (Blacksmithing)
+stats: Hit 2.31 > Agility 1.52 > Crit 1.08 > Strength 1.00 = Attack Power 1.00 > Haste 0.94
+statnote: Assumes a 6% hit cap; Blizzard has not announced Forever's hit cap.
+talents: 12/8/31 | Death Mark, Hemorrhage, Ghostly Strike, Initiative, Premeditation, Preparation, Boot Knife, Elusiveness
+enchants: Neck Agility; Cloak Agility; Chest Greater Stats; Wrist Superior Agility; Hands Superior Agility; Feet Greater Agility; Weapons Superior Striking
+## druid/balance | updated=2026-12-19 | url=https://rankedboost.com/world-of-warcraft/forever/class/druid/balance/
+Head | Feralheart Cowl | Quest: Saving the Best for Last, Ironforge/Orgrimmar
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Feralheart Spaulders | Quest: Anthion's Parting Words, Ironforge/Orgrimmar
+Back | Arcanoweave Cloak | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Robes of Dark Summons | Impaan the Imprisoner, Blackmaw Hold
+Wrist | Runecloth Cuffs | Crafted (Tailoring)
+Hands | Grovekeeper Grips | Crafted (Leatherworking)
+Waist | Ban'thok Sash | Ok'thor the Breaker, Blackrock Depths
+Legs | Ironfeather Leggings | Crafted (Leatherworking)
+Feet | Grovekeeper Stompers | Crafted (Leatherworking)
+Finger | Channeler's Ring | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Rune Band of Wizardry | Lord Valthalak, Blackrock Spire
+Trinket | Eye of the Beast | Quest: General Drakkisath's Demise / For The Horde!
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+MainHand | Persuader | Crafted (Blacksmithing)
+OffHand | Obsidian Bauble | Pusillin, Dire Maul East
+TwoHand | Impervious Giant | Chest of The Seven, Blackrock Depths – two-hand option
+stats: Hit 1.25 > MP5 1.06 > Spell Power 1.00 > Haste 0.93 > Crit 0.70 > Intellect 0.61
+statnote: Assumes a 12% spell hit cap; Blizzard has not announced Forever's hit cap.
+talents: 36/0/15 | Moonkin Form, Insect Swarm, Eclipse 3/3, Nature's Grace, Nature's Splendor, Improved Moonfire 2/2, Moonglow 3/3, Naturalist 5/5
+enchants: Neck Spell Power; Chest Major Intellect; Wrist Greater Spellpower; Hands Arcane Power; Feet Greater Stamina; One-hand Spell Power; Off-hand Superior Intellect; Two-hand Spellblasting
+## druid/feral#cat | updated=2026-12-13 | url=https://rankedboost.com/world-of-warcraft/forever/class/druid/feral-combat/
+Head | Feralheart Cap | Quest: Saving the Best for Last, Ironforge/Orgrimmar
+Neck | Amulet of the Darkmoon | Darkmoon Faire: 1,200 Prize Tickets (Gelvas Grimegate)
+Shoulder | Truestrike Shoulders | Pyroguard Emberseer, Blackrock Spire
+Back | Howler's Furs | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Chest | Timbermaw Tunic | Crafted (Leatherworking)
+Wrist | Bracers of the Eclipse | Prince Tortheldrin, Dire Maul
+Hands | Timbermaw Brawlers | Crafted (Leatherworking)
+Waist | Shifter's Belt | Vendor: Pix Xizzix, Booty Bay (100 Tarnished Undermine Reals)
+Legs | Warbear Woolies | Crafted (Leatherworking)
+Feet | Grovekeeper Sandals | Crafted (Leatherworking)
+Finger | Cutthroat's Signet | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Finger | Blackstone Ring | Princess Theradras, Maraudon
+Trinket | Behemoth Bones | Blackmaw Behemoth, Blackmaw Hold
+Trinket | Counterattack Lodestone | Dire Maul North
+MainHand | Greenhammer | Crafted (Blacksmithing)
+OffHand | Tome of Knowledge | Archivist Galford, Stratholme
+TwoHand | Hammer of Thundering Hooves | Thunderhoof, The Shaper's Terrace – two-hand option
+stats: Hit 2.29 > Strength 2.20 > Agility 1.96 > Crit 1.38 > Haste 1.05 > Attack Power 1.00
+statnote: Assumes a 9% hit cap; Blizzard has not announced Forever's hit cap.
+talents: 9/32/10 | Shifting Power, Feral Charge, Rend and Tear, Natural Instinct, Blood Frenzy, Predatory Discipline, Savage Fury, Sharpened Claws
+enchants: Neck Strength; Cloak Agility; Chest Greater Stats; Wrist Superior Strength; Hands Superior Strength; Feet Greater Agility; Two-hand Strength; One-hand Crusader
+## druid/feral#bear | updated=2026-12-13 | url=https://rankedboost.com/world-of-warcraft/forever/class/druid/feral-combat/
+Neck | Horn of Ve'han | Quest: Work Well Done, Mount Hyjal
+Shoulder | Grovekeeper Spaulders | Crafted (Leatherworking)
+Back | Redoubt Cloak | Dire Maul North
+Chest | Feralheart Armor | Quest: Saving the Best for Last, Ironforge/Orgrimmar
+Wrist | Feralheart Wristguards | Quest: An Earnest Proposition
+Hands | Feralheart Grips | Quest: Just Compensation
+Waist | Feralheart Waistguard | Quest: Just Compensation
+Legs | Feralheart Legguards | Quest: Anthion's Parting Words
+Feet | Feralheart Treads | Quest: Anthion's Parting Words
+Finger | Myrmidon's Signet | World drop
+Finger | Ring of Awareness | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Trinket | Defender's Grip Stabilizer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Mark of Tyranny | Quest, Blackrock Spire
+TwoHand | Hammer of Thundering Hooves | Thunderhoof, The Shaper's Terrace
+stats: Dodge 0.49 > Strength 0.40 = Hit 0.40 > Agility 0.34 (top two stats not captured)
+statnote: Partial: the source's two highest-weighted tank stats were not readable.
+talents: 0/41/10 | Primal Bite, Lacerate, Feral Charge, Natural Reaction, Rend and Tear, Natural Instinct, Blood Frenzy, Savage Fury
+enchants: Neck Strength; Cloak Superior Defense; Chest Major Stamina; Wrist Superior Deflection; Hands Superior Strength; Feet Greater Stamina; Two-hand Strength
+## druid/restoration | updated=2026-12-13 | url=https://rankedboost.com/world-of-warcraft/forever/class/druid/restoration/
+Head | Living Crown | Crafted (Leatherworking)
+Neck | Jeweled Amulet of Cainwyn | World drop
+Shoulder | Grovekeeper Pauldrons | Crafted (Leatherworking)
+Back | Hide of the Wild | Crafted (Leatherworking)
+Chest | Forest's Embrace | Quest: A Better Ingredient
+Wrist | Bracers of Prosperity | King Gordok, Dire Maul
+Hands | Hands of the Exalted Herald | Princess Moira Bronzebeard, Blackrock Depths
+Waist | Sash of Mercy | World drop
+Legs | Padre's Trousers | Illyanna Ravenoak, Dire Maul
+Feet | Verdant Footpads | Stonespine, Stratholme
+Finger | Fordring's Seal | Quest: In Dreams, Western Plaguelands
+Finger | Band of Mending | Stratholme
+Trinket | Royal Seal of Eldre'Thalas | Quest: The Emerald Dream..., Dire Maul
+Trinket | Serenity Field | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+MainHand | Charstone Dirk | Princess Theradras, Maraudon
+OffHand | Tome of Divine Right | Blackrock Spire
+TwoHand | Trindlehaven Staff | Overlord Wyrmthalak, Blackrock Spire – two-hand option
+stats: MP5 1.77 > Haste 1.13 > Spell Power 1.00 > Intellect 0.98 > Crit 0.67 > Spirit 0.15
+statnote: Intellect and Spirit values follow the original game; not confirmed for Forever.
+talents: 11/0/40 | Wild Growth, Swiftmend, Nature's Swiftness, Living Spirit 3/3, Bloom, Nature's Splendor, Moonglow 3/3
+enchants: Neck Healing Power; Chest Major Intellect; Wrist Healing Power; Hands Healing Power; Feet Greater Stamina; Two-hand Mighty Healing Power; One-hand Healing Power; Off-hand Superior Intellect

@@ -1,0 +1,7 @@
+{
+  "_doc": "Written only by scripts/update.mjs. lastCheck = last time the job ran; lastUpdate = last time any stored data actually changed.",
+  "lastCheck": null,
+  "lastUpdate": null,
+  "sources": {},
+  "runs": []
+}

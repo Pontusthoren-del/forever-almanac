@@ -1,0 +1,133 @@
+---
+import "../styles/global.css";
+import { load, url, fmtDate } from "../lib/data";
+interface Props { title: string; description?: string; section?: string }
+const { title, description = "WoW Forever database and guides: BiS lists, classes, professions, raids, with every fact sourced and checked daily.", section } = Astro.props;
+const status = load("status.json", { lastCheck: null, lastUpdate: null });
+const nav = [
+  ["home", "Home", "/"], ["bis", "BIS Lists", "/bis/"], ["classes", "Classes", "/classes/"], ["professions", "Professions", "/professions/"],
+  ["guides", "Guides", "/guides/"], ["raids", "Raids & Dungeons", "/raids/"], ["database", "Database", "/database/"], ["updates", "Updates", "/updates/"],
+];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title === "Home" ? "Forever Almanac – WoW Forever database & guides" : `${title} · Forever Almanac`}</title>
+  <meta name="description" content={description} />
+  <link rel="icon" href={url("/favicon.svg")} type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script is:inline>
+    // Wowhead's free tooltip widget: icons + tooltips for links to wowhead.com/forever/item=ID
+    const whTooltips = { colorLinks: true, iconizeLinks: true, renameLinks: false, iconSize: "small" };
+  </script>
+  <script is:inline src="https://wow.zamimg.com/js/tooltips.js" defer></script>
+</head>
+<body data-base={import.meta.env.BASE_URL}>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href={url("/")}>
+        <span class="brand-mark" aria-hidden="true">◆</span>
+        <span><b>Forever</b> Almanac</span>
+      </a>
+      <button class="search-trigger" id="search-open" aria-label="Search">
+        <span>Search items, recipes, guides…</span><kbd>Ctrl K</kbd>
+      </button>
+      <button class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+    <nav class="mainnav" id="mainnav">
+      <div class="wrap">
+        {nav.map(([id, label, href]) => (
+          <a href={url(href)} class={section === id ? "active" : ""}>{label}</a>
+        ))}
+      </div>
+    </nav>
+  </header>
+
+  <div class="statusbar">
+    <div class="wrap">
+      <span>Last data check: <b>{fmtDate(status.lastCheck, true)}</b></span>
+      <span>Last content change: <b>{fmtDate(status.lastUpdate, true)}</b></span>
+      <a href={url("/updates/")}>What changed →</a>
+    </div>
+  </div>
+
+  <main class="wrap page">
+    <slot />
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p><b>Forever Almanac</b> is a fan site for World of Warcraft: Forever (EU). Not affiliated with or endorsed by Blizzard Entertainment. World of Warcraft and WoW Forever are trademarks of Blizzard Entertainment.</p>
+      <p>Every fact is labelled <span class="tier tier-official">Official</span> <span class="tier tier-community-data">Community data</span> <span class="tier tier-community-guide">Community guide</span> or <span class="tier tier-own">Our recommendation</span>. If we have no verified information, we say so. <a href={url("/about/")}>How we source data</a>.</p>
+    </div>
+  </footer>
+
+  <div class="search-overlay" id="search-overlay" hidden>
+    <div class="search-box" role="dialog" aria-label="Search">
+      <input id="search-input" type="search" placeholder="Search items, recipes, classes, guides, raids…" autocomplete="off" />
+      <div class="search-filters" id="search-filters"></div>
+      <ul class="search-results" id="search-results"></ul>
+      <p class="muted search-foot">Esc to close · results link to our pages, or to Wowhead for items we only have in raw game data.</p>
+    </div>
+  </div>
+
+  <script>
+    import MiniSearch from "minisearch";
+    const base = document.body.dataset.base!.replace(/\/$/, "");
+    const overlay = document.getElementById("search-overlay")!;
+    const input = document.getElementById("search-input") as HTMLInputElement;
+    const list = document.getElementById("search-results")!;
+    const filters = document.getElementById("search-filters")!;
+    const TYPES = ["All", "Item", "Recipe", "Class", "Spec", "BIS", "Profession", "Guide", "Raid", "Update"];
+    let mini: MiniSearch | null = null;
+    let active = "All";
+
+    filters.innerHTML = TYPES.map((t) => `<button data-t="${t}" class="${t === active ? "on" : ""}">${t}</button>`).join("");
+    filters.addEventListener("click", (e) => {
+      const b = (e.target as HTMLElement).closest("button");
+      if (!b) return;
+      active = b.dataset.t!;
+      filters.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b));
+      render();
+    });
+
+    async function ensureIndex() {
+      if (mini) return;
+      list.innerHTML = `<li class="muted">Loading index…</li>`;
+      const docs = await fetch(base + "/search-index.json").then((r) => r.json());
+      mini = new MiniSearch({ fields: ["title", "text"], storeFields: ["title", "type", "href", "sub", "q"], searchOptions: { prefix: true, fuzzy: 0.2, boost: { title: 3 } } });
+      mini.addAll(docs);
+    }
+    function esc(s: string) { return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!); }
+    function render() {
+      if (!mini) return;
+      const q = input.value.trim();
+      if (q.length < 2) { list.innerHTML = `<li class="muted">Type at least 2 characters.</li>`; return; }
+      const hits = mini.search(q, { filter: (r) => active === "All" || r.type === active }).slice(0, 40);
+      list.innerHTML = hits.length
+        ? hits.map((h) => `<li><a href="${h.href.startsWith("http") ? h.href : base + h.href}" ${h.href.startsWith("http") ? 'target="_blank" rel="noopener"' : ""}><span class="rtype">${h.type}</span><span class="${h.q != null ? "q" + h.q : ""}">${esc(h.title)}</span><span class="muted">${esc(h.sub || "")}</span></a></li>`).join("")
+        : `<li class="muted">No results for “${esc(q)}”${active !== "All" ? " in " + active : ""}.</li>`;
+    }
+    async function open() { overlay.hidden = false; input.focus(); await ensureIndex(); render(); }
+    function close() { overlay.hidden = true; }
+    document.getElementById("search-open")!.addEventListener("click", open);
+    overlay.addEventListener("click", (e) => { if (e.target === overlay) close(); });
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); open(); }
+      if (e.key === "Escape") close();
+    });
+    input.addEventListener("input", render);
+
+    const menu = document.getElementById("menu-btn")!;
+    menu.addEventListener("click", () => {
+      const nav = document.getElementById("mainnav")!;
+      const openNow = nav.classList.toggle("open");
+      menu.setAttribute("aria-expanded", String(openNow));
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+---
+import Base from "../layouts/Base.astro";
+import Tier from "../components/Tier.astro";
+import Crest from "../components/Crest.astro";
+import { load, url, fmtDate, SECTIONS } from "../lib/data";
+const status = load("status.json", { sources: {}, runs: [] });
+const changelog = load<any[]>("changelog.json", []);
+const hot = load("hotfixes.json", { posts: [] });
+const { classes } = load("classes.json");
+const raids = load("raids.json");
+const items = load("items/items.json", null);
+const lastRun = status.runs?.[0];
+const srcCount = Object.keys(status.sources || {}).length;
+const recent = changelog.slice(0, 6);
+---
+<Base title="Home" section="home">
+  <section class="hero">
+    <div>
+      <div class="kicker">World of Warcraft: Forever · EU</div>
+      <h1>The <span>sourced</span> guide hub for WoW Forever</h1>
+      <p class="lead">BiS lists, class guides, professions, raids and a searchable database. Every fact shows where it comes from, sources are checked every day, and when something isn't verified yet, we tell you instead of guessing.</p>
+      <div class="tabs">
+        <a class="on" href={url("/bis/")}>Find your BiS</a>
+        <a href={url("/classes/")}>Class guides</a>
+        <a href={url("/professions/")}>Professions</a>
+        <a href={url("/raids/")}>Raids</a>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Data status</h4>
+      <div class="statgrid">
+        <div class="stat"><b>{fmtDate(status.lastCheck)}</b><span>Last source check</span></div>
+        <div class="stat"><b>{fmtDate(status.lastUpdate)}</b><span>Last content change</span></div>
+        <div class="stat"><b>{lastRun ? `${lastRun.sourcesOk}/${lastRun.sourcesChecked}` : "–"}</b><span>Sources reachable on last run</span></div>
+        <div class="stat"><b>{items ? items.count.toLocaleString("en") : "–"}</b><span>{items ? `Items · client build ${items.build}` : "Items (after first import)"}</span></div>
+      </div>
+      {lastRun?.sectionsChanged?.length > 0 && <p class="muted" style="margin:.8em 0 0;font-size:13px">Changed on last run: {lastRun.sectionsChanged.map((s: string) => SECTIONS[s] || s).join(", ")}</p>}
+      {!status.lastCheck && <p class="muted" style="margin:.8em 0 0;font-size:13px">The daily check has not run yet. It runs every night once the site is deployed.</p>}
+      <p style="margin:.8em 0 0;font-size:13px"><a href={url("/updates/")}>Full update log →</a></p>
+    </div>
+  </section>
+
+  <h2>Current content</h2>
+  <div class="grid g3">
+    {raids.raids.map((r: any) => (
+      <a class="card" href={url("/raids/")}>
+        <div class="kicker">{r.size}-player raid{r.isNew ? " · New in Forever" : ""}</div>
+        <h3>{r.name}</h3>
+        <p>Open since {fmtDate(r.opened)}{r.attunement ? " · attunement required" : ""}</p>
+      </a>
+    ))}
+  </div>
+  <p class="muted" style="font-size:13px">Source: <Tier tier="community-data" /> <a href={raids.source.url} target="_blank" rel="noopener">{raids.source.name}</a></p>
+
+  <h2>Classes</h2>
+  <div class="grid g4">
+    {classes.map((c: any) => (
+      <a class="card card-row" href={url(`/classes/${c.id}/`)}>
+        <Crest name={c.name} color={c.color} />
+        <div><h3 style={`color:${c.color}`}>{c.name}</h3><p>{c.specs.map((s: any) => s.name).join(" · ")}</p></div>
+      </a>
+    ))}
+  </div>
+
+  <div class="grid g2" style="margin-top:8px">
+    <div>
+      <h2>Latest official posts</h2>
+      <div class="table-wrap"><table><tbody>
+        {hot.posts.slice(0, 6).map((p: any) => (
+          <tr><td class="muted" style="white-space:nowrap">{fmtDate(p.date)}</td><td><a href={p.url} target="_blank" rel="noopener">{p.title}</a><br /><Tier tier={p.tier} /> <span class="muted" style="font-size:12px">{p.via}</span></td></tr>
+        ))}
+      </tbody></table></div>
+    </div>
+    <div>
+      <h2>Recent changes on this site</h2>
+      {recent.length ? (
+        <div class="table-wrap"><table><tbody>
+          {recent.map((c: any) => (
+            <tr><td class="muted" style="white-space:nowrap">{fmtDate(c.date)}</td><td>{c.title}<br /><span class="pill">{SECTIONS[c.section] || c.section}</span>{!c.reviewed && <span class="pill warn">awaiting review</span>}</td></tr>
+          ))}
+        </tbody></table></div>
+      ) : <p class="muted">No changes recorded yet. The first daily run records a baseline for every source; changes appear from the second run on.</p>}
+    </div>
+  </div>
+</Base>

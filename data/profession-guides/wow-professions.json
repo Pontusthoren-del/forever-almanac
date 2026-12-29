@@ -1,0 +1,1315 @@
+{
+ "_doc": "Facts from wow-professions.com Forever guides: which recipe each skill range uses (without counts, alternatives or material totals \u2013 see the linked guide), trainers, and Forever-specific notes in our own words.",
+ "source": {
+  "name": "WoW-Professions.com \u2013 WoW Forever guides",
+  "url": "https://www.wow-professions.com/forever",
+  "tier": "community-guide",
+  "checked": "2026-12-28",
+  "note": "The guides show no update date or game build."
+ },
+ "professions": {
+  "alchemy": {
+   "url": "https://www.wow-professions.com/forever/alchemy-leveling-guide",
+   "route": [
+    [
+     1,
+     11,
+     "Elixir of Minor Force"
+    ],
+    [
+     11,
+     56,
+     "Elixir of Minor Defense"
+    ],
+    [
+     56,
+     70,
+     "Minor Mana Potion"
+    ],
+    [
+     70,
+     90,
+     "Elixir of Minor Fortitude"
+    ],
+    [
+     90,
+     120,
+     "Elixir of Wisdom"
+    ],
+    [
+     120,
+     130,
+     "Lesser Mana Potion"
+    ],
+    [
+     130,
+     150,
+     "Fire Oil"
+    ],
+    [
+     150,
+     166,
+     "Elixir of Fire Power"
+    ],
+    [
+     166,
+     195,
+     "Mana Potion"
+    ],
+    [
+     195,
+     235,
+     "Nature Protection Potion"
+    ],
+    [
+     235,
+     240,
+     "Elixir of Greater Intellect"
+    ],
+    [
+     240,
+     250,
+     "Elixir of Greater Agility"
+    ],
+    [
+     250,
+     260,
+     "Stonescale Oil"
+    ],
+    [
+     260,
+     265,
+     "Elixir of Greater Agility"
+    ],
+    [
+     265,
+     300,
+     "Elixir of Greater Defense"
+    ]
+   ],
+   "trainers": [
+    [
+     "Apprentice",
+     "Whuut (Orgrimmar), Doctor Martin Felben (Undercity), Kray (Thunder Bluff), Miao'zan (Sen'jin Village), Carolai Anise (Tirisfal Glades)",
+     "Horde"
+    ],
+    [
+     "Apprentice",
+     "Tel'Athir (Stormwind), Vosur Brakthel (Ironforge), Milla Fairancora (Darnassus), Alchemist Mallory (Elwynn Forest), Cyndra Kindwhisper (Teldrassil)",
+     "Alliance"
+    ],
+    [
+     "Apprentice",
+     "Iaadaria Bitterwind, Valiena Swiftgale, Nyassa Swiftdraught (Zephras Isle)",
+     "Both"
+    ],
+    [
+     "Journeyman",
+     "Yelmak (Orgrimmar), Doctor Marsh (Undercity), Bena Winterhoof (Thunder Bluff)",
+     "Horde"
+    ],
+    [
+     "Journeyman",
+     "Lilyssia Nightbreeze (Stormwind), Tally Berryfizz (Ironforge), Sylvanna Forestmoon (Darnassus)",
+     "Alliance"
+    ],
+    [
+     "Expert",
+     "Doctor Herbert Halsey (Undercity)",
+     "Horde"
+    ],
+    [
+     "Expert",
+     "Ainethil (Darnassus)",
+     "Alliance"
+    ],
+    [
+     "Expert & Artisan",
+     "Master Mycologist Shurome (Felwood)",
+     "Both"
+    ],
+    [
+     "Artisan",
+     "Rogvar (Stonard, Swamp of Sorrows)",
+     "Horde"
+    ],
+    [
+     "Artisan",
+     "Kylanna Windwhisper (Feathermoon Stronghold, Feralas)",
+     "Alliance"
+    ]
+   ],
+   "notes": [
+    "Apprentice needs no character level; Journeyman from level 10 (5 silver), Expert from 20 (50 silver), Artisan from 35 (5 gold).",
+    "Shurome in Felwood teaches both Expert and Artisan, so one visit covers 150\u2013300; the guide reports most other Artisan trainers won't train you before skill 200.",
+    "Healing potions moved to First Aid in Forever.",
+    "The Elixir of Superior Defense recipe teaches Elixir of Greater Defense, which the guide calls a likely bug.",
+    "Pestlezugg in Tanaris sells the Arcanite transmute, Philosopher's Stone and Nature Protection recipes."
+   ]
+  },
+  "blacksmithing": {
+   "url": "https://www.wow-professions.com/forever/blacksmithing-leveling-guide",
+   "route": [
+    [
+     1,
+     25,
+     "Rough Sharpening Stone"
+    ],
+    [
+     25,
+     75,
+     "Rough Grinding Stone"
+    ],
+    [
+     75,
+     84,
+     "Coarse Grinding Stone"
+    ],
+    [
+     84,
+     95,
+     "Rough Bronze Leggings"
+    ],
+    [
+     95,
+     100,
+     "Patterned Bronze Bracers"
+    ],
+    [
+     100,
+     115,
+     "Heavy Grinding Stone"
+    ],
+    [
+     115,
+     126,
+     "Patterned Bronze Bracers"
+    ],
+    [
+     126,
+     136,
+     "Silvered Bronze Boots"
+    ],
+    [
+     136,
+     140,
+     "Silvered Bronze Gauntlets"
+    ],
+    [
+     140,
+     175,
+     "Green Iron Bracers"
+    ],
+    [
+     175,
+     180,
+     "Solid Grinding Stone"
+    ],
+    [
+     180,
+     185,
+     "Solid Sharpening Stone"
+    ],
+    [
+     185,
+     195,
+     "Golden Scale Bracers"
+    ],
+    [
+     195,
+     210,
+     "Mithril Plate Pants"
+    ],
+    [
+     210,
+     225,
+     "Mithril Spurs (plans from AH) or Heavy Mithril Axe \u2192 Mithril Coif"
+    ],
+    [
+     225,
+     235,
+     "Dense Sharpening Stone"
+    ],
+    [
+     235,
+     240,
+     "Big Black Mace"
+    ],
+    [
+     240,
+     245,
+     "Mithril Spurs or Imperial Plate Belt"
+    ],
+    [
+     245,
+     255,
+     "A world-drop plan (rapier, hammer, belt or bracers)"
+    ],
+    [
+     255,
+     270,
+     "Imperial Plate Bracers"
+    ],
+    [
+     270,
+     300,
+     "Thorium Leggings, Radiant Boots/Leggings or Imperial Plate Boots/Leggings"
+    ]
+   ],
+   "trainers": [
+    [
+     "Apprentice",
+     "Ug'thok (Orgrimmar), Basil Frye (Undercity), Thrag Stonehoof (Thunder Bluff), Angus Hammerhand (Tirisfal), Dwukk (Razor Hill)",
+     "Horde"
+    ],
+    [
+     "Apprentice",
+     "Dane Lindgren (Stormwind), Groum Stonebeard (Ironforge), Smith Argus (Goldshire), Tognus Flintfire (Kharanos), Delfrum Flintbeard (Auberdine)",
+     "Alliance"
+    ],
+    [
+     "Apprentice",
+     "Daeann Steelwind (Valanaar), Aedi Thriceforged (Shen'dar Village) \u2013 Zephras Isle",
+     "Both"
+    ],
+    [
+     "Journeyman",
+     "Snarl (Orgrimmar), James Van Brunt (Undercity), Karn Stonehoof (Thunder Bluff)",
+     "Horde"
+    ],
+    [
+     "Journeyman",
+     "Therum Deepforge (Stormwind), Rotgath Stonebeard (Ironforge)",
+     "Alliance"
+    ],
+    [
+     "Journeyman",
+     "Daeann Steelwind (Valanaar, Zephras Isle)",
+     "Both"
+    ],
+    [
+     "Expert",
+     "Saru Steelfury (Orgrimmar)",
+     "Horde"
+    ],
+    [
+     "Expert",
+     "Bengus Deepforge (Ironforge)",
+     "Alliance"
+    ],
+    [
+     "Artisan",
+     "Brikk Keencraft (Booty Bay)",
+     "Both"
+    ]
+   ],
+   "notes": [
+    "Artisan is taught by Brikk Keencraft in Booty Bay from level 35 (5 gold).",
+    "Imperial Plate and Thorium Leggings plans come from quests that need level 50 and 20 Thorium Bars each.",
+    "Blessed Plate plans are bind-on-pickup with a low drop chance, so they never appear on the auction house.",
+    "The Working Overtime Legacy perk reduces the crafts needed in the yellow and green steps."
+   ]
+  },
+  "enchanting": {
+   "url": "https://www.wow-professions.com/forever/enchanting-leveling-guide",
+   "route": [
+    [
+     1,
+     2,
+     "Runed Copper Rod"
+    ],
+    [
+     2,
+     21,
+     "Enchant Bracer \u2013 Inferior Stamina"
+    ],
+    [
+     21,
+     70,
+     "Enchant Chest \u2013 Inferior Stamina or Enchant Bracer \u2013 Minor Deflect"
+    ],
+    [
+     70,
+     109,
+     "Enchant Chest \u2013 Minor Absorption"
+    ],
+    [
+     109,
+     110,
+     "Runed Silver Rod"
+    ],
+    [
+     110,
+     125,
+     "Greater Magic Wand"
+    ],
+    [
+     125,
+     150,
+     "Enchant 2H Weapon \u2013 Lesser Intellect"
+    ],
+    [
+     150,
+     151,
+     "Runed Golden Rod"
+    ],
+    [
+     151,
+     165,
+     "Minor Mana Oil"
+    ],
+    [
+     165,
+     200,
+     "Enchant Boots \u2013 Lesser Agility"
+    ],
+    [
+     200,
+     201,
+     "Runed Truesilver Rod"
+    ],
+    [
+     201,
+     220,
+     "Lesser Wizard Oil"
+    ],
+    [
+     220,
+     225,
+     "Enchant Cloak \u2013 Greater Defense"
+    ],
+    [
+     225,
+     250,
+     "Enchant Gloves \u2013 Agility"
+    ],
+    [
+     250,
+     270,
+     "Lesser Mana Oil"
+    ],
+    [
+     270,
+     275,
+     "Enchant Shield \u2013 Greater Stamina"
+    ],
+    [
+     275,
+     295,
+     "Wizard Oil"
+    ],
+    [
+     295,
+     299,
+     "Enchant Shield \u2013 Greater Stamina"
+    ],
+    [
+     299,
+     300,
+     "Runed Arcanite Rod"
+    ]
+   ],
+   "trainers": [
+    [
+     "Journeyman",
+     "Godan (Orgrimmar), Lavinia Crowe (Undercity), Teg Dawnstrider (Thunder Bluff)",
+     "Horde"
+    ],
+    [
+     "Journeyman",
+     "Lucan Cordell (Stormwind), Gimble Thistlefuzz (Ironforge), Taladan (Darnassus)",
+     "Alliance"
+    ],
+    [
+     "Expert",
+     "Hgarth (Stonetalon Mountains)",
+     "Horde"
+    ],
+    [
+     "Expert",
+     "Kitta Firewind (Elwynn Forest), Vanessa Sellers (Dalaran), Melanie Sable (Riverglades)",
+     "Alliance"
+    ],
+    [
+     "Artisan",
+     "Annora (Uldaman, back entrance \u2013 appears after the nearby mobs are cleared)",
+     "Both"
+    ]
+   ],
+   "notes": [
+    "Artisan Enchanting is taught only by Annora in Uldaman, from level 35; set aside around 12 gold for her recipes.",
+    "Disenchant sits in the Professions window, not the spellbook.",
+    "Mote of Magic is sold by Enchanting supply vendors, plus the trainers on Zephras Isle and in Tirisfal Glades."
+   ]
+  },
+  "engineering": {
+   "url": "https://www.wow-professions.com/forever/engineering-leveling-guide",
+   "route": [
+    [
+     1,
+     35,
+     "Rough Blasting Powder"
+    ],
+    [
+     35,
+     55,
+     "Handful of Copper Bolts"
+    ],
+    [
+     55,
+     56,
+     "Arclight Spanner"
+    ],
+    [
+     56,
+     75,
+     "Rough Copper Bomb"
+    ],
+    [
+     75,
+     93,
+     "Coarse Blasting Powder"
+    ],
+    [
+     93,
+     97,
+     "Coarse Dynamite"
+    ],
+    [
+     97,
+     105,
+     "Silver Contact"
+    ],
+    [
+     105,
+     125,
+     "Bronze Tube"
+    ],
+    [
+     125,
+     145,
+     "Heavy Blasting Powder"
+    ],
+    [
+     145,
+     170,
+     "Big Bronze Bomb"
+    ],
+    [
+     170,
+     175,
+     "Gold Power Core, then Gyrochronatom"
+    ],
+    [
+     175,
+     193,
+     "Solid Blasting Powder"
+    ],
+    [
+     193,
+     195,
+     "Gyromatic Micro-Adjustor, then Gyrochronatom"
+    ],
+    [
+     195,
+     200,
+     "Mithril Tube"
+    ],
+    [
+     200,
+     215,
+     "Unstable Trigger"
+    ],
+    [
+     215,
+     238,
+     "Mithril Casing"
+    ],
+    [
+     238,
+     250,
+     "Hi-Explosive Bomb"
+    ],
+    [
+     250,
+     260,
+     "Dense Blasting Powder, Mithril Gyro-Shot"
+    ],
+    [
+     260,
+     285,
+     "Thorium Widget"
+    ],
+    [
+     285,
+     300,
+     "Thorium Shells"
+    ]
+   ],
+   "trainers": [
+    [
+     "Apprentice",
+     "Thund (Orgrimmar) and zone trainers",
+     "Horde"
+    ],
+    [
+     "Apprentice",
+     "Jemma Quikswitch (Ironforge) and zone trainers",
+     "Alliance"
+    ],
+    [
+     "Journeyman",
+     "Nogg (Orgrimmar), Franklin Lloyd (Undercity)",
+     "Horde"
+    ],
+    [
+     "Journeyman",
+     "Lilliam Sparkspindle (Stormwind), Trixie Quikswitch (Ironforge), Finbus Geargrind (Duskwood)",
+     "Alliance"
+    ],
+    [
+     "Expert",
+     "Roxxik (Orgrimmar)",
+     "Horde"
+    ],
+    [
+     "Expert",
+     "Springspindle Fizzlegear (Ironforge)",
+     "Alliance"
+    ],
+    [
+     "Artisan",
+     "Buzzek Bracketswing (Gadgetzan, Tanaris), Kaylaena Springwhisper (Mount Hyjal)",
+     "Both"
+    ]
+   ],
+   "notes": [
+    "Gnomes don't get their +15 Engineering bonus in Forever.",
+    "Artisan needs level 35 (5 gold); the Thorium Shells schematic is only on the auction house.",
+    "Working Overtime reduces the crafts needed after 150."
+   ]
+  },
+  "leatherworking": {
+   "url": "https://www.wow-professions.com/forever/leatherworking-leveling-guide",
+   "route": [
+    [
+     1,
+     30,
+     "Light Leather (from Ruined Leather Scraps)"
+    ],
+    [
+     30,
+     40,
+     "Cured Light Hide"
+    ],
+    [
+     40,
+     70,
+     "Embossed Leather Gloves"
+    ],
+    [
+     70,
+     80,
+     "Embossed Leather Pants"
+    ],
+    [
+     80,
+     95,
+     "Cured Medium Hide"
+    ],
+    [
+     95,
+     105,
+     "Fine Leather Belt"
+    ],
+    [
+     105,
+     125,
+     "Dark Leather Belt"
+    ],
+    [
+     125,
+     130,
+     "Heavy Leather"
+    ],
+    [
+     130,
+     143,
+     "Cured Heavy Hide"
+    ],
+    [
+     143,
+     150,
+     "Hillman's Leather Gloves"
+    ],
+    [
+     150,
+     165,
+     "Barbaric Shoulders"
+    ],
+    [
+     165,
+     175,
+     "Guardian Gloves"
+    ],
+    [
+     175,
+     185,
+     "Barbaric Harness"
+    ],
+    [
+     185,
+     205,
+     "Nightscape Headband"
+    ],
+    [
+     205,
+     235,
+     "Nightscape Pants"
+    ],
+    [
+     235,
+     240,
+     "Wicked Leather Gauntlets"
+    ],
+    [
+     240,
+     265,
+     "Tooled Leather Boots"
+    ],
+    [
+     265,
+     300,
+     "Chimeric Vest, Tooled Leather Crown/Bracers, Blue Suede Bracers/Hat or Runic Leather Headband"
+    ]
+   ],
+   "trainers": [
+    [
+     "Apprentice",
+     "Kamari (Orgrimmar), Dan Golthas (Undercity), Mak (Thunder Bluff)",
+     "Horde"
+    ],
+    [
+     "Apprentice",
+     "Randal Worth (Stormwind), Gretta Finespindle (Ironforge), Darianna (Darnassus)",
+     "Alliance"
+    ],
+    [
+     "Journeyman",
+     "Karolek (Orgrimmar), Arthur Moore (Undercity), Tarn (Thunder Bluff)",
+     "Horde"
+    ],
+    [
+     "Journeyman",
+     "Simon Tanner (Stormwind), Fimble Finespindle (Ironforge), Faldron (Darnassus)",
+     "Alliance"
+    ],
+    [
+     "Journeyman",
+     "Emerii Tallgust (Zephras Isle)",
+     "Both"
+    ],
+    [
+     "Expert",
+     "Una (Thunder Bluff)",
+     "Horde"
+    ],
+    [
+     "Expert",
+     "Telonis (Darnassus)",
+     "Alliance"
+    ],
+    [
+     "Artisan",
+     "Hahrana Ironhide (Camp Mojache, Feralas)",
+     "Horde"
+    ],
+    [
+     "Artisan",
+     "Drakk Stonehand (Aerie Peak, The Hinterlands)",
+     "Alliance"
+    ]
+   ],
+   "notes": [
+    "Specialisations (Dragonscale, Elemental, Tribal) open at skill 225 and character level 40.",
+    "The Thunder Bluff and Darnassus trainers don't teach Nightscape Pants.",
+    "The Sewing Machine option for 265\u2013300 needs a 300 Leatherworker to place the machine."
+   ]
+  },
+  "tailoring": {
+   "url": "https://www.wow-professions.com/forever/tailoring-leveling-guide",
+   "route": [
+    [
+     1,
+     55,
+     "Bolt of Linen Cloth, then Linen Belt"
+    ],
+    [
+     55,
+     80,
+     "Bolt of Woolen Cloth"
+    ],
+    [
+     80,
+     95,
+     "Woolen Cape"
+    ],
+    [
+     95,
+     100,
+     "Double-stitched Woolen Shoulders"
+    ],
+    [
+     100,
+     120,
+     "Bolt of Silk Cloth"
+    ],
+    [
+     120,
+     125,
+     "Azure Silk Hood"
+    ],
+    [
+     125,
+     140,
+     "Small Silk Pack"
+    ],
+    [
+     140,
+     150,
+     "Bolt of Mageweave"
+    ],
+    [
+     150,
+     171,
+     "Crimson Silk Vest"
+    ],
+    [
+     171,
+     185,
+     "Crimson Silk Pantaloons"
+    ],
+    [
+     185,
+     200,
+     "Black Mageweave Leggings"
+    ],
+    [
+     200,
+     205,
+     "Black Mageweave Shoulders"
+    ],
+    [
+     205,
+     215,
+     "Bolt of Runecloth"
+    ],
+    [
+     215,
+     225,
+     "Red Mageweave Bag"
+    ],
+    [
+     225,
+     240,
+     "Runecloth Belt"
+    ],
+    [
+     240,
+     250,
+     "Runecloth Gloves"
+    ],
+    [
+     250,
+     270,
+     "Runecloth Headband or Cuffs"
+    ],
+    [
+     270,
+     300,
+     "Runecloth Shoulders or Wizardweave Turban"
+    ]
+   ],
+   "trainers": [
+    [
+     "Apprentice",
+     "Snang (Orgrimmar), Victor Ward (Undercity), Vhan (Thunder Bluff)",
+     "Horde"
+    ],
+    [
+     "Apprentice",
+     "Lawrence Schneider (Stormwind), Uthrar Threx (Ironforge), Trianna (Darnassus)",
+     "Alliance"
+    ],
+    [
+     "Journeyman",
+     "Magar (Orgrimmar), Rhiannon Davis (Undercity), Tepa (Thunder Bluff)",
+     "Horde"
+    ],
+    [
+     "Journeyman",
+     "Sellandus (Stormwind), Jormund Stonebrow (Ironforge), Me'lynn (Darnassus)",
+     "Alliance"
+    ],
+    [
+     "Journeyman",
+     "Othesia Evengale, Taleen Shimmerthread (Zephras Isle)",
+     "Both"
+    ],
+    [
+     "Expert",
+     "Josef Gregorian (Undercity)",
+     "Horde"
+    ],
+    [
+     "Expert",
+     "Georgio Bolero (Stormwind)",
+     "Alliance"
+    ],
+    [
+     "Artisan",
+     "Daryl Stack (Tarren Mill, Hillsbrad)",
+     "Horde"
+    ],
+    [
+     "Artisan",
+     "Timothy Worthington (Theramore Isle, Dustwallow Marsh)",
+     "Alliance"
+    ]
+   ],
+   "notes": [
+    "Mooncloth opens at 230; the pattern comes from Qia in Winterspring and you need a Moonwell.",
+    "Loom recipes (285\u2013300) need Cenarion Circle reputation and a Loom, which only a 300 Tailor can make."
+   ]
+  },
+  "first-aid": {
+   "url": "https://www.wow-professions.com/forever/first-aid-leveling-guide",
+   "route": [
+    [
+     1,
+     40,
+     "Linen Bandage"
+    ],
+    [
+     40,
+     80,
+     "Heavy Linen Bandage"
+    ],
+    [
+     80,
+     115,
+     "Wool Bandage"
+    ],
+    [
+     115,
+     150,
+     "Heavy Wool Bandage"
+    ],
+    [
+     150,
+     180,
+     "Silk Bandage"
+    ],
+    [
+     180,
+     210,
+     "Heavy Silk Bandage"
+    ],
+    [
+     210,
+     240,
+     "Mageweave Bandage"
+    ],
+    [
+     240,
+     260,
+     "Heavy Mageweave Bandage"
+    ],
+    [
+     260,
+     290,
+     "Runecloth Bandage"
+    ],
+    [
+     290,
+     300,
+     "Heavy Runecloth Bandage"
+    ]
+   ],
+   "trainers": [
+    [
+     "Apprentice",
+     "Arnok (Orgrimmar), Mary Edras (Undercity), Pand Stonebinder (Thunder Bluff), Rawrk (Razor Hill), Vira Younghoof (Bloodhoof Village), Nurse Neela (Brill)",
+     "Horde"
+    ],
+    [
+     "Apprentice",
+     "Shaina Fuller (Stormwind), Nissa Firestone (Ironforge), Dannelor (Darnassus), Michelle Belle (Goldshire), Thamner Pol (Kharanos), Byancie (Dolanaar)",
+     "Alliance"
+    ],
+    [
+     "Apprentice",
+     "Melasa Fairmend (Valanaar), Naleeia Tattermend (Shen'dar Village) \u2013 Zephras Isle",
+     "Both"
+    ],
+    [
+     "Expert (150)",
+     "Balai Lok'Wein (Dustwallow Marsh)",
+     "Horde"
+    ],
+    [
+     "Expert (150)",
+     "Deneb Walker (Arathi Highlands)",
+     "Alliance"
+    ],
+    [
+     "Artisan (225)",
+     "Doctor Gregory Victor (Hammerfall, Arathi Highlands)",
+     "Horde"
+    ],
+    [
+     "Artisan (225)",
+     "Doctor Gustaf VanHowzen (Theramore, Dustwallow Marsh)",
+     "Alliance"
+    ]
+   ],
+   "notes": [
+    "First Aid doesn't use a profession slot, and in Forever it also makes the healing potions that used to be Alchemy.",
+    "Simple Poultice (90\u2013125), Healing Potion (125\u2013150) and Major Healing Potion (275\u2013300) are alternatives to bandages.",
+    "The Expert book needs First Aid 125 and no character level; going past 225 needs level 35 and the Triage quest (level 45).",
+    "The Major Healing Potion manual is sold by Pexmit on Mount Hyjal."
+   ]
+  },
+  "cooking": {
+   "url": "https://www.wow-professions.com/forever/cooking-leveling-guide",
+   "route": [
+    [
+     1,
+     50,
+     "Brilliant Smallfish or Slitherskin Mackerel"
+    ],
+    [
+     50,
+     100,
+     "Longjaw Mud Snapper or Rainbow Fin Albacore"
+    ],
+    [
+     100,
+     150,
+     "Bristle Whisker Catfish"
+    ],
+    [
+     150,
+     175,
+     "Goblin Deviled Clams"
+    ],
+    [
+     175,
+     225,
+     "Roast Raptor or Mithril Headed Trout"
+    ],
+    [
+     225,
+     285,
+     "Spotted Yellowtail or Filet of Redgill"
+    ],
+    [
+     285,
+     300,
+     "Nightfin Soup or Filet of Redgill"
+    ]
+   ],
+   "trainers": [
+    [
+     "Any rank",
+     "Zamja (Orgrimmar), Eunice Burch (Undercity), Aska Mistrunner (Thunder Bluff), Cook Torka (Razor Hill), Pyall Silentstride (Bloodhoof Village), William Pickman (Brill)",
+     "Horde"
+    ],
+    [
+     "Any rank",
+     "Stephen Ryback (Stormwind), Daryl Riknussun (Ironforge), Alegorn (Darnassus), Tomas (Goldshire), Gremlock Pilsnor (Kharanos), Zarrin (Dolanaar)",
+     "Alliance"
+    ],
+    [
+     "Any rank",
+     "Zerril Softbreeze (Shen'dar Village), Nyalah Brightfire (Valanaar) \u2013 Zephras Isle",
+     "Both"
+    ],
+    [
+     "Expert book",
+     "Wulan (Desolace)",
+     "Horde"
+    ],
+    [
+     "Expert book",
+     "Shandrina (Ashenvale)",
+     "Alliance"
+    ],
+    [
+     "Artisan quest",
+     "Dirge Quikcleave (Gadgetzan) \u2013 Clamlette Surprise",
+     "Both"
+    ]
+   ],
+   "notes": [
+    "In Forever the campfire is an item: learn Basic Campfire Kit and craft it from Simple Wood plus Flint and Tinder.",
+    "Learn Journeyman at 50 or skill-ups stop at 75.",
+    "Artisan comes from the Clamlette Surprise quest (level 35, Cooking 225).",
+    "Gikkix at Steamwheedle Port sells the Spotted Yellowtail and Nightfin Soup recipes."
+   ]
+  },
+  "mining": {
+   "url": "https://www.wow-professions.com/forever/mining-leveling-guide",
+   "routeKind": "zones",
+   "route": [
+    [
+     1,
+     65,
+     "Copper Ore \u2013 Durotar or Elwynn Forest (also Mulgore, Tirisfal, Zephras Isle, Dun Morogh, Teldrassil)"
+    ],
+    [
+     65,
+     125,
+     "Tin, Copper, Silver \u2013 Wetlands, Silverpine, Westfall, Hillsbrad, The Barrens, Ashenvale, Stonetalon"
+    ],
+    [
+     125,
+     175,
+     "Iron, Tin, Gold \u2013 Riverglades, Arathi Highlands, Thousand Needles, Desolace"
+    ],
+    [
+     175,
+     245,
+     "Mithril, Truesilver \u2013 The Hinterlands, Tanaris"
+    ],
+    [
+     245,
+     275,
+     "Mithril, Truesilver, Thorium \u2013 Un'Goro Crater, Blasted Lands, Felwood"
+    ],
+    [
+     275,
+     300,
+     "Thorium, Rich Thorium \u2013 Un'Goro, Eastern Plaguelands, Winterspring, Burning Steppes"
+    ]
+   ],
+   "trainers": [
+    [
+     "Up to 75",
+     "Norzsh (Valley of Trials), Vartha Rockmane (Camp Narache), Walter Mason (Deathknell)",
+     "Horde"
+    ],
+    [
+     "Up to 75",
+     "Kelsey Fargo (Elwynn), Sally Swiftwrench (Dun Morogh), Fanorran Stilloak (Shadowglen)",
+     "Alliance"
+    ],
+    [
+     "All ranks",
+     "Makaru (Orgrimmar), Brom Killian (Undercity), Brek Stonehoof (Thunder Bluff), Krunn (Razor Hill)",
+     "Horde"
+    ],
+    [
+     "All ranks",
+     "Gelman Stonehand (Stormwind), Geofram Bouldertoe (Ironforge), Yarr Hammerstone and Dank Drizzlecut (Dun Morogh), Kurdram Stonehammer (Auberdine)",
+     "Alliance"
+    ],
+    [
+     "All ranks",
+     "Halavuul Cragwind (Valanaar), Messana Crestwind (Shen'dar Village) \u2013 Zephras Isle",
+     "Both"
+    ]
+   ],
+   "notes": [
+    "Darnassus has no Mining trainer; the nearest is in Auberdine.",
+    "Mobs and ore veins respawn faster in Forever.",
+    "Find Minerals tracking switches off when you die.",
+    "The guide gives two different skill levels for Expert/Artisan (125/200 in the text, 150/225 in the intro)."
+   ]
+  },
+  "herbalism": {
+   "url": "https://www.wow-professions.com/forever/herbalism-leveling-guide",
+   "routeKind": "zones",
+   "route": [
+    [
+     1,
+     70,
+     "Peacebloom, Silverleaf, Earthroot \u2013 starting zones and Zephras Isle"
+    ],
+    [
+     70,
+     115,
+     "Mageroyal, Briarthorn, Stranglekelp \u2013 Silverpine, Loch Modan, Darkshore"
+    ],
+    [
+     115,
+     170,
+     "Bruiseweed, Wild Steelbloom, Kingsblood, Liferoot \u2013 Hillsbrad, Stonetalon"
+    ],
+    [
+     170,
+     205,
+     "Kingsblood, Liferoot, Fadeleaf, Goldthorn, Khadgar's Whisker \u2013 Stranglethorn, Arathi"
+    ],
+    [
+     205,
+     230,
+     "Purple Lotus, Firebloom \u2013 Tanaris, Searing Gorge"
+    ],
+    [
+     230,
+     270,
+     "Sungrass, Purple Lotus, Ghost Mushroom, Golden Sansam \u2013 The Hinterlands"
+    ],
+    [
+     270,
+     300,
+     "Sungrass, Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom \u2013 Felwood"
+    ]
+   ],
+   "trainers": [
+    [
+     "Up to 75",
+     "Zor'la (Valley of Trials), Florence Nightshade (Deathknell), Garan Sunstrider (Camp Narache)",
+     "Horde"
+    ],
+    [
+     "Up to 75",
+     "Nancy Songflower (Elwynn), Emrys Flintbeard (Dun Morogh), Eleyna Duskbreeze (Shadowglen)",
+     "Alliance"
+    ],
+    [
+     "All ranks",
+     "Jandi (Orgrimmar), Martha Alliestar (Undercity), Komin Winterhoof (Thunder Bluff), Mishiki (Sen'jin), Faruza (Brill), Angrun (Grom'gol)",
+     "Horde"
+    ],
+    [
+     "All ranks",
+     "Tannysa (Stormwind), Reyna Stonebranch (Ironforge), Firodren Mooncaller (Darnassus), Herbalist Pomeroy (Elwynn), Malorne Bladeleaf (Dolanaar), Kali Healtouch (Thelsamar), Flora Silverwind (Booty Bay)",
+     "Alliance"
+    ],
+    [
+     "All ranks",
+     "Syriel Nightrain (Valanaar), Halassa Fernbreeze (Shen'dar Village) \u2013 Zephras Isle",
+     "Both"
+    ]
+   ],
+   "notes": [
+    "On Zephras Isle the Wild Harvest quest reward teaches Herbalism.",
+    "You can't track herbs and minerals at the same time, and tracking switches off when you die.",
+    "Goldthorn Tea gives +15 Herbalism (needs Cooking 175).",
+    "Grimm's Packing Gloves (+4) drop from Ezra Grimm in Stratholme."
+   ]
+  },
+  "skinning": {
+   "url": "https://www.wow-professions.com/forever/skinning-leveling-guide",
+   "routeKind": "zones",
+   "route": [
+    [
+     1,
+     75,
+     "Starting zones \u2013 boars and wolves"
+    ],
+    [
+     75,
+     150,
+     "The Barrens (west of Northwatch Hold), Loch Modan, Wetlands"
+    ],
+    [
+     150,
+     225,
+     "Hillsbrad Foothills caves (bears, lions, yetis), Duskwood, Thousand Needles"
+    ],
+    [
+     225,
+     250,
+     "Feralas \u2013 Feral Scar Vale and the hippogryphs south of it"
+    ],
+    [
+     250,
+     300,
+     "Un'Goro Crater \u2013 ravasaurs (east), then diemetradons and pterrordaxes (northwest)"
+    ]
+   ],
+   "trainers": [
+    [
+     "All ranks",
+     "Thuwd (Orgrimmar), Killian Hagey (Undercity), Mooranta (Thunder Bluff), Rand Rhobart (Tirisfal), Yonn Deepcut (Bloodhoof), Dranh (Camp Taurajo), Malux (Shadowprey Village), Kulleg Stonehorn (Camp Mojache)",
+     "Horde"
+    ],
+    [
+     "All ranks",
+     "Maris Granger (Stormwind), Balthus Stoneflayer (Ironforge), Eladriel (Darnassus), Helene Peltskinner (Goldshire), Radnaal Maneweaver (Teldrassil), Wilma Ranthal (Redridge), Jayla (Ashenvale)",
+     "Alliance"
+    ],
+    [
+     "All ranks",
+     "Ishlee Breezewhisper (Valanaar), Mendalass Tattermend (Shen'dar Village) \u2013 Zephras Isle",
+     "Both"
+    ]
+   ],
+   "notes": [
+    "You need a Skinning Knife in your bags.",
+    "From level 20 a mob needs Skinning of 5\u00d7 its level.",
+    "On Zephras Isle, Pelt Collecting for Beginners (reward from Harvesting Windstones) teaches Skinning."
+   ]
+  },
+  "fishing": {
+   "url": "https://www.wow-professions.com/forever/fishing-leveling-guide",
+   "routeKind": "zones",
+   "route": [
+    [
+     1,
+     75,
+     "Starting-zone lakes and rivers, with Shiny Baubles"
+    ],
+    [
+     75,
+     150,
+     "Capital cities or low-level zones (Barrens, Darkshore, Loch Modan, Silverpine, Westfall)"
+    ],
+    [
+     150,
+     225,
+     "Dustwallow Marsh with Bright Baubles"
+    ],
+    [
+     225,
+     300,
+     "Felwood, Feralas, Hinterlands, Tanaris, Un'Goro, Western Plaguelands \u2013 Bright Baubles needed"
+    ]
+   ],
+   "trainers": [
+    [
+     "Apprentice",
+     "Lumak (Orgrimmar), Armand Cromwell (Undercity), Kah Mistrunner (Thunder Bluff), Lau'Tiki (Sen'jin), Uthan Stillwater (Mulgore), Clyde Kellen (Tirisfal)",
+     "Horde"
+    ],
+    [
+     "Apprentice",
+     "Arnold Leland (Stormwind), Grimnur Stonebrand (Ironforge), Astaia (Darnassus), Lee Brown (Elwynn), Paxton Ganter (Dun Morogh), Androl Oakhand (Rut'theran)",
+     "Alliance"
+    ],
+    [
+     "Apprentice",
+     "Baelann Swiftcurrent / Fenn Fairweather (Zephras Isle)",
+     "Both"
+    ],
+    [
+     "Expert book",
+     "Old Man Heming (Booty Bay) \u2013 The Bass and You",
+     "Both"
+    ],
+    [
+     "Artisan quest",
+     "Nat Pagle (Dustwallow Marsh) \u2013 Nat Pagle, Angler Extreme",
+     "Both"
+    ]
+   ],
+   "notes": [
+    "Journeyman: Fishing 50 and level 10; Expert: 125 and level 20; Artisan: 225 and level 35.",
+    "The Artisan quest needs one quest fish from each of Stranglethorn, Swamp of Sorrows, Desolace and Feralas."
+   ]
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "_doc": "Classes and talent trees. Forever keeps the 9 original classes with 3 trees each (27 specs). Tree names are the original ones; Blizzard rebalanced the trees but the names seen in Forever hotfix notes (e.g. Arcane, Retribution, Enhancement) match.",
+  "source": { "name": "Warcraft Wiki – WoW Forever", "url": "https://warcraft.wiki.gg/wiki/WoW_Forever", "tier": "community-data", "checked": "2026-12-21" },
+  "classes": [
+    { "id": "warrior", "name": "Warrior", "color": "#C69B6D", "roles": ["Tank", "Melee DPS"], "specs": [ { "id": "arms", "name": "Arms", "role": "Melee DPS" }, { "id": "fury", "name": "Fury", "role": "Melee DPS" }, { "id": "protection", "name": "Protection", "role": "Tank" } ] },
+    { "id": "paladin", "name": "Paladin", "color": "#F48CBA", "roles": ["Tank", "Healer", "Melee DPS"], "specs": [ { "id": "holy", "name": "Holy", "role": "Healer" }, { "id": "protection", "name": "Protection", "role": "Tank" }, { "id": "retribution", "name": "Retribution", "role": "Melee DPS" } ] },
+    { "id": "hunter", "name": "Hunter", "color": "#AAD372", "roles": ["Ranged DPS"], "specs": [ { "id": "beast-mastery", "name": "Beast Mastery", "role": "Ranged DPS" }, { "id": "marksmanship", "name": "Marksmanship", "role": "Ranged DPS" }, { "id": "survival", "name": "Survival", "role": "Ranged DPS" } ] },
+    { "id": "rogue", "name": "Rogue", "color": "#FFF468", "roles": ["Melee DPS"], "specs": [ { "id": "assassination", "name": "Assassination", "role": "Melee DPS" }, { "id": "combat", "name": "Combat", "role": "Melee DPS" }, { "id": "subtlety", "name": "Subtlety", "role": "Melee DPS" } ] },
+    { "id": "priest", "name": "Priest", "color": "#FFFFFF", "roles": ["Healer", "Ranged DPS"], "specs": [ { "id": "discipline", "name": "Discipline", "role": "Healer" }, { "id": "holy", "name": "Holy", "role": "Healer" }, { "id": "shadow", "name": "Shadow", "role": "Ranged DPS" } ] },
+    { "id": "shaman", "name": "Shaman", "color": "#0070DD", "roles": ["Healer", "Ranged DPS", "Melee DPS"], "specs": [ { "id": "elemental", "name": "Elemental", "role": "Ranged DPS" }, { "id": "enhancement", "name": "Enhancement", "role": "Melee DPS" }, { "id": "restoration", "name": "Restoration", "role": "Healer" } ] },
+    { "id": "mage", "name": "Mage", "color": "#3FC7EB", "roles": ["Ranged DPS"], "specs": [ { "id": "arcane", "name": "Arcane", "role": "Ranged DPS" }, { "id": "fire", "name": "Fire", "role": "Ranged DPS" }, { "id": "frost", "name": "Frost", "role": "Ranged DPS" } ] },
+    { "id": "warlock", "name": "Warlock", "color": "#8788EE", "roles": ["Ranged DPS"], "specs": [ { "id": "affliction", "name": "Affliction", "role": "Ranged DPS" }, { "id": "demonology", "name": "Demonology", "role": "Ranged DPS" }, { "id": "destruction", "name": "Destruction", "role": "Ranged DPS" } ] },
+    { "id": "druid", "name": "Druid", "color": "#FF7C0A", "roles": ["Tank", "Healer", "Melee DPS", "Ranged DPS"], "specs": [ { "id": "balance", "name": "Balance", "role": "Ranged DPS" }, { "id": "feral", "name": "Feral", "role": "Tank / Melee DPS" }, { "id": "restoration", "name": "Restoration", "role": "Healer" } ] }
+  ],
+  "communityGuides": [
+    { "name": "Wowhead – WoW Forever", "url": "https://www.wowhead.com/forever/", "tier": "community-guide" },
+    { "name": "Icy Veins – WoW Forever", "url": "https://www.icy-veins.com/wow-forever/", "tier": "community-guide" },
+    { "name": "Warcraft Tavern – WoW Forever", "url": "https://www.warcrafttavern.com/forever/", "tier": "community-guide" }
+  ]
+}

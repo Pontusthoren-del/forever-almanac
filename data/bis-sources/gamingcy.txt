@@ -1,0 +1,409 @@
+# source: Gamingcy – WoW Forever pre-raid BiS (items checked in the Forever item database; includes reputation and world-boss items)
+# tier: community-guide
+## hunter/beast-mastery | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Black Dragonscale Helm | Crafted (Leatherworking 300)
+Neck | Mark of Fordring | Quest: In Dreams
+Shoulder | Theramore Epaulets | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Back | Howler's Furs | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Dawn Armor | Crafted (Leatherworking 300)
+Wrist | Marksman Bands | Dire Maul (Warpwood Quarter)
+Hands | Trueaim Gauntlets | Lower Blackrock Spire
+Waist | Marksman's Girdle | Lower Blackrock Spire
+Legs | Sentinel's Chain Leggings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Windreaver Greaves | Scholomance
+Finger | Don Julio's Band | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+Finger | Cutthroat's Signet | Vendor, Booty Bay (Tarnished Undermine Reals)
+Trinket | Rune of the Guard Captain | Quest: Job Opening: Guard Captain of Revantusk Village (Horde)
+Trinket | Cleansed Vilebranch Medallion | Quest: Saving Sharpbeak (Alliance)
+MainHand | Shadowblade | World drop – dual-wield option
+TwoHand | Legionite Glaive | Crafted (Blacksmithing 300)
+Ranged | Core Marksman Rifle | Crafted (Engineering 300)
+## hunter/marksmanship | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Black Dragonscale Helm | Crafted (Leatherworking 300)
+Neck | Mark of Fordring | Quest: In Dreams
+Shoulder | Theramore Epaulets | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Back | Howler's Furs | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Dawn Armor | Crafted (Leatherworking 300)
+Wrist | Marksman Bands | Dire Maul (Warpwood Quarter)
+Hands | Trueaim Gauntlets | Lower Blackrock Spire
+Waist | Marksman's Girdle | Lower Blackrock Spire
+Legs | Sentinel's Chain Leggings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Windreaver Greaves | Scholomance
+Finger | Don Julio's Band | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+Finger | Cutthroat's Signet | Vendor, Booty Bay (Tarnished Undermine Reals)
+Trinket | Rune of the Guard Captain | Quest: Job Opening: Guard Captain of Revantusk Village (Horde)
+Trinket | Cleansed Vilebranch Medallion | Quest: Saving Sharpbeak (Alliance)
+MainHand | Shadowblade | World drop – dual-wield option
+TwoHand | Legionite Glaive | Crafted (Blacksmithing 300)
+Ranged | Core Marksman Rifle | Crafted (Engineering 300)
+## rogue/combat | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Outlaw's Collar | Crafted (Leatherworking 300)
+Neck | Mark of Fordring | Quest: In Dreams
+Shoulder | Theramore Pauldrons | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Back | Howler's Furs | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Dawn Armor | Crafted (Leatherworking 300)
+Wrist | Forest Stalker's Bracers | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Theramore Gloves | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Waist | Assassin's Waistguard | Vendor, Booty Bay (Tarnished Undermine Reals)
+Legs | Sentinel's Leather Pants | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Shadowcraft Boots | Rattlegore, Scholomance
+Finger | Don Julio's Band | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+Finger | Warden's Signet of Ferocity | Reputation: The Watchers, Exalted
+Trinket | Chained Essence of Eranikus | Quest: The Essence of Eranikus
+Trinket | Rune of the Guard Captain | Quest: Job Opening: Guard Captain of Revantusk Village (Horde)
+MainHand | Dal'Rend's Sacred Charge | Upper Blackrock Spire
+OffHand | Dal'Rend's Tribal Guardian | Upper Blackrock Spire
+Ranged | Satyr's Bow | Dire Maul (Warpwood Quarter)
+## paladin/holy | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Living Crown | Crafted (Leatherworking 300)
+Neck | Jeweled Amulet of Cainwyn | World drop
+Shoulder | Shimmering Dawnbringer Shoulders | Vendor (needs Blacksmithing 290 to wear)
+Back | Hide of the Wild | Crafted (Leatherworking 300)
+Chest | Breastplate of Salvation | Crafted (Blacksmithing 300)
+Wrist | Loomguard Armbraces | Kirtonos the Herald, Scholomance
+Hands | Theramore Handwraps | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Waist | Knowledge of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Legs | Martyr's Legplates | Crafted (Blacksmithing 300)
+Feet | Swarmtender's Footpads | Crafted (Tailoring 295)
+Finger | Fordring's Seal | Quest: In Dreams
+Finger | Mindtear Band | World boss: Taerar
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+Trinket | Second Wind | Golem Lord Argelmach, Blackrock Depths
+MainHand | The Hammer of Grace | Chest of The Seven, Blackrock Depths
+OffHand | Lei of the Lifegiver | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+TwoHand | Hammer of the Grand Crusader | Balnazzar, Stratholme – two-hand option
+## paladin/retribution | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Lionheart Helm | Crafted (Blacksmithing 300)
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Theramore Epaulets | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Back | Howler's Furs | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Timbermaw Tunic | Crafted (Leatherworking 300)
+Wrist | Battleborn Armbraces | Warchief Rend Blackhand, Upper Blackrock Spire
+Hands | Trueaim Gauntlets | Lower Blackrock Spire
+Waist | Radiant Girdle of the Dawn | Vendor (needs Blacksmithing 290 to wear)
+Legs | Sentinel's Chain Leggings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Bloodmail Boots | Scholomance
+Finger | Mindtear Band | World boss: Taerar
+Finger | Don Julio's Band | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+Trinket | Chained Essence of Eranikus | Quest: The Essence of Eranikus
+Trinket | Cleansed Vilebranch Medallion | Quest: Saving Sharpbeak (Alliance)
+TwoHand | The Unstoppable Force | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+## paladin/protection | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Enriched Thorium Helm | Crafted (Blacksmithing 300)
+Neck | Orb of the Darkmoon | Darkmoon Faire, 1200 tickets
+Shoulder | Stockade Pauldrons | World drop
+Back | Frostwolf Advisor's Cloak | Reputation: Stormpike Guard / Frostwolf Clan, Honored
+Chest | Enriched Thorium Breastplate | Crafted (Blacksmithing 300)
+Wrist | Warder's Wristguards | Crafted (Blacksmithing)
+Hands | Warder's Gloves | Crafted (Blacksmithing 250)
+Waist | Warder's Waistguard | Crafted (Blacksmithing 250)
+Legs | Sentinel's Lamellar Legguards | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Depleted Thorium Sabatons | Crafted (Blacksmithing 300)
+Finger | Mindtear Band | World boss: Taerar
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | The Lion Horn of Stormwind | World drop
+Trinket | Weakness Analyzer | Vendor, Booty Bay (Tarnished Undermine Reals)
+MainHand | Sageclaw | Reputation: League of Arathor / The Defilers, Exalted
+OffHand | Evergreen Shield | Crafted (Blacksmithing 300)
+## warrior/fury | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Lionheart Helm | Crafted (Blacksmithing 300)
+Neck | Mark of Fordring | Quest: In Dreams
+Shoulder | Theramore Epaulets | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Back | Howler's Furs | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Dawn Armor | Crafted (Leatherworking 300)
+Wrist | Battleborn Armbraces | Warchief Rend Blackhand, Upper Blackrock Spire
+Hands | Trueaim Gauntlets | Lower Blackrock Spire
+Waist | Radiant Girdle of the Dawn | Vendor (needs Blacksmithing 290 to wear)
+Legs | Sentinel's Chain Leggings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Windreaver Greaves | Scholomance
+Finger | Don Julio's Band | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+Finger | Warden's Signet of Ferocity | Reputation: The Watchers, Exalted
+Trinket | Chained Essence of Eranikus | Quest: The Essence of Eranikus
+Trinket | Blackhand's Breadth | Quest: For The Horde! / General Drakkisath's Demise
+MainHand | Dal'Rend's Sacred Charge | Upper Blackrock Spire
+OffHand | Dal'Rend's Tribal Guardian | Upper Blackrock Spire
+Ranged | Precisely Calibrated Boomstick | World drop
+## warrior/arms | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Lionheart Helm | Crafted (Blacksmithing 300)
+Neck | Mark of Fordring | Quest: In Dreams
+Shoulder | Theramore Epaulets | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Back | Howler's Furs | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Dawn Armor | Crafted (Leatherworking 300)
+Wrist | Battleborn Armbraces | Warchief Rend Blackhand, Upper Blackrock Spire
+Hands | Trueaim Gauntlets | Lower Blackrock Spire
+Waist | Radiant Girdle of the Dawn | Vendor (needs Blacksmithing 290 to wear)
+Legs | Sentinel's Chain Leggings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Windreaver Greaves | Scholomance
+Finger | Don Julio's Band | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+Finger | Warden's Signet of Ferocity | Reputation: The Watchers, Exalted
+Trinket | Chained Essence of Eranikus | Quest: The Essence of Eranikus
+Trinket | Blackhand's Breadth | Quest: For The Horde! / General Drakkisath's Demise
+MainHand | Dal'Rend's Sacred Charge | Upper Blackrock Spire
+OffHand | Dal'Rend's Tribal Guardian | Upper Blackrock Spire
+Ranged | Precisely Calibrated Boomstick | World drop
+## warrior/protection | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Enchanted Thorium Helm | Crafted (Blacksmithing 300)
+Neck | Amulet of the Darkmoon | Darkmoon Faire, 1200 tickets
+Shoulder | Theramore Spaulders | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Back | Stalwart Cloak | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Breastplate of the Chromatic Flight | Quest chain: Catalogue of the Wayward
+Wrist | Vigorsteel Vambraces | Darkmaster Gandling, Scholomance
+Hands | Heavy Thorium Gauntlets | Crafted (Blacksmithing 300)
+Waist | Valiant's Waistguard | Vendor, Booty Bay (Tarnished Undermine Reals)
+Legs | Sentinel's Plate Legguards | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Depleted Thorium Sabatons | Crafted (Blacksmithing 300)
+Finger | Warden's Signet of Vigilance | Reputation: The Watchers, Exalted
+Finger | Magni's Will / Thrall's Resolve | Quest: The Princess's Surprise (A) / The Princess Saved? (H)
+Trinket | The Lion Horn of Stormwind | World drop
+Trinket | Defender's Grip Stabilizer | Vendor, Booty Bay (Tarnished Undermine Reals)
+MainHand | Dal'Rend's Sacred Charge | Upper Blackrock Spire
+OffHand | Evergreen Shield | Crafted (Blacksmithing 300)
+Ranged | Outrider's Bow | Reputation: Silverwing Sentinels / Warsong Outriders, Revered
+## priest/holy | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Mooncloth Circlet | Crafted (Tailoring 280)
+Neck | Jeweled Amulet of Cainwyn | World drop
+Shoulder | Mooncloth Shoulders | Crafted (Tailoring 275)
+Back | Hide of the Wild | Crafted (Leatherworking 300)
+Chest | Truefaith Vestments | Crafted (Tailoring 295)
+Wrist | Dryad's Wrist Bindings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Hands of the Exalted Herald | Princess Moira Bronzebeard, Blackrock Depths
+Waist | Wisdom of the Timbermaw | Crafted (Tailoring 255)
+Legs | Padre's Trousers | Dire Maul (Capital Gardens)
+Feet | Swarmtender's Footpads | Crafted (Tailoring 295)
+Finger | Warden's Signet of Resolve | Reputation: The Watchers, Exalted
+Finger | Fordring's Seal | Quest: In Dreams
+Trinket | Second Wind | Golem Lord Argelmach, Blackrock Depths
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+MainHand | Gift of the Elven Magi | Balnazzar, Stratholme
+OffHand | Penelope's Rose | Quest: Kirtonos the Herald
+TwoHand | Glowing Brightwood Staff | World drop – two-hand option
+Ranged | Torch of Light | Crafted (Enchanting 300)
+## priest/discipline | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Mooncloth Circlet | Crafted (Tailoring 280)
+Neck | Jeweled Amulet of Cainwyn | World drop
+Shoulder | Mooncloth Shoulders | Crafted (Tailoring 275)
+Back | Hide of the Wild | Crafted (Leatherworking 300)
+Chest | Truefaith Vestments | Crafted (Tailoring 295)
+Wrist | Dryad's Wrist Bindings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Hands of the Exalted Herald | Princess Moira Bronzebeard, Blackrock Depths
+Waist | Wisdom of the Timbermaw | Crafted (Tailoring 255)
+Legs | Padre's Trousers | Dire Maul (Capital Gardens)
+Feet | Swarmtender's Footpads | Crafted (Tailoring 295)
+Finger | Warden's Signet of Resolve | Reputation: The Watchers, Exalted
+Finger | Fordring's Seal | Quest: In Dreams
+Trinket | Second Wind | Golem Lord Argelmach, Blackrock Depths
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+MainHand | Gift of the Elven Magi | Balnazzar, Stratholme
+OffHand | Penelope's Rose | Quest: Kirtonos the Herald
+TwoHand | Glowing Brightwood Staff | World drop – two-hand option
+Ranged | Torch of Light | Crafted (Enchanting 300)
+## priest/shadow | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Spellweaver's Turban | General Drakkisath, Upper Blackrock Spire
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Rugged Mantle of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Back | Arcanoweave Cloak | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Robes of Dark Summons | Impaan the Imprisoner, Blackmaw Hold
+Wrist | Dryad's Wrist Bindings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Gloves of Spell Mastery | Crafted (Tailoring 295)
+Waist | Knowledge of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Legs | Sentinel's Silk Leggings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Omnicast Boots | Golem Lord Argelmach, Blackrock Depths
+Finger | Mindtear Band | World boss: Taerar
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak (Alliance)
+Trinket | Eye of the Beast | Quest: For The Horde! / General Drakkisath's Demise
+MainHand | Sageclaw | Reputation: League of Arathor / The Defilers, Exalted
+OffHand | Tome of Shadow Force | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+TwoHand | Ironbark Staff | Reputation: League of Arathor / The Defilers, Exalted – two-hand option
+Ranged | Skul's Ghastly Touch | Skul, Stratholme
+## shaman/enhancement | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Black Dragonscale Helm | Crafted (Leatherworking 300)
+Neck | Mark of Fordring | Quest: In Dreams
+Shoulder | Theramore Epaulets | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Back | Howler's Furs | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Timbermaw Tunic | Crafted (Leatherworking 300)
+Wrist | Tranquil Wristguards | Crafted (Leatherworking 300)
+Hands | Trueaim Gauntlets | Lower Blackrock Spire
+Waist | Highlander's Mail Girdle | Reputation: League of Arathor / The Defilers, Honored
+Legs | Outrider's Mail Leggings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Bloodmail Boots | Scholomance
+Finger | Don Julio's Band | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+Finger | Mindtear Band | World boss: Taerar
+Trinket | Chained Essence of Eranikus | Quest: The Essence of Eranikus
+Trinket | Rune of the Guard Captain | Quest: Job Opening: Guard Captain of Revantusk Village (Horde)
+TwoHand | The Unstoppable Force | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+## shaman/restoration | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Living Crown | Crafted (Leatherworking 300)
+Neck | Jeweled Amulet of Cainwyn | World drop
+Shoulder | Mooncloth Shoulders | Crafted (Tailoring 275)
+Back | Hide of the Wild | Crafted (Leatherworking 300)
+Chest | Mooncloth Vest | Crafted (Tailoring 270)
+Wrist | Loomguard Armbraces | Kirtonos the Herald, Scholomance
+Hands | Theramore Handwraps | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Waist | Knowledge of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Legs | Legplates of the Chromatic Defier | Quest chain: Catalogue of the Wayward
+Feet | Swarmtender's Footpads | Crafted (Tailoring 295)
+Finger | Ring of Entropy | World boss: Lord Kazzak
+Finger | Mindtear Band | World boss: Taerar
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+Trinket | Second Wind | Golem Lord Argelmach, Blackrock Depths
+MainHand | Gift of the Elven Magi | Balnazzar, Stratholme
+OffHand | Penelope's Rose | Quest: Kirtonos the Herald
+## shaman/elemental | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Spellweaver's Turban | General Drakkisath, Upper Blackrock Spire
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Rugged Mantle of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Back | Arcanoweave Cloak | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Robes of Dark Summons | Impaan the Imprisoner, Blackmaw Hold
+Wrist | Dryad's Wrist Bindings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Trueaim Gauntlets | Lower Blackrock Spire
+Waist | Knowledge of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Legs | Sentinel's Lizardhide Pants | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Greaves of Withering Despair | High Interrogator Gerstahn, Blackrock Depths
+Finger | Mindtear Band | World boss: Taerar
+Finger | Channeler's Ring | Vendor, Booty Bay (Tarnished Undermine Reals)
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak (Alliance)
+Trinket | Eye of the Beast | Quest: For The Horde! / General Drakkisath's Demise
+MainHand | Hand of Edward the Odd | World drop
+OffHand | Therazane's Touch | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+TwoHand | Ironbark Staff | Reputation: League of Arathor / The Defilers, Exalted – two-hand option
+## mage/arcane | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Spellweaver's Turban | General Drakkisath, Upper Blackrock Spire
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Rugged Mantle of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Back | Arcanoweave Cloak | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Robe of the Archmage | Crafted (Tailoring 295; pattern from Firebrand Pyromancer, Blackrock Spire)
+Wrist | Dryad's Wrist Bindings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Gloves of Spell Mastery | Crafted (Tailoring 295)
+Waist | Knowledge of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Legs | Sentinel's Silk Leggings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Kayser's Boots of Precision | War Master Voone, Lower Blackrock Spire
+Finger | Mindtear Band | World boss: Taerar
+Finger | Channeler's Ring | Vendor, Booty Bay (Tarnished Undermine Reals)
+Trinket | Eye of the Beast | Quest: For The Horde! / General Drakkisath's Demise
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak (Alliance)
+MainHand | Sageclaw | Reputation: League of Arathor / The Defilers, Exalted
+OffHand | Therazane's Touch | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+TwoHand | Ironbark Staff | Reputation: League of Arathor / The Defilers, Exalted – two-hand option
+Ranged | Bonecreeper Stylus | Darkmaster Gandling, Scholomance
+## mage/fire | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Spellweaver's Turban | General Drakkisath, Upper Blackrock Spire
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Rugged Mantle of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Back | Arcanoweave Cloak | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Robe of the Archmage | Crafted (Tailoring 295; pattern from Firebrand Pyromancer, Blackrock Spire)
+Wrist | Dryad's Wrist Bindings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Gloves of Spell Mastery | Crafted (Tailoring 295)
+Waist | Knowledge of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Legs | Sentinel's Silk Leggings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Fire Striders | Balnazzar, Stratholme
+Finger | Mindtear Band | World boss: Taerar
+Finger | Channeler's Ring | Vendor, Booty Bay (Tarnished Undermine Reals)
+Trinket | Eye of the Beast | Quest: For The Horde! / General Drakkisath's Demise
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak (Alliance)
+MainHand | Sageclaw | Reputation: League of Arathor / The Defilers, Exalted
+OffHand | Tome of Fiery Arcana | Not stated by source
+TwoHand | Elemental Mage Staff | Not stated by source – two-hand option
+Ranged | Bonecreeper Stylus | Darkmaster Gandling, Scholomance
+## warlock/affliction | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Spellweaver's Turban | General Drakkisath, Upper Blackrock Spire
+Neck | Orb of the Darkmoon | Darkmoon Faire, 1200 tickets
+Shoulder | Rugged Mantle of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Back | Arcanoweave Cloak | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Robe of the Void | Crafted (Tailoring 295)
+Wrist | Dryad's Wrist Bindings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Felcloth Gloves | Crafted (Tailoring 280)
+Waist | Knowledge of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Legs | Sentinel's Silk Leggings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Omnicast Boots | Golem Lord Argelmach, Blackrock Depths
+Finger | Mindtear Band | World boss: Taerar
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak (Alliance)
+Trinket | Weakness Analyzer | Vendor, Booty Bay (Tarnished Undermine Reals)
+MainHand | Sageclaw | Reputation: League of Arathor / The Defilers, Exalted
+OffHand | Tome of Shadow Force | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+TwoHand | Ironbark Staff | Reputation: League of Arathor / The Defilers, Exalted – two-hand option
+Ranged | Skul's Ghastly Touch | Skul, Stratholme
+## warlock/destruction | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Spellweaver's Turban | General Drakkisath, Upper Blackrock Spire
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Rugged Mantle of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Back | Arcanoweave Cloak | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Robe of the Void | Crafted (Tailoring 295)
+Wrist | Dryad's Wrist Bindings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Gloves of Spell Mastery | Crafted (Tailoring 295)
+Waist | Knowledge of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Legs | Sentinel's Silk Leggings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Omnicast Boots | Golem Lord Argelmach, Blackrock Depths
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak (Alliance)
+Trinket | Weakness Analyzer | Vendor, Booty Bay (Tarnished Undermine Reals)
+MainHand | Sageclaw | Reputation: League of Arathor / The Defilers, Exalted
+OffHand | Therazane's Touch | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+TwoHand | Ironbark Staff | Reputation: League of Arathor / The Defilers, Exalted – two-hand option
+Ranged | Bonecreeper Stylus | Darkmaster Gandling, Scholomance
+## druid/feral#cat | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Outlaw's Collar | Crafted (Leatherworking 300)
+Neck | Amulet of the Darkmoon | Darkmoon Faire, 1200 tickets
+Shoulder | Theramore Pauldrons | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Back | Cape of the Black Baron | Baron Rivendare, Stratholme
+Chest | Timbermaw Tunic | Crafted (Leatherworking 300)
+Wrist | Forest Stalker's Bracers | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Theramore Gloves | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Waist | Shifter's Belt | Vendor (Druid only)
+Legs | Sentinel's Leather Pants | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Swiftwalker Boots | Princess Moira Bronzebeard, Blackrock Depths
+Finger | Don Julio's Band | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+Finger | Legionnaire's Band | Reputation: Silverwing Sentinels / Warsong Outriders, Honored
+Trinket | Chained Essence of Eranikus | Quest: The Essence of Eranikus
+Trinket | Blackhand's Breadth | Quest: For The Horde! / General Drakkisath's Demise
+TwoHand | The Unstoppable Force | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+## druid/feral#bear | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Warbear Helm | Crafted (Leatherworking 300)
+Neck | Amulet of the Darkmoon | Darkmoon Faire, 1200 tickets
+Shoulder | Highlander's Leather Shoulders | Reputation: League of Arathor / The Defilers, Exalted
+Back | Stalwart Cloak | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Dire Warbear Harness | Vendor (needs Leatherworking 290 to wear)
+Wrist | Forest Stalker's Bracers | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Theramore Gloves | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Waist | Warden's Leather Waistguard | Crafted (Leatherworking 250)
+Legs | Sentinel's Leather Pants | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Fine Dawn Treaders | Vendor (needs Leatherworking 290 to wear)
+Finger | Warden's Signet of Vigilance | Reputation: The Watchers, Exalted
+Finger | Thrall's Resolve | Quest: The Princess Saved? (Horde)
+Trinket | The Lion Horn of Stormwind | World drop
+Trinket | Glimmering Mithril Insignia | Quest: Did You Lose This?
+TwoHand | Unyielding Maul | Gordok Tribute, Dire Maul
+## druid/restoration | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Living Crown | Crafted (Leatherworking 300)
+Neck | Jeweled Amulet of Cainwyn | World drop
+Shoulder | Mooncloth Shoulders | Crafted (Tailoring 275)
+Back | Amplifying Cloak | Magister Kalendris, Dire Maul
+Chest | Embrace of the Wind Serpent | Shade of Hakkar, Sunken Temple
+Wrist | Bleak Howler Armguards | Gizrul the Slavener, Lower Blackrock Spire
+Hands | Wildheart Gloves | The Unforgiven, Stratholme
+Waist | Caretaker's Cord | Vendor, Booty Bay (Tarnished Undermine Reals)
+Legs | Devout Skirt | Baron Rivendare, Stratholme
+Feet | Swarmtender's Footpads | Crafted (Tailoring 295)
+Finger | Warden's Signet of Resolve | Reputation: The Watchers, Exalted
+Finger | Fordring's Seal | Quest: In Dreams
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+Trinket | Alchemist's Stone | Crafted (Alchemy 275)
+TwoHand | Hammer of the Grand Crusader | Balnazzar, Stratholme
+## druid/balance | updated=2026-12-26 | url=https://gamingcy.com/blog/wow-forever-pre-raid-bis
+Head | Spellweaver's Turban | General Drakkisath, Upper Blackrock Spire
+Neck | Nacreous Shell Necklace | Cannon Master Willey, Stratholme
+Shoulder | Rugged Mantle of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Back | Arcanoweave Cloak | Vendor, Booty Bay (Tarnished Undermine Reals)
+Chest | Robes of Dark Summons | Impaan the Imprisoner, Blackmaw Hold
+Wrist | Dryad's Wrist Bindings | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Hands | Gloves of the Greatfather | Crafted (Leatherworking 165)
+Waist | Knowledge of the Timbermaw | Vendor (needs Tailoring 290 to wear)
+Legs | Sentinel's Lizardhide Pants | Reputation: Silverwing Sentinels / Warsong Outriders, Exalted
+Feet | Waterspout Boots | Hydrospawn, Dire Maul
+Finger | Mindtear Band | World boss: Taerar
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak (Alliance)
+Trinket | Weakness Analyzer | Vendor, Booty Bay (Tarnished Undermine Reals)
+MainHand | Sageclaw | Reputation: League of Arathor / The Defilers, Exalted
+OffHand | Therazane's Touch | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+TwoHand | Ironbark Staff | Reputation: League of Arathor / The Defilers, Exalted – two-hand option

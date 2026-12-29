@@ -1,0 +1,60 @@
+---
+import Base from "../../layouts/Base.astro";
+import Tier from "../../components/Tier.astro";
+import SourceList from "../../components/SourceList.astro";
+import { load, url, allPicks } from "../../lib/data";
+const P = load("professions.json");
+const { classes } = load("classes.json");
+const CRAFT = ["Blacksmithing", "Leatherworking", "Tailoring", "Engineering", "Enchanting", "Alchemy"];
+const perClass = classes.map((c: any) => {
+  const count: Record<string, Set<string>> = {};
+  for (const s of c.specs) for (const p of allPicks(load(`specs/${c.id}-${s.id}.json`, null))) {
+    const prof = CRAFT.find((x) => p.location?.includes(x)); if (prof) (count[prof] ||= new Set()).add(p.name);
+  }
+  return { c, top: Object.entries(count).map(([k, v]) => [k, v.size] as [string, number]).sort((a, b) => b[1] - a[1]).slice(0, 3) };
+});
+const groups = [["primary-crafting", "Crafting"], ["primary-gathering", "Gathering"], ["secondary", "Secondary"]];
+const ICON: Record<string, string> = { alchemy: "⚗", blacksmithing: "⚒", enchanting: "✦", engineering: "⚙", leatherworking: "✂", tailoring: "🧵", herbalism: "❦", mining: "⛏", skinning: "🗡", cooking: "🍖", "first-aid": "✚", fishing: "🎣" };
+---
+<Base title="Professions" section="professions" description="WoW Forever professions: recipes, leveling 1–300, trainers, rare recipes and what changed from Classic.">
+  <div class="kicker">Professions</div>
+  <h1>Professions</h1>
+  <p class="lead">Forever keeps the Classic profession system with a skill cap of {P.maxSkill.value}, but adds hundreds of new recipes and changes when many old ones stop giving skill-ups.</p>
+
+  {groups.map(([type, label]) => (
+    <>
+      <h2>{label}</h2>
+      <div class="grid g4">
+        {P.professions.filter((p: any) => p.type === type).map((p: any) => (
+          <a class="card card-row" href={url(`/professions/${p.id}/`)}>
+            <span class="crest" style="--c:#d4ae5a;--s:42px;font-family:var(--font)">{ICON[p.id] || "◆"}</span>
+            <div><h3>{p.name}</h3>{p.counts?.[0] && <p>{p.counts[0].recipes} recipes · {p.counts[0].new} new ({p.counts[0].src})</p>}</div>
+          </a>
+        ))}
+      </div>
+    </>
+  ))}
+
+  <h2>Most useful professions per class</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Class</th><th>Crafted pre-raid BiS items, by profession</th></tr></thead>
+    <tbody>{perClass.map(({ c, top }: any) => <tr><td><a href={url(`/classes/${c.id}/#professions`)} style={`color:${c.color}`}>{c.name}</a></td><td>{top.length ? top.map(([p, n]: any) => <span class="pill">{p}: {n}</span>) : <span class="muted">–</span>}</td></tr>)}</tbody>
+  </table></div>
+  <p class="muted" style="font-size:12.5px"><Tier tier="own" /> Counted from the BiS lists on this site (all specs of the class, both sources). Crafted items can usually also be bought from other players.</p>
+
+  <h2>What changed from Classic</h2>
+  <ul class="prose">
+    {P.rules.map((r: any) => <li>{r.text} <Tier tier={r.source.tier} /> <a href={r.source.url} target="_blank" rel="noopener" class="muted" style="font-size:12.5px">{r.source.name}</a></li>)}
+  </ul>
+
+  <h3>Recipe counts (sources disagree slightly)</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Source</th><th>Total recipes</th><th>New in Forever</th></tr></thead>
+    <tbody>{P.recipeCounts.figures.map((f: any) => (
+      <tr><td><Tier tier={f.source.tier} /> <a href={f.source.url} target="_blank" rel="noopener">{f.source.name}</a></td><td>{f.total?.toLocaleString("en") ?? "–"}</td><td>{f.newInForever ?? "–"}</td></tr>
+    ))}</tbody>
+  </table></div>
+  <p class="muted" style="font-size:13px">These counts come from community tools reading the game files. We show all of them rather than pick one.</p>
+
+  <SourceList title="Community profession guides" sources={P.guides} />
+</Base>

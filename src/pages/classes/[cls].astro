@@ -1,0 +1,134 @@
+---
+import Base from "../../layouts/Base.astro";
+import Crest from "../../components/Crest.astro";
+import Tier from "../../components/Tier.astro";
+import Unverified from "../../components/Unverified.astro";
+import SourceList from "../../components/SourceList.astro";
+import { load, url, fmtDate, allPicks, phaseOf } from "../../lib/data";
+
+export function getStaticPaths() {
+  const { classes } = load("classes.json");
+  return classes.map((c: any) => ({ params: { cls: c.id }, props: { c } }));
+}
+const { c } = Astro.props as any;
+const { communityGuides, source } = load("classes.json");
+const notes = load("class-notes/conquestcapped.json", { specs: {}, guides: {} });
+const method = load("class-notes/method.json", { specs: {} });
+const cons = load("consumables.json");
+const specs = c.specs.map((s: any) => ({ s, data: load(`specs/${c.id}-${s.id}.json`, null) }));
+
+// Which consumables row applies to a spec.
+function roleOf(s: any) {
+  if (/Tank/.test(s.role) && !/DPS/.test(s.role)) return "tank";
+  if (/Healer/.test(s.role)) return "healer";
+  if (c.id === "hunter" || c.id === "rogue") return "melee-agi";
+  if (/Ranged DPS/.test(s.role)) return "caster";
+  return "melee-str";
+}
+// Professions: count crafted pre-raid BiS picks per profession (our own analysis of the BiS data).
+const PROFS = ["Blacksmithing", "Leatherworking", "Tailoring", "Engineering", "Enchanting", "Alchemy"];
+const craftCount: Record<string, Set<string>> = {};
+for (const { data } of specs) for (const p of allPicks(data)) {
+  const prof = PROFS.find((x) => p.location?.includes(x));
+  if (prof) (craftCount[prof] ||= new Set()).add(p.name);
+}
+const craftRank = Object.entries(craftCount).map(([k, v]) => [k, v.size] as [string, number]).sort((a, b) => b[1] - a[1]);
+const parseTalents = (t: string | null) => t ? { split: t.split("|")[0].trim(), keys: (t.split("|")[1] || "").split(",").map((x) => x.trim()).filter(Boolean) } : null;
+const parseEnchants = (e: string | null) => e ? e.split(";").map((x) => x.trim()).filter(Boolean) : [];
+---
+<Base title={`${c.name} guide`} section="classes" description={`WoW Forever ${c.name} guide: talents, stat weights, enchants, rotation, consumables and pre-raid BiS for every spec, with sources.`}>
+  <p class="crumbs"><a href={url("/classes/")}>Classes</a> › {c.name}</p>
+  <div class="card-row" style="gap:16px"><Crest name={c.name} color={c.color} size={64} /><div><h1 style={`margin:0;color:${c.color}`}>{c.name}</h1><span class="muted">{c.roles.join(" · ")}</span></div></div>
+
+  <div class="layout-side">
+    <div>
+      <h2 id="builds">Builds overview</h2>
+      <div class="grid g3">
+        {specs.map(({ s, data }: any) => (
+          <a class="card" href={`#${s.id}`}>
+            <div class="kicker">{s.role}</div>
+            <h3>{s.name}</h3>
+            <p>{data ? data.builds.map((b: any) => `${parseTalents(b.talents)?.split ?? "–"} talents`).join(" · ") : "No data yet"}</p>
+          </a>
+        ))}
+      </div>
+      <p class="notice">For every class: dual spec unlocks at level 40 for 50 gold. <Tier tier="community-data" /> <a href={source.url} target="_blank" rel="noopener">Warcraft Wiki</a></p>
+
+      {specs.map(({ s, data }: any) => {
+        const note = notes.specs[`${c.id}/${s.id}`];
+        const guideUrl = notes.guides[`${c.id}/${s.id}`];
+        const role = cons.roles.find((r: any) => r.id === roleOf(s));
+        return (
+          <section class="spec-block" id={s.id}>
+            <h2 style="border:0;margin-top:.6em">{s.name} <span class="muted" style="font:500 14px var(--font)">· {s.role}</span></h2>
+            {data ? data.builds.map((b: any) => {
+              const t = parseTalents(b.talents);
+              const rb = b.statsSource; const pre = phaseOf(b, "pre-raid"); const raid = phaseOf(b, "raid");
+              return (
+                <div>
+                  {data.builds.length > 1 && <h3>{b.name}</h3>}
+                  <dl class="kv">
+                    <dt>Pre-raid BiS</dt><dd><a href={url(`/bis/${c.id}/${s.id}/`)}>Full list →</a> <span class="muted">{pre ? `${pre.sourceCount} sources, ${pre.agreement ?? "–"}% agreement` : "no source yet"}</span></dd>
+                    <dt>Phase 1 raid BiS</dt><dd><a href={url(`/bis/${c.id}/${s.id}/#raid`)}>Full list →</a> <span class="muted">{raid ? `${raid.sourceCount} sources, ${raid.agreement ?? "–"}% agreement` : "no source yet"}</span></dd>
+                    <dt>Stat weights</dt><dd>{b.stats ?? "–"}{b.statnote && <><br /><span class="muted" style="font-size:12.5px">{b.statnote}</span></>}</dd>
+                    <dt>Talents</dt><dd>{t ? <><b>{t.split}</b> <span class="muted">({c.specs.map((x: any) => x.name).join(" / ")})</span><br />{t.keys.map((k) => <span class="pill">{k}</span>)}</> : "–"}</dd>
+                    <dt>Enchants</dt><dd>{parseEnchants(b.enchants).map((e) => <span class="pill">{e}</span>)}</dd>
+                  </dl>
+                  {rb && <p class="muted" style="font-size:12.5px">Stats, talents and enchants: <Tier tier={rb.tier} /> <a href={rb.url} target="_blank" rel="noopener">{rb.name}</a>, updated {fmtDate(rb.updated)}. The weights are the site's own estimates.</p>}
+                </div>
+              );
+            }) : <Unverified what={`No source data for ${s.name} yet.`} links={communityGuides} />}
+
+            <h3>Rotation & playstyle</h3>
+            {(() => {
+              const rots = [note && { ...note, src: "ConquestCapped" }, method.specs[`${c.id}/${s.id}`] && { ...method.specs[`${c.id}/${s.id}`], src: "Method" }].filter(Boolean);
+              if (!rots.length) return <Unverified what={`We haven't summarised a ${s.name} rotation from a checked source yet.`} links={guideUrl ? [{ name: `ConquestCapped – ${s.name} ${c.name} guide`, url: guideUrl }] : communityGuides} />;
+              return (
+                <div class={rots.length > 1 ? "grid g2" : ""}>
+                  {rots.map((r: any) => (
+                    <div class={rots.length > 1 ? "card" : ""}>
+                      {rots.length > 1 && <div class="kicker">{r.src}</div>}
+                      <ol class="prio">{r.rotation.map((x: string) => <li>{x}</li>)}</ol>
+                      {r.aoe && <p><b>{/Healer/.test(s.role) && r.kind === "habits" ? "Group healing" : "AoE"}:</b> {r.aoe}</p>}
+                      {r.note && <p class="muted" style="font-size:13px">{r.note}</p>}
+                      <p class="muted" style="font-size:12.5px"><Tier tier="community-guide" /> <a href={r.url} target="_blank" rel="noopener">{r.src}</a>{r.updated ? `, updated ${fmtDate(r.updated)}` : ""}{r.kind === "habits" ? ". The source gives habits rather than a strict priority order." : "."} Summarised in our own words; open the guide for the details.</p>
+                    </div>
+                  ))}
+                </div>
+              );
+            })()}
+            {notes.specs[`${c.id}/${s.id}`] && method.specs[`${c.id}/${s.id}`] && <p class="muted" style="font-size:12.5px">Two guides are shown side by side. Where their order differs, both writers are describing a valid way to play; test on a target dummy which suits your gear.</p>}
+
+            <h3>Consumables ({role.name})</h3>
+            <dl class="kv">
+              <dt>Flask</dt><dd>{role.flask}</dd>
+              <dt>Elixirs</dt><dd>{role.elixirs}</dd>
+              <dt>Food</dt><dd>{role.food}</dd>
+              <dt>Potion</dt><dd>{role.potion}</dd>
+              <dt>Weapon</dt><dd>{role.weapon}</dd>
+            </dl>
+            <p class="muted" style="font-size:12.5px">Named by two sources: {role.agreed.join(", ")}. <a href={url("/guides/raid-consumables/")}>Stacking rules and Onyxia fire resistance →</a></p>
+          </section>
+        );
+      })}
+
+      <h2 id="professions">Recommended professions</h2>
+      {craftRank.length > 0 && (
+        <p>Crafted items in the {c.name} BiS lists (pre-raid and Phase 1): {craftRank.map(([p, n]) => <span class="pill">{p}: {n} item{n > 1 ? "s" : ""}</span>)}
+          <br /><span class="muted" style="font-size:12.5px"><Tier tier="own" /> Our count from the BiS data. Many crafted items can also be bought from other players.</span></p>
+      )}
+      {specs.map(({ s }: any) => notes.specs[`${c.id}/${s.id}`]?.professions && <p><b>{s.name}:</b> {notes.specs[`${c.id}/${s.id}`].professions} <span class="muted" style="font-size:12.5px">(ConquestCapped)</span></p>)}
+
+      <h2 id="leveling">Leveling, dungeons, raids & PvP</h2>
+      <Unverified what={`We haven't verified ${c.name} tips for leveling, dungeons, raids or PvP yet. Forever changed the talent trees, so Classic advice may be wrong.`}
+        links={specs.map(({ s }: any) => notes.guides[`${c.id}/${s.id}`] && { name: `${s.name} guide (ConquestCapped)`, url: notes.guides[`${c.id}/${s.id}`] }).filter(Boolean).concat(communityGuides)} />
+    </div>
+    <nav class="toc panel">
+      <h4>On this page</h4>
+      <a href="#builds">Builds overview</a>
+      {c.specs.map((s: any) => <a href={`#${s.id}`}>{s.name}</a>)}
+      <a href="#professions">Professions</a>
+      <a href="#leveling">Leveling, dungeons, PvP</a>
+    </nav>
+  </div>
+</Base>

@@ -1,0 +1,45 @@
+---
+import Base from "../../layouts/Base.astro";
+import Tier from "../../components/Tier.astro";
+import Unverified from "../../components/Unverified.astro";
+import SourceList from "../../components/SourceList.astro";
+import { load, url, fmtDate } from "../../lib/data";
+const R = load("raids.json");
+const { communityGuides } = load("classes.json");
+---
+<Base title="Raids & Dungeons" section="raids" description="WoW Forever raids and dungeons: Barrow Deeps, Hyjal Summit, Onyxia's Lair, attunements and roadmap.">
+  <div class="kicker">Endgame</div>
+  <h1>Raids & Dungeons</h1>
+  <p class="lead">The first three raids opened on {fmtDate(R.raids[0].opened)}. Two of them are new to Forever.</p>
+
+  <h2>Raids</h2>
+  <div class="grid g3">
+    {R.raids.map((r: any) => (
+      <div class="panel" id={r.id}>
+        <div class="kicker">{r.size}-player · {r.isNew ? "New in Forever" : "Returning"}</div>
+        <h3 style="font-size:1.3rem;margin:.2em 0">{r.name}</h3>
+        <p class="muted">Open since {fmtDate(r.opened)}</p>
+        {r.attunement && <p><span class="pill warn">Attunement required</span> <a href={url("/guides/attunements/")}>Attunements</a></p>}
+        <dl class="kv" style="grid-template-columns:110px 1fr;margin-top:10px">
+          <dt>Bosses</dt><dd>{r.bosses.map((b: any, i: number) => <>{i > 0 && " or "}<b>{b.value}</b> <span class="muted" style="font-size:12px">({b.src})</span></>)}</dd>
+          <dt>Known drops</dt><dd>{r.knownDrops.value} <span class="muted" style="font-size:12px">({r.knownDrops.src}, still growing)</span></dd>
+          <dt>Tier tokens</dt><dd>{r.tierTokens}</dd>
+        </dl>
+        <ul style="font-size:13.5px;padding-left:1.1em;margin:.6em 0 0">{r.notes.map((n: string) => <li>{n}</li>)}</ul>
+      </div>
+    ))}
+  </div>
+
+  <h2>Dungeons</h2>
+  <p>Forever has 40+ dungeons from level 10 to 60, several of them new, for example: {R.newDungeonsExamples.map((d: string) => <span class="pill">{d}</span>)}</p>
+  <Unverified what="A full dungeon list with level ranges, bosses and notable loot will be added once it has been checked against Forever data." links={communityGuides} />
+
+  <h2>Roadmap</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>When</th><th>Announced content</th><th>Source</th></tr></thead>
+    <tbody>{R.roadmap.map((x: any) => <tr><td style="white-space:nowrap"><b>{x.when}</b></td><td>{x.what}</td><td><Tier tier={x.tier} /> <span class="muted" style="font-size:12px">{x.via}</span></td></tr>)}</tbody>
+  </table></div>
+  <h2>Loot tables</h2>
+  <p>Forever hides each raid item's stats until it drops for the first time, so loot tables are still being filled in. These community tables are updated as items are found:</p>
+  <SourceList sources={[R.source, ...R.lootSources]} />
+</Base>

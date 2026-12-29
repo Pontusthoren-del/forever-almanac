@@ -1,0 +1,7 @@
+---
+// Class crest drawn in CSS (no Blizzard artwork): class colour ring + initials.
+interface Props { name: string; color: string; size?: number }
+const { name, color, size = 44 } = Astro.props;
+const initials = name.split(/\s+/).map((w) => w[0]).join("").slice(0, 2);
+---
+<span class="crest" style={`--c:${color};--s:${size}px`} aria-hidden="true">{initials}</span>

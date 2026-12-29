@@ -1,0 +1,18 @@
+---
+import Base from "../../layouts/Base.astro";
+import Tier from "../../components/Tier.astro";
+import SourceList from "../../components/SourceList.astro";
+import { guides, url, fmtDate } from "../../lib/data";
+export function getStaticPaths() {
+  return guides().map((g: any) => ({ params: { slug: g.slug }, props: { g } }));
+}
+const { g } = Astro.props as any;
+const { Content } = g;
+---
+<Base title={g.title} section="guides" description={g.summary}>
+  <p class="crumbs"><a href={url("/guides/")}>Guides</a> › {g.category}</p>
+  <h1>{g.title}</h1>
+  <p><Tier tier={g.tier} /> <span class="muted">Last verified {fmtDate(g.verified)}</span></p>
+  <article class="prose"><Content /></article>
+  <SourceList sources={g.sources} />
+</Base>

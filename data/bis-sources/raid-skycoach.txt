@@ -1,0 +1,491 @@
+# source: Skycoach – WoW Forever Phase 1 BiS for all 27 specs
+# tier: community-guide
+# phase: raid
+## hunter/beast-mastery | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Wildstalker's Helm | Tier token, Onyxia
+Neck | Onyxia Tooth Pendant | Quest, Onyxia's Lair
+Shoulder | Wildstalker's Spaulders | Tier token, Kathris the Haunted
+Back | Omenfur Pelt | Elder Tangleclaw, Barrow Deeps
+Chest | Dawn Armor | Crafted (Leatherworking 300)
+Wrist | Sky-Shorn Bracers | Nythus the Dreambound, Hyjal Summit
+Hands | Wildstalker's Gauntlets | Tier token, Ravus and Darlissa
+Waist | Belt of Endless Marches | Time-Lost Battalion, Hyjal Summit
+Legs | Wildstalker's Legguards | Tier token, Sonya Darkhallow
+Feet | Wildstalker's Greaves | Tier token, Tracker Stillwind
+Finger | Loop of Lingering Echoes | Gharalis the Abyssal, Hyjal Summit
+Finger | Gloomrunner's Ring | Old Gloomlurker, Hyjal Summit
+Trinket | Blackhand's Breadth | Quest, Upper Blackrock Spire
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+TwoHand | Blackmaw Chopper | Elder Tangleclaw, Barrow Deeps
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## hunter/marksmanship | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Black Dragonscale Helm | Crafted (Leatherworking 300)
+Neck | Locket of Forbidden Love | Ravus and Darlissa, Barrow Deeps
+Shoulder | Wildstalker's Spaulders | Tier token, Kathris the Haunted
+Back | Omenfur Pelt | Elder Tangleclaw, Barrow Deeps
+Chest | Dawn Armor | Crafted (Leatherworking 300)
+Wrist | Kindred Bands | Sylvestris Dusksong, Hyjal Summit
+Hands | Longwatch Handguards | Bandalar, Hyjal Summit
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Leggings of Borrowed Flesh | Gharalis the Abyssal, Hyjal Summit
+Feet | Wildstalker's Greaves | Tier token, Tracker Stillwind
+Finger | Loop of Lingering Echoes | Gharalis the Abyssal, Hyjal Summit
+Finger | Gloomrunner's Ring | Old Gloomlurker, Hyjal Summit
+Trinket | Blackhand's Breadth | Quest, Upper Blackrock Spire
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+TwoHand | Blackmaw Chopper | Elder Tangleclaw, Barrow Deeps
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## hunter/survival | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Wildstalker's Helm | Tier token, Onyxia
+Neck | Seed of Unreason | Ancient of Decay, Hyjal Summit
+Shoulder | Wildstalker's Spaulders | Tier token, Kathris the Haunted
+Back | Omenfur Pelt | Elder Tangleclaw, Barrow Deeps
+Chest | Wildstalker's Breastplate | Tier token, The Wild King
+Wrist | Kindred Bands | Sylvestris Dusksong, Hyjal Summit
+Hands | Wildstalker's Gauntlets | Tier token, Ravus and Darlissa
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Leggings of Borrowed Flesh | Gharalis the Abyssal, Hyjal Summit
+Feet | Wildstalker's Greaves | Tier token, Tracker Stillwind
+Finger | Don Julio's Band | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+Finger | Loop of Lingering Echoes | Gharalis the Abyssal, Hyjal Summit
+Trinket | Blackhand's Breadth | Quest, Upper Blackrock Spire
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+TwoHand | Strataspike | Amethrax, Barrow Deeps
+Ranged | Featherstorm Longbow | Sylvestris Dusksong, Hyjal Summit
+## druid/balance | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Starsong Circlet | Council of Thorns, Hyjal Summit
+Neck | King's Covenant | The Wild King, Hyjal Summit
+Shoulder | Deepburn Mantle | Umbrinoth, Barrow Deeps
+Back | Decayer's Drape | Ancient of Decay, Hyjal Summit
+Chest | Starshaper Vestments | Anara Chillwind, Hyjal Summit
+Wrist | Dreamsap Wristguards | Elder Minderel, Hyjal Summit
+Hands | Songwood Grasps | Del'lynar Songwood
+Waist | Wildkeeper's Cord | Bandalar, Hyjal Summit
+Legs | Miststalker Leggings | Old Gloomlurker, Hyjal Summit
+Feet | Summitrider Footpads | Sylvestris Dusksong, Hyjal Summit
+Finger | Signet of Darkhallow | Cache after Sonya Darkhallow, Barrow Deeps
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Swarming Idol | Vendor: Pix Xizzix, Booty Bay (50 Tarnished Undermine Reals)
+## druid/feral#bear | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Grovekeeper Headdress | Tier token, Onyxia
+Neck | Horn of Ve'han | Quest, Mount Hyjal
+Shoulder | Grovekeeper Spaulders | Tier token, Kathris the Haunted
+Back | Cloak of the Verdant Conclave | Council of Thorns, Hyjal Summit
+Chest | Grovekeeper Armor | Tier token, The Wild King
+Wrist | Nightwarden Bindings | Sonya Darkhallow, Barrow Deeps
+Hands | Grovekeeper Gauntlets | Tier token, Ravus and Darlissa
+Waist | Cord of Ancient Burden | Ancient of Decay, Hyjal Summit
+Legs | Greatbear Legguards | Elder Tangleclaw, Barrow Deeps
+Feet | Grovekeeper Treads | Tier token, Tracker Stillwind
+Finger | Band of Fallen Ambition | The Wild King, Hyjal Summit
+Finger | Nordrassil's Ward | Hyjal Summit trash
+Trinket | Seed of Eternity | Bandalar, Hyjal Summit
+Trinket | Adaptive Combat Assistant | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+TwoHand | Unyielding Maul | Gordok Tribute, Dire Maul
+Ranged | Idol of Brutality | Magistrate Barthilas, Stratholme
+## druid/feral#cat | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Thaloruun, Crown of the Wild King | The Wild King, Hyjal Summit
+Neck | Amulet of the Darkmoon | Darkmoon Faire, 1200 tickets
+Shoulder | Theramore Pauldrons | Reputation: Theramore Expeditionary Force / Darkspear Raiders, Exalted
+Back | Cloak of the Unerring | Tracker Stillwind, Hyjal Summit
+Chest | Timbermaw Tunic | Crafted (Leatherworking 300)
+Wrist | Bands of the Abyss | Gharalis the Abyssal, Hyjal Summit
+Hands | Gloves of Stolen Divinity | The Wild King, Hyjal Summit
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Warbear Woolies | Crafted (Leatherworking 260)
+Feet | Stillwater Striders | Well of Sorrow
+Finger | Don Julio's Band | Reputation: Stormpike Guard / Frostwolf Clan, Exalted
+Finger | Gloomrunner's Ring | Old Gloomlurker, Hyjal Summit
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+Trinket | Blackhand's Breadth | Quest, Upper Blackrock Spire
+TwoHand | Sorlandris, Branch of a Thousand Shapes | The Wild King, Hyjal Summit
+Ranged | Idol of the Dream | Crafted (Enchanting 300)
+## druid/restoration | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Headdress of Enduring Faith | Elder Minderel, Hyjal Summit
+Neck | Umbrinoth's Heart | Umbrinoth, Barrow Deeps
+Shoulder | Shoulders of the First Priestess | Anara Chillwind, Hyjal Summit
+Back | Shroud of Vitality | Elder Minderel, Hyjal Summit
+Chest | Embrace of the Wind Serpent | Shade of Hakkar, Sunken Temple
+Wrist | Shackles of Lost Sisters | Kathris the Haunted, Hyjal Summit
+Hands | Hands of the Ancestors | Elder Tangleclaw, Barrow Deeps
+Waist | Belt of Restorative Gales | Sylvestris Dusksong, Hyjal Summit
+Legs | Lucid Slumber Leggings | Dreambound Cache, Nythus the Dreambound
+Feet | Footpads of the Sisterhood | Council of Thorns, Hyjal Summit
+Finger | Astraea's Promise | Time-Lost Battalion, Hyjal Summit
+Finger | Warden's Signet of Resolve | Reputation: The Watchers, Exalted
+Trinket | Royal Seal of Eldre'Thalas | Quest, Dire Maul
+Trinket | Darkmoon Card: Blue Dragon | Darkmoon Faire
+MainHand | Fang of the Forlorn | Elder Minderel, Hyjal Summit
+OffHand | Penelope's Rose | Quest, Scholomance
+Ranged | Idol of Swiftness | Crafted (Enchanting 300)
+## mage/arcane | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Manaflare Crown | Tier token, Onyxia
+Neck | King's Covenant | The Wild King, Hyjal Summit
+Shoulder | Manaflare Mantle | Tier token, Kathris the Haunted
+Back | Decayer's Drape | Ancient of Decay, Hyjal Summit
+Chest | Manaflare Robes | Tier token, The Wild King
+Wrist | Bracers of the Unmade King | The Wild King, Hyjal Summit
+Hands | Manaflare Gloves | Tier token, Ravus and Darlissa
+Waist | Belt of the Archmage | Crafted (Tailoring 295)
+Legs | Moonscribe Trousers | Time-Lost Battalion, Hyjal Summit
+Feet | Manaflare Boots | Tier token, Tracker Stillwind
+Finger | Signet of Darkhallow | Cache after Sonya Darkhallow, Barrow Deeps
+Finger | Band of the Bound Wyrm | Nythus the Dreambound, Hyjal Summit
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## mage/fire | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Manaflare Crown | Tier token, Onyxia
+Neck | King's Covenant | The Wild King, Hyjal Summit
+Shoulder | Manaflare Mantle | Tier token, Kathris the Haunted
+Back | Decayer's Drape | Ancient of Decay, Hyjal Summit
+Chest | Manaflare Robes | Tier token, The Wild King
+Wrist | Black Court Bindings | Onyxia, Onyxia's Lair
+Hands | Manaflare Gloves | Tier token, Ravus and Darlissa
+Waist | Belt of the Archmage | Crafted (Tailoring 295)
+Legs | Wildweave Pants | Tracker Stillwind, Hyjal Summit
+Feet | Manaflare Boots | Tier token, Tracker Stillwind
+Finger | Signet of Darkhallow | Cache after Sonya Darkhallow, Barrow Deeps
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+TwoHand | Key to the Kingdom | Onyxia, Onyxia's Lair
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## mage/frost | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Manaflare Crown | Tier token, Onyxia
+Neck | King's Covenant | The Wild King, Hyjal Summit
+Shoulder | Manaflare Mantle | Tier token, Kathris the Haunted
+Back | Astral Veil | Time-Lost Battalion, Hyjal Summit
+Chest | Manaflare Robes | Tier token, The Wild King
+Wrist | Bracers of the Unmade King | The Wild King, Hyjal Summit
+Hands | Manaflare Gloves | Tier token, Ravus and Darlissa
+Waist | Belt of the Archmage | Crafted (Tailoring 295)
+Legs | Wildweave Pants | Tracker Stillwind, Hyjal Summit
+Feet | Manaflare Boots | Tier token, Tracker Stillwind
+Finger | Signet of Darkhallow | Cache after Sonya Darkhallow, Barrow Deeps
+Finger | Rune Band of Wizardry | Lord Valthalak, Blackrock Spire
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+MainHand | Sageblade | Crafted (Blacksmithing 300)
+OffHand | Ancient Cornerstone Grimoire | Onyxia, Onyxia's Lair
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## paladin/protection | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Justice Greathelm | Tier token, Onyxia
+Neck | Gorget of Remorse | Nythus the Dreambound, Hyjal Summit
+Shoulder | Justice Pauldrons | Tier token, Kathris the Haunted
+Back | Astral Veil | Time-Lost Battalion, Hyjal Summit
+Chest | Justice Chestguard | Tier token, The Wild King
+Wrist | Dream Prison Shackles | Nythus the Dreambound, Hyjal Summit
+Hands | Huntmaster's Gauntlets | Sylvestris Dusksong, Hyjal Summit
+Waist | Rootbound Girdle | Ancient of Decay, Hyjal Summit
+Legs | Justice Legguards | Tier token, Sonya Darkhallow
+Feet | Justice Sabatons | Tier token, Tracker Stillwind
+Finger | Warden's Signet of Vigilance | Reputation: The Watchers, Exalted
+Finger | Purified Loop | Well of Sorrow
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+MainHand | Sageblade | Crafted (Blacksmithing 300)
+OffHand | Crystalline Rampart | Amethrax, Barrow Deeps
+Ranged | Libram of Fervor | Level 55-62 elite world drop
+## paladin/retribution | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Helm of the Empty Vessel | Gharalis the Abyssal, Hyjal Summit
+Neck | Gorget of Remorse | Nythus the Dreambound, Hyjal Summit
+Shoulder | Justice Spaulders | Tier token, Kathris the Haunted
+Back | Cloak of the Verdant Conclave | Council of Thorns, Hyjal Summit
+Chest | Justice Breastplate | Tier token, The Wild King
+Wrist | Bracers of Borrowed Power | The Wild King, Hyjal Summit
+Hands | Justice Gauntlets | Tier token, Ravus and Darlissa
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Justice Leggings | Tier token, Sonya Darkhallow
+Feet | Justice Greaves | Tier token, Tracker Stillwind
+Finger | Ring of Violet Diamonds | Amethrax, Barrow Deeps
+Finger | Band of Fallen Ambition | The Wild King, Hyjal Summit
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+Trinket | Blackhand's Breadth | Quest, Upper Blackrock Spire
+TwoHand | Wyr'raendor, the Rotcleaver | Ancient of Decay, Hyjal Summit
+Ranged | Libram of Fervor | Level 55-62 elite world drop
+## paladin/holy | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Hood of Twisted Renewal | Ancient of Decay, Hyjal Summit
+Neck | Umbrinoth's Heart | Umbrinoth, Barrow Deeps
+Shoulder | Final Bloom Spaulders | The Wild King, Hyjal Summit
+Back | Drape of the Black March | Umbrinoth, Barrow Deeps
+Chest | Gloomhide Chestguard | Old Gloomlurker, Hyjal Summit
+Wrist | Snowdrift Bindings | Elder Minderel, Hyjal Summit
+Hands | Hands of the Ancestors | Elder Tangleclaw, Barrow Deeps
+Waist | Grovemender's Cinch | Council of Thorns, Hyjal Summit
+Legs | Chaps of Faded Reverie | Nythus the Dreambound, Hyjal Summit
+Feet | Justice Treads | Tier token, Tracker Stillwind
+Finger | Astraea's Promise | Time-Lost Battalion, Hyjal Summit
+Finger | Votive Ring | Bandalar, Hyjal Summit
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+Trinket | Cleansed Vilebranch Icon | Quest (or Jewel of the Guard Captain)
+MainHand | Matron's Call | Onyxia, Onyxia's Lair
+OffHand | Evergreen Shield | Crafted (Blacksmithing 300)
+Ranged | Libram of Infusion | Crafted (Enchanting 300)
+## priest/discipline | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Headdress of Enduring Faith | Elder Minderel, Hyjal Summit
+Neck | Umbrinoth's Heart | Umbrinoth, Barrow Deeps
+Shoulder | Pauldrons of Conviction | Tier token, Kathris the Haunted
+Back | Shroud of Vitality | Elder Minderel, Hyjal Summit
+Chest | Truefaith Vestments | Crafted (Tailoring 295)
+Wrist | Shackles of Lost Sisters | Kathris the Haunted, Hyjal Summit
+Hands | Handguards of Conviction | Tier token, Ravus and Darlissa
+Waist | Belt of Restorative Gales | Sylvestris Dusksong, Hyjal Summit
+Legs | Lucid Slumber Leggings | Dreambound Cache, Nythus the Dreambound
+Feet | Footwraps of Serenity | Council of Thorns, Hyjal Summit
+Finger | Astraea's Promise | Time-Lost Battalion, Hyjal Summit
+Finger | Warden's Signet of Resolve | Reputation: The Watchers, Exalted
+Trinket | Darkmoon Card: Blue Dragon | Darkmoon Faire
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+MainHand | Fang of the Forlorn | Elder Minderel, Hyjal Summit
+OffHand | Penelope's Rose | Quest, Scholomance
+Ranged | Torch of Light | Crafted (Enchanting 300)
+## priest/holy | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Headdress of Enduring Faith | Elder Minderel, Hyjal Summit
+Neck | Umbrinoth's Heart | Umbrinoth, Barrow Deeps
+Shoulder | Pauldrons of Conviction | Tier token, Kathris the Haunted
+Back | Shroud of Vitality | Elder Minderel, Hyjal Summit
+Chest | Truefaith Vestments | Crafted (Tailoring 295)
+Wrist | Shackles of Lost Sisters | Kathris the Haunted, Hyjal Summit
+Hands | Handguards of Conviction | Tier token, Ravus and Darlissa
+Waist | Belt of Restorative Gales | Sylvestris Dusksong, Hyjal Summit
+Legs | Lucid Slumber Leggings | Dreambound Cache, Nythus the Dreambound
+Feet | Footwraps of Serenity | Council of Thorns, Hyjal Summit
+Finger | Astraea's Promise | Time-Lost Battalion, Hyjal Summit
+Finger | Warden's Signet of Resolve | Reputation: The Watchers, Exalted
+Trinket | Darkmoon Card: Blue Dragon | Darkmoon Faire
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+MainHand | Fang of the Forlorn | Elder Minderel, Hyjal Summit
+OffHand | Penelope's Rose | Quest, Scholomance
+Ranged | Torch of Light | Crafted (Enchanting 300)
+## priest/shadow | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Crown of the Hollow Queen | Chillhowl, Barrow Deeps
+Neck | King's Covenant | The Wild King, Hyjal Summit
+Shoulder | Deepburn Mantle | Umbrinoth, Barrow Deeps
+Back | Decayer's Drape | Ancient of Decay, Hyjal Summit
+Chest | Robe of Withered Boughs | Ancient of Decay, Hyjal Summit
+Wrist | Bracers of the Unmade King | The Wild King, Hyjal Summit
+Hands | Gloves of Distant Self | Del'lynar Songwood
+Waist | Belt of the Archmage | Crafted (Tailoring 295)
+Legs | Leggings of Overwhelming Power | Well of Sorrow
+Feet | Shriekstep Slippers | Kathris the Haunted, Hyjal Summit
+Finger | Signet of Darkhallow | Cache after Sonya Darkhallow, Barrow Deeps
+Finger | Band of the Bound Wyrm | Nythus the Dreambound, Hyjal Summit
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## rogue/assassination | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Thaloruun, Crown of the Wild King | The Wild King, Hyjal Summit
+Neck | Locket of Forbidden Love | Ravus and Darlissa, Barrow Deeps
+Shoulder | Grimstitch Spaulders | Tier token, Kathris the Haunted
+Back | Eskhandar's Pelt | Chillhowl, Barrow Deeps
+Chest | Grimstitch Chestpiece | Tier token, The Wild King
+Wrist | Nightwarden Bindings | Sonya Darkhallow, Barrow Deeps
+Hands | Grimstitch Gloves | Tier token, Ravus and Darlissa
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Grimstitch Pants | Tier token, Sonya Darkhallow
+Feet | Grimstitch Boots | Tier token, Tracker Stillwind
+Finger | Band of Fallen Ambition | The Wild King, Hyjal Summit
+Finger | The Uncertain Circle | Del'lynar Songwood
+Trinket | Blackhand's Breadth | Quest, Upper Blackrock Spire
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+MainHand | Secare'alas, Edge of Shattering Skies | Nythus the Dreambound, Hyjal Summit
+OffHand | Felstriker | Warchief Rend Blackhand, Upper Blackrock Spire
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## rogue/combat | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Thaloruun, Crown of the Wild King | The Wild King, Hyjal Summit
+Neck | Locket of Forbidden Love | Ravus and Darlissa, Barrow Deeps
+Shoulder | Grimstitch Spaulders | Tier token, Kathris the Haunted
+Back | Eskhandar's Pelt | Chillhowl, Barrow Deeps
+Chest | Grimstitch Chestpiece | Tier token, The Wild King
+Wrist | Nightwarden Bindings | Sonya Darkhallow, Barrow Deeps
+Hands | Grimstitch Gloves | Tier token, Ravus and Darlissa
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Grimstitch Pants | Tier token, Sonya Darkhallow
+Feet | Grimstitch Boots | Tier token, Tracker Stillwind
+Finger | The Uncertain Circle | Del'lynar Songwood
+Finger | Band of Fallen Ambition | The Wild King, Hyjal Summit
+Trinket | Blackhand's Breadth | Quest, Upper Blackrock Spire
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+MainHand | Deathbringer | Onyxia, Onyxia's Lair
+OffHand | Rumination | Time-Lost Battalion, Hyjal Summit
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## rogue/subtlety | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Thaloruun, Crown of the Wild King | The Wild King, Hyjal Summit
+Neck | Eskhandar's Collar | Onyxia, Onyxia's Lair
+Shoulder | Grimstitch Spaulders | Tier token, Kathris the Haunted
+Back | Eskhandar's Pelt | Chillhowl, Barrow Deeps
+Chest | Grimstitch Chestpiece | Tier token, The Wild King
+Wrist | Nightwarden Bindings | Sonya Darkhallow, Barrow Deeps
+Hands | Grimstitch Gloves | Tier token, Ravus and Darlissa
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Grimstitch Pants | Tier token, Sonya Darkhallow
+Feet | Grimstitch Boots | Tier token, Tracker Stillwind
+Finger | Band of Fallen Ambition | The Wild King, Hyjal Summit
+Finger | The Uncertain Circle | Del'lynar Songwood
+Trinket | Blackhand's Breadth | Quest, Upper Blackrock Spire
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+MainHand | Deathbringer | Onyxia, Onyxia's Lair
+OffHand | Eskhandar's Left Claw | Bandalar, Hyjal Summit
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## shaman/elemental | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Starsong Circlet | Council of Thorns, Hyjal Summit
+Neck | King's Covenant | The Wild King, Hyjal Summit
+Shoulder | Skyhowl Spaulder | Elder Tangleclaw, Barrow Deeps
+Back | Astral Veil | Time-Lost Battalion, Hyjal Summit
+Chest | Starshaper Vestments | Anara Chillwind, Hyjal Summit
+Wrist | Vambraces of Echoing Stone | Amethrax, Barrow Deeps
+Hands | Legionmaster's Handgrips | Umbrinoth, Barrow Deeps
+Waist | Starcaller Cord | Time-Lost Battalion, Hyjal Summit
+Legs | Miststalker Leggings | Old Gloomlurker, Hyjal Summit
+Feet | Phasewalkers | Anara Chillwind, Hyjal Summit
+Finger | Band of the Bound Wyrm | Nythus the Dreambound, Hyjal Summit
+Finger | Signet of Darkhallow | Cache after Sonya Darkhallow, Barrow Deeps
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+MainHand | Bandalar's Grasp | Bandalar, Hyjal Summit
+OffHand | Crystalline Rampart | Amethrax, Barrow Deeps
+Ranged | Totem of the Storm | Level 55-62 elite world drop
+## shaman/enhancement | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Spiritcaller Crown | Tier token, Onyxia
+Neck | Locket of Forbidden Love | Ravus and Darlissa, Barrow Deeps
+Shoulder | Spiritcaller Spaulders | Tier token, Kathris the Haunted
+Back | Astral Veil | Time-Lost Battalion, Hyjal Summit
+Chest | Spiritcaller Armor | Tier token, The Wild King
+Wrist | Kindred Bands | Sylvestris Dusksong, Hyjal Summit
+Hands | Songwood Grasps | Del'lynar Songwood
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Spiritcaller Leggings | Tier token, Sonya Darkhallow
+Feet | Spiritcaller Treads | Tier token, Tracker Stillwind
+Finger | Ring of Violet Diamonds | Amethrax, Barrow Deeps
+Finger | Ring of Last Light | Anara Chillwind, Hyjal Summit
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+TwoHand | Wyr'raendor, the Rotcleaver | Ancient of Decay, Hyjal Summit
+Ranged | Totem of the Maelstrom | Vendor: Pix Xizzix, Booty Bay (50 Tarnished Undermine Reals)
+## shaman/restoration | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Hood of Twisted Renewal | Ancient of Decay, Hyjal Summit
+Neck | Umbrinoth's Heart | Umbrinoth, Barrow Deeps
+Shoulder | Final Bloom Spaulders | The Wild King, Hyjal Summit
+Back | Shroud of Vitality | Elder Minderel, Hyjal Summit
+Chest | Gloomhide Chestguard | Old Gloomlurker, Hyjal Summit
+Wrist | Spiritbound Wristguards | Time-Lost Battalion, Hyjal Summit
+Hands | Hands of the Ancestors | Elder Tangleclaw, Barrow Deeps
+Waist | Belt of Restorative Gales | Sylvestris Dusksong, Hyjal Summit
+Legs | Chaps of Faded Reverie | Dreambound Cache, Nythus the Dreambound
+Feet | Footwraps of Serenity | Council of Thorns, Hyjal Summit
+Finger | Astraea's Promise | Time-Lost Battalion, Hyjal Summit
+Finger | Votive Ring | Bandalar, Hyjal Summit
+Trinket | Serenity Field | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+Trinket | Second Wind | Golem Lord Argelmach, Blackrock Depths
+TwoHand | Gallowsbough | Khalith the Dreadspinner, Barrow Deeps
+Ranged | Totem of Sustaining | Scholomance
+## warlock/affliction | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Shawl of the Seventh Vision | Ancient of Decay, Hyjal Summit
+Neck | King's Covenant | The Wild King, Hyjal Summit
+Shoulder | Deepburn Mantle | Umbrinoth, Barrow Deeps
+Back | Astral Veil | Time-Lost Battalion, Hyjal Summit
+Chest | Robe of Withered Boughs | Ancient of Decay, Hyjal Summit
+Wrist | Moonwake Bands | Bandalar, Hyjal Summit
+Hands | Gloves of Distant Self | Del'lynar Songwood
+Waist | Belt of the Archmage | Crafted (Tailoring 295)
+Legs | Leggings of Overwhelming Power | Well of Sorrow
+Feet | Shriekstep Slippers | Kathris the Haunted, Hyjal Summit
+Finger | Signet of Darkhallow | Cache after Sonya Darkhallow, Barrow Deeps
+Finger | Band of the Bound Wyrm | Nythus the Dreambound, Hyjal Summit
+Trinket | Royal Seal of Eldre'Thalas | Quest, Dire Maul
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## warlock/demonology | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Demonheart Skullcap | Tier token, Onyxia
+Neck | King's Covenant | The Wild King, Hyjal Summit
+Shoulder | Deepburn Mantle | Umbrinoth, Barrow Deeps
+Back | Astral Veil | Time-Lost Battalion, Hyjal Summit
+Chest | Demonheart Robes | Tier token, The Wild King
+Wrist | Moonwake Bands | Bandalar, Hyjal Summit
+Hands | Mirewoven Mitts | Old Gloomlurker, Hyjal Summit
+Waist | Belt of the Archmage | Crafted (Tailoring 295)
+Legs | Leggings of Overwhelming Power | Well of Sorrow
+Feet | Shriekstep Slippers | Kathris the Haunted, Hyjal Summit
+Finger | Band of the Bound Wyrm | Nythus the Dreambound, Hyjal Summit
+Finger | Signet of Darkhallow | Cache after Sonya Darkhallow, Barrow Deeps
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## warlock/destruction | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Demonheart Skullcap | Tier token, Onyxia
+Neck | King's Covenant | The Wild King, Hyjal Summit
+Shoulder | Demonheart Spaulders | Tier token, Kathris the Haunted
+Back | Decayer's Drape | Ancient of Decay, Hyjal Summit
+Chest | Demonheart Robes | Tier token, The Wild King
+Wrist | Black Court Bindings | Onyxia, Onyxia's Lair
+Hands | Gloves of Distant Self | Del'lynar Songwood
+Waist | Belt of the Archmage | Crafted (Tailoring 295)
+Legs | Demonheart Leggings | Tier token, Sonya Darkhallow
+Feet | Demonheart Boots | Tier token, Tracker Stillwind
+Finger | Signet of Darkhallow | Cache after Sonya Darkhallow, Barrow Deeps
+Finger | Band of the Bound Wyrm | Nythus the Dreambound, Hyjal Summit
+Trinket | Royal Seal of Eldre'Thalas | Quest, Dire Maul
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## warrior/arms | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Thaloruun, Crown of the Wild King | The Wild King, Hyjal Summit
+Neck | Locket of Forbidden Love | Ravus and Darlissa, Barrow Deeps
+Shoulder | Shoulders of Glory | Tier token, Kathris the Haunted
+Back | Eskhandar's Pelt | Chillhowl, Barrow Deeps
+Chest | Warplate of Burden | Raid drop (boss not confirmed)
+Wrist | Nightwarden Bindings | Sonya Darkhallow, Barrow Deeps
+Hands | Great-Horn Gauntlets | Sylvestris Dusksong, Hyjal Summit
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Mortal King Legguards | The Wild King, Hyjal Summit
+Feet | Greaves of Glory | Tier token, Tracker Stillwind
+Finger | Band of Fallen Ambition | The Wild King, Hyjal Summit
+Finger | Ring of Last Light | Anara Chillwind, Hyjal Summit
+Trinket | Blackhand's Breadth | Quest, Upper Blackrock Spire
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+TwoHand | Temerabor, Greatsword of Reckoning | The Wild King, Hyjal Summit
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## warrior/fury | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Thaloruun, Crown of the Wild King | The Wild King, Hyjal Summit
+Neck | Locket of Forbidden Love | Ravus and Darlissa, Barrow Deeps
+Shoulder | Shoulders of Glory | Tier token, Kathris the Haunted
+Back | Cloak of the Unerring | Tracker Stillwind, Hyjal Summit
+Chest | Breastplate of Glory | Quest, Mount Hyjal
+Wrist | Nightwarden Bindings | Sonya Darkhallow, Barrow Deeps
+Hands | Great-Horn Gauntlets | Sylvestris Dusksong, Hyjal Summit
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Mortal King Legguards | The Wild King, Hyjal Summit
+Feet | Greaves of Glory | Tier token, Tracker Stillwind
+Finger | Gloomrunner's Ring | Old Gloomlurker, Hyjal Summit
+Finger | Ring of Last Light | Anara Chillwind, Hyjal Summit
+Trinket | Blackhand's Breadth | Quest, Upper Blackrock Spire
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+MainHand | Deathbringer | Onyxia, Onyxia's Lair
+OffHand | Rumination | Time-Lost Battalion, Hyjal Summit
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## warrior/protection | updated=2026-12-22 | url=https://skycoach.gg/blog/wow-forever/articles/phase-1-bis-gear-guide
+Head | Greathelm of Glory | Tier token, Onyxia
+Neck | Horn of Ve'han | Quest, Mount Hyjal
+Shoulder | Pauldrons of Glory | Tier token, Kathris the Haunted
+Back | Eskhandar's Pelt | Chillhowl, Barrow Deeps
+Chest | Chestguard of Glory | Tier token, The Wild King
+Wrist | Vambraces of Bound Spirit | Kathris the Haunted, Hyjal Summit
+Hands | Handguards of Glory | Tier token, Ravus and Darlissa
+Waist | Brigam Girdle | General Drakkisath, Upper Blackrock Spire
+Legs | Mortal King Legguards | The Wild King, Hyjal Summit
+Feet | Sabatons of Glory | Tier token, Tracker Stillwind
+Finger | Warden's Signet of Vigilance | Reputation: The Watchers, Exalted
+Finger | Gloomrunner's Ring | Old Gloomlurker, Hyjal Summit
+Trinket | Seed of Eternity | Bandalar, Hyjal Summit
+Trinket | Defender's Grip Stabilizer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+MainHand | Ironwood Blade | Crafted (Blacksmithing 300)
+OffHand | Bulwark of Lost Seasons | Ancient of Decay, Hyjal Summit
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps

@@ -1,0 +1,490 @@
+# source: Kovarel – WoW Forever Phase 1 BiS (sim-optimised per spec)
+# tier: community-data
+# phase: raid
+## warrior/arms | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/warrior/arms
+Head | Thaloruun, Crown of the Wild King | Valdrus Blackthorne, Hyjal Summit
+Neck | Locket of Forbidden Love | 
+Shoulder | Pauldrons of Shattered Summits | 
+Back | Eskhandar's Pelt | Chillhowl, Barrow Deeps
+Chest | Warplate of Burden | Nythus the Dreambound, Hyjal Summit
+Wrist | Destructive Bindings | 
+Hands | Grips of Fading Life | Ancient of Decay, Hyjal Summit
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Mortal King Legguards | Valdrus Blackthorne, Hyjal Summit
+Feet | Greaves of Glory | Tier set vendor: Loren Ravenlock
+Finger | Band of Fallen Ambition | Valdrus Blackthorne, Hyjal Summit
+Finger | Ring of Last Light | Anara Chillwind, Hyjal Summit
+Trinket | Hand of Justice | Emperor Dagran Thaurissan, Blackrock Depths
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+TwoHand | Premier High Warlord's Greatsword | PvP vendor: Sergeant Thunderhorn
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## warrior/fury | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/warrior/fury
+Head | Thaloruun, Crown of the Wild King | Valdrus Blackthorne, Hyjal Summit
+Neck | Locket of Forbidden Love | 
+Shoulder | Pauldrons of Shattered Summits | 
+Back | Eskhandar's Pelt | Chillhowl, Barrow Deeps
+Chest | Warplate of Burden | Nythus the Dreambound, Hyjal Summit
+Wrist | Destructive Bindings | 
+Hands | Talons of the Iron Raven | 
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Mortal King Legguards | Valdrus Blackthorne, Hyjal Summit
+Feet | Direclaw Greaves | Council of Thorns, Hyjal Summit
+Finger | Band of Fallen Ambition | Valdrus Blackthorne, Hyjal Summit
+Finger | Ring of Last Light | Anara Chillwind, Hyjal Summit
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+Trinket | Cleansed Vilebranch Medallion | Quest: Saving Sharpbeak
+MainHand | Deathbringer | Onyxia, Onyxia's Lair
+OffHand | Quel'Shalla, the Perfect Darkness | 
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## warrior/protection | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/warrior/protection
+Head | Premier Warlord's Mortarplate Headpiece | PvP vendor: Lady Palanseer
+Neck | Gorget of Remorse | Nythus the Dreambound, Hyjal Summit
+Shoulder | Thundercrest Pauldrons | Sylvestris Dusksong, Hyjal Summit
+Back | Regent's Veil | Onyxia, Onyxia's Lair
+Chest | Breastplate of Glory | Tier set vendor: Loren Ravenlock
+Wrist | Armplates of Dominion | 
+Hands | Premier Champion's Mortarplate Gauntlets | PvP vendor: Lady Palanseer
+Waist | Shattering Star Girdle | Anara Chillwind, Hyjal Summit
+Legs | Legplates of Glory | Tier set vendor: Loren Ravenlock
+Feet | Sabatons of Glory | Tier set vendor: Loren Ravenlock
+Finger | Basaltus' Seal | Time-Lost Battalion, Hyjal Summit
+Finger | Warden's Signet of Vigilance | Reputation: The Watchers, Exalted
+Trinket | Onyxia Blood Talisman | Quest: For All To See
+Trinket | The Hanging Thread | Khalith the Dreadspinner, Barrow Deeps
+MainHand | Premier High Warlord's Blade | PvP vendor: Sergeant Thunderhorn
+OffHand | Force Reactive Disk | Crafted (Engineering)
+Ranged | Wraithfang Knives | Time-Lost Battalion, Hyjal Summit
+## paladin/holy | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/paladin/holy
+Head | Circlet of Preserved Moments | 
+Neck | Umbrinoth's Heart | Umbrinoth, Barrow Deeps
+Shoulder | Final Bloom Spaulders | Valdrus Blackthorne, Hyjal Summit
+Back | Drape of the Black March | Umbrinoth, Barrow Deeps
+Chest | Gloomhide Chestguard | Old Gloomlurker, Hyjal Summit
+Wrist | Shackles of Lost Sisters | Kathris the Haunted, Hyjal Summit
+Hands | Hands of the Ancestors | Elder Tangleclaw, Barrow Deeps
+Waist | Girdle of Living Granite | Time-Lost Battalion, Hyjal Summit
+Legs | Chaps of Faded Reverie | Nythus the Dreambound, Hyjal Summit
+Feet | Broodweaver's Sabatons | Khalith the Dreadspinner, Barrow Deeps
+Finger | Astraea's Promise | Time-Lost Battalion, Hyjal Summit
+Finger | Darkened Apotheosis Signet | Valdrus Blackthorne, Hyjal Summit
+Trinket | Second Wind | Golem Lord Argelmach, Blackrock Depths
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak
+MainHand | Felbrand | 
+OffHand | Lei of the Lifegiver | Reputation vendor (Alliance: Gaelden Hammersmith)
+Ranged | Libram of Infusion | Crafted (Enchanting)
+## paladin/protection | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/paladin/protection
+Head | Justice Greathelm | Tier set vendor: Loren Ravenlock
+Neck | Great Bear's Mark | Elder Minderel, Hyjal Summit
+Shoulder | Thundercrest Pauldrons | Sylvestris Dusksong, Hyjal Summit
+Back | Regent's Veil | Onyxia, Onyxia's Lair
+Chest | Justice Chestguard | Tier set vendor: Loren Ravenlock
+Wrist | Dream Prison Shackles | Nythus the Dreambound, Hyjal Summit
+Hands | Justice Handguards | Tier set vendor: Loren Ravenlock
+Waist | Fallen World Girdle | 
+Legs | Legguards of the Last Stand | Time-Lost Battalion, Hyjal Summit
+Feet | Justice Sabatons | Tier set vendor: Loren Ravenlock
+Finger | Basaltus' Seal | Time-Lost Battalion, Hyjal Summit
+Finger | Warden's Signet of Vigilance | Reputation: The Watchers, Exalted
+Trinket | Onyxia Blood Talisman | Quest: For All To See
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+MainHand | Sageblade | Crafted (Blacksmithing)
+OffHand | Force Reactive Disk | Crafted (Engineering)
+Ranged | Libram of Fervor | World drop
+## paladin/retribution | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/paladin/retribution
+Head | Thaloruun, Crown of the Wild King | Valdrus Blackthorne, Hyjal Summit
+Neck | Locket of Forbidden Love | 
+Shoulder | Pauldrons of Shattered Summits | 
+Back | Cloak of the Unerring | Tracker Stillwind, Hyjal Summit
+Chest | Warplate of Burden | Nythus the Dreambound, Hyjal Summit
+Wrist | Destructive Bindings | 
+Hands | Talons of the Iron Raven | 
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Mortal King Legguards | Valdrus Blackthorne, Hyjal Summit
+Feet | Direclaw Greaves | Council of Thorns, Hyjal Summit
+Finger | Band of Fallen Ambition | Valdrus Blackthorne, Hyjal Summit
+Finger | Ring of Violet Diamonds | Amethrax, Barrow Deeps
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+Trinket | Darkmoon Card: Maelstrom | Darkmoon Faire (Elementals Deck)
+TwoHand | Wyr'raendor, the Rotcleaver | Ancient of Decay, Hyjal Summit
+Ranged | Libram of Fervor | World drop
+## hunter/beast-mastery | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/hunter/beast-mastery
+Head | Wildstalker's Helm | Tier set vendor: Loren Ravenlock
+Neck | Locket of Forbidden Love | 
+Shoulder | Wildstalker's Spaulders | Tier set vendor: Loren Ravenlock
+Back | Omenfur Pelt | Elder Tangleclaw, Barrow Deeps
+Chest | Wildstalker's Breastplate | Tier set vendor: Loren Ravenlock
+Wrist | Kindred Bands | Sylvestris Dusksong, Hyjal Summit
+Hands | Wildstalker's Gauntlets | Tier set vendor: Loren Ravenlock
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Leggings of Borrowed Flesh | Gharalis the Abyssal, Hyjal Summit
+Feet | Wildstalker's Greaves | Tier set vendor: Loren Ravenlock
+Finger | Band of Fallen Ambition | Valdrus Blackthorne, Hyjal Summit
+Finger | Loop of Lingering Echoes | Gharalis the Abyssal, Hyjal Summit
+Trinket | Rune of the Guard Captain | Quest: Job Opening: Guard Captain of Revantusk Village (Horde)
+Trinket | Blackhand's Breadth | Quest: For The Horde!
+TwoHand | Blackmaw Chopper | Elder Tangleclaw, Barrow Deeps
+Ranged | Premier High Warlord's Recurve | PvP vendor: Sergeant Thunderhorn
+## hunter/marksmanship | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/hunter/marksmanship
+Head | Black Dragonscale Helm | Crafted (Leatherworking)
+Neck | Locket of Forbidden Love | 
+Shoulder | Wildstalker's Spaulders | Tier set vendor: Loren Ravenlock
+Back | Phantom Commander Cloak | Time-Lost Battalion, Hyjal Summit
+Chest | Dawn Armor | Crafted (Leatherworking)
+Wrist | Kindred Bands | Sylvestris Dusksong, Hyjal Summit
+Hands | Longwatch Handguards | Bandalar, Hyjal Summit
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Leggings of Borrowed Flesh | Gharalis the Abyssal, Hyjal Summit
+Feet | Wildstalker's Greaves | Tier set vendor: Loren Ravenlock
+Finger | Band of Fallen Ambition | Valdrus Blackthorne, Hyjal Summit
+Finger | Loop of Lingering Echoes | Gharalis the Abyssal, Hyjal Summit
+Trinket | Cleansed Vilebranch Medallion | Quest: Saving Sharpbeak
+Trinket | Blackhand's Breadth | Quest: For The Horde!
+TwoHand | Blackmaw Chopper | Elder Tangleclaw, Barrow Deeps
+Ranged | Featherstorm Longbow | Sylvestris Dusksong, Hyjal Summit
+## hunter/survival | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/hunter/survival
+Head | Thaloruun, Crown of the Wild King | Valdrus Blackthorne, Hyjal Summit
+Neck | Locket of Forbidden Love | 
+Shoulder | Wildstalker's Spaulders | Tier set vendor: Loren Ravenlock
+Back | Eskhandar's Pelt | Chillhowl, Barrow Deeps
+Chest | Scarletfang Vest | Khalith the Dreadspinner, Barrow Deeps
+Wrist | Destructive Bindings | 
+Hands | Wildstalker's Gauntlets | Tier set vendor: Loren Ravenlock
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Wildstalker's Legguards | Tier set vendor: Loren Ravenlock
+Feet | Wildstalker's Greaves | Tier set vendor: Loren Ravenlock
+Finger | Loop of Lingering Echoes | Gharalis the Abyssal, Hyjal Summit
+Finger | The Uncertain Circle | 
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+Trinket | Highborne Research Tablet | Quest: Your Final Reward
+MainHand | Deathbringer | Onyxia, Onyxia's Lair – dual-wield option
+OffHand | Eskhandar's Left Claw | Bandalar, Hyjal Summit – dual-wield option
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## rogue/assassination | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/rogue/assassination
+Head | Thaloruun, Crown of the Wild King | Valdrus Blackthorne, Hyjal Summit
+Neck | Locket of Forbidden Love | 
+Shoulder | Grimstitch Spaulders | Tier set vendor: Loren Ravenlock
+Back | Eskhandar's Pelt | Chillhowl, Barrow Deeps
+Chest | Grimstitch Chestpiece | Tier set vendor: Loren Ravenlock
+Wrist | Destructive Bindings | 
+Hands | Grimstitch Gloves | Tier set vendor: Loren Ravenlock
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Grimstitch Pants | Tier set vendor: Loren Ravenlock
+Feet | Grimstitch Boots | Tier set vendor: Loren Ravenlock
+Finger | Band of Fallen Ambition | Valdrus Blackthorne, Hyjal Summit
+Finger | Loop of Lingering Echoes | Gharalis the Abyssal, Hyjal Summit
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+Trinket | Darkmoon Card: Maelstrom | Darkmoon Faire (Elementals Deck)
+MainHand | Secare'alas, Edge of Shattering Skies | Nythus the Dreambound, Hyjal Summit
+OffHand | Premier High Warlord's Razor | PvP vendor: Sergeant Thunderhorn
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## rogue/combat | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/rogue/combat
+Head | Thaloruun, Crown of the Wild King | Valdrus Blackthorne, Hyjal Summit
+Neck | Locket of Forbidden Love | 
+Shoulder | Grimstitch Spaulders | Tier set vendor: Loren Ravenlock
+Back | Eskhandar's Pelt | Chillhowl, Barrow Deeps
+Chest | Grimstitch Chestpiece | Tier set vendor: Loren Ravenlock
+Wrist | Destructive Bindings | 
+Hands | Grimstitch Gloves | Tier set vendor: Loren Ravenlock
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Grimstitch Pants | Tier set vendor: Loren Ravenlock
+Feet | Grimstitch Boots | Tier set vendor: Loren Ravenlock
+Finger | Band of Fallen Ambition | Valdrus Blackthorne, Hyjal Summit
+Finger | Loop of Lingering Echoes | Gharalis the Abyssal, Hyjal Summit
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+Trinket | Darkmoon Card: Maelstrom | Darkmoon Faire (Elementals Deck)
+MainHand | Deathbringer | Onyxia, Onyxia's Lair
+OffHand | Rumination | Time-Lost Battalion, Hyjal Summit
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## rogue/subtlety | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/rogue/subtlety
+Head | Thaloruun, Crown of the Wild King | Valdrus Blackthorne, Hyjal Summit
+Neck | Locket of Forbidden Love | 
+Shoulder | Grimstitch Spaulders | Tier set vendor: Loren Ravenlock
+Back | Phantom Commander Cloak | Time-Lost Battalion, Hyjal Summit
+Chest | Grimstitch Chestpiece | Tier set vendor: Loren Ravenlock
+Wrist | Destructive Bindings | 
+Hands | Grimstitch Gloves | Tier set vendor: Loren Ravenlock
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Grimstitch Pants | Tier set vendor: Loren Ravenlock
+Feet | Grimstitch Boots | Tier set vendor: Loren Ravenlock
+Finger | Band of Fallen Ambition | Valdrus Blackthorne, Hyjal Summit
+Finger | Loop of Lingering Echoes | Gharalis the Abyssal, Hyjal Summit
+Trinket | Rune of the Guard Captain | Quest: Job Opening: Guard Captain of Revantusk Village (Horde)
+Trinket | Darkmoon Card: Maelstrom | Darkmoon Faire (Elementals Deck)
+MainHand | Deathbringer | Onyxia, Onyxia's Lair
+OffHand | Quel'Shalla, the Perfect Darkness | 
+Ranged | Crystalstring Hornbow | Chillhowl, Barrow Deeps
+## priest/discipline | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/priest/discipline
+Head | Circlet of Preserved Moments | 
+Neck | Umbrinoth's Heart | Umbrinoth, Barrow Deeps
+Shoulder | Pauldrons of Conviction | Tier set vendor: Loren Ravenlock
+Back | Shroud of Vitality | Elder Minderel, Hyjal Summit
+Chest | Robes of Conviction | Tier set vendor: Loren Ravenlock
+Wrist | Shackles of Lost Sisters | Kathris the Haunted, Hyjal Summit
+Hands | Handguards of Conviction | Tier set vendor: Loren Ravenlock
+Waist | Belt of Restorative Gales | Sylvestris Dusksong, Hyjal Summit
+Legs | Leggings of Conviction | Tier set vendor: Loren Ravenlock
+Feet | Boots of Conviction | Tier set vendor: Loren Ravenlock
+Finger | Astraea's Promise | Time-Lost Battalion, Hyjal Summit
+Finger | Warden's Signet of Resolve | Reputation: The Watchers, Exalted
+Trinket | Second Wind | Golem Lord Argelmach, Blackrock Depths
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+TwoHand | Gallowsbough | Khalith the Dreadspinner, Barrow Deeps
+Ranged | Sorrow's Reflection | Well of Sorrow, Barrow Deeps
+## priest/holy | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/priest/holy
+Head | Circlet of Preserved Moments | 
+Neck | Umbrinoth's Heart | Umbrinoth, Barrow Deeps
+Shoulder | Pauldrons of Conviction | Tier set vendor: Loren Ravenlock
+Back | Shroud of Vitality | Elder Minderel, Hyjal Summit
+Chest | Robes of Conviction | Tier set vendor: Loren Ravenlock
+Wrist | Shackles of Lost Sisters | Kathris the Haunted, Hyjal Summit
+Hands | Handguards of Conviction | Tier set vendor: Loren Ravenlock
+Waist | Belt of Restorative Gales | Sylvestris Dusksong, Hyjal Summit
+Legs | Leggings of Conviction | Tier set vendor: Loren Ravenlock
+Feet | Boots of Conviction | Tier set vendor: Loren Ravenlock
+Finger | Astraea's Promise | Time-Lost Battalion, Hyjal Summit
+Finger | Warden's Signet of Resolve | Reputation: The Watchers, Exalted
+Trinket | Second Wind | Golem Lord Argelmach, Blackrock Depths
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+MainHand | Matron's Call | Onyxia, Onyxia's Lair
+OffHand | Lei of the Lifegiver | Reputation vendor (Alliance: Gaelden Hammersmith)
+Ranged | Torch of Light | Crafted (Enchanting)
+## priest/shadow | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/priest/shadow
+Head | Crown of the Hollow Queen | Chillhowl, Barrow Deeps
+Neck | Shockseed Amulet | Sylvestris Dusksong, Hyjal Summit
+Shoulder | Deepburn Mantle | 
+Back | Decayer's Drape | Ancient of Decay, Hyjal Summit
+Chest | Vest of Unshackled Beasts | Elder Minderel, Hyjal Summit
+Wrist | Bracers of the Unmade King | Valdrus Blackthorne, Hyjal Summit
+Hands | Gloves of Distant Self | 
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Leggings of Overwhelming Power | Well of Sorrow, Barrow Deeps
+Feet | Shriekstep Slippers | Kathris the Haunted, Hyjal Summit
+Finger | Signet of Darkhallow | 
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | Rune of Perfection | Vendor (Alliance): Illiyana Moonblaze
+Trinket | Jewel of the Guard Captain | Quest: Job Opening: Guard Captain of Revantusk Village (Horde)
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## shaman/elemental | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/shaman/elemental
+Head | Starsong Circlet | Council of Thorns, Hyjal Summit
+Neck | King's Covenant | Valdrus Blackthorne, Hyjal Summit
+Shoulder | Deepburn Mantle | 
+Back | Decayer's Drape | Ancient of Decay, Hyjal Summit
+Chest | Robe of Withered Boughs | Ancient of Decay, Hyjal Summit
+Wrist | Vambraces of Echoing Stone | Amethrax, Barrow Deeps
+Hands | Legionmaster's Handgrips | 
+Waist | Waistband of Ala'ro | Elder Minderel, Hyjal Summit
+Legs | Miststalker Leggings | Old Gloomlurker, Hyjal Summit
+Feet | Phasewalkers | Anara Chillwind, Hyjal Summit
+Finger | Signet of Darkhallow | 
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+Trinket | Jewel of the Guard Captain | Quest: Job Opening: Guard Captain of Revantusk Village (Horde)
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Totem of the Storm | World drop
+## shaman/enhancement | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/shaman/enhancement
+Head | Thaloruun, Crown of the Wild King | Valdrus Blackthorne, Hyjal Summit
+Neck | King's Covenant | Valdrus Blackthorne, Hyjal Summit
+Shoulder | Spiritcaller Spaulders | Tier set vendor: Loren Ravenlock
+Back | Astral Veil | Time-Lost Battalion, Hyjal Summit
+Chest | Spiritcaller Armor | Tier set vendor: Loren Ravenlock
+Wrist | Destructive Bindings | 
+Hands | Spiritcaller Grips | Tier set vendor: Loren Ravenlock
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Spiritcaller Leggings | Tier set vendor: Loren Ravenlock
+Feet | Spiritcaller Treads | Tier set vendor: Loren Ravenlock
+Finger | Band of Fallen Ambition | Valdrus Blackthorne, Hyjal Summit
+Finger | Ring of Violet Diamonds | Amethrax, Barrow Deeps
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+Trinket | Darkmoon Card: Maelstrom | Darkmoon Faire (Elementals Deck)
+TwoHand | Wyr'raendor, the Rotcleaver | Ancient of Decay, Hyjal Summit
+Ranged | Totem of the Maelstrom | Vendor: Pix Xizzix, Booty Bay
+## shaman/restoration | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/shaman/restoration
+Head | Circlet of Preserved Moments | 
+Neck | Umbrinoth's Heart | Umbrinoth, Barrow Deeps
+Shoulder | Final Bloom Spaulders | Valdrus Blackthorne, Hyjal Summit
+Back | Shroud of Vitality | Elder Minderel, Hyjal Summit
+Chest | Gloomhide Chestguard | Old Gloomlurker, Hyjal Summit
+Wrist | Shackles of Lost Sisters | Kathris the Haunted, Hyjal Summit
+Hands | Hands of the Ancestors | Elder Tangleclaw, Barrow Deeps
+Waist | Belt of Restorative Gales | Sylvestris Dusksong, Hyjal Summit
+Legs | Chaps of Faded Reverie | Nythus the Dreambound, Hyjal Summit
+Feet | Footpads of the Sisterhood | Council of Thorns, Hyjal Summit
+Finger | Astraea's Promise | Time-Lost Battalion, Hyjal Summit
+Finger | Warden's Signet of Resolve | Reputation: The Watchers, Exalted
+Trinket | Second Wind | Golem Lord Argelmach, Blackrock Depths
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+TwoHand | Gallowsbough | Khalith the Dreadspinner, Barrow Deeps
+Ranged | Totem of Urgency | Crafted
+## mage/arcane | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/mage/arcane
+Head | Manaflare Crown | Tier set vendor: Loren Ravenlock
+Neck | King's Covenant | Valdrus Blackthorne, Hyjal Summit
+Shoulder | Manaflare Mantle | Tier set vendor: Loren Ravenlock
+Back | Astral Veil | Time-Lost Battalion, Hyjal Summit
+Chest | Manaflare Robes | Tier set vendor: Loren Ravenlock
+Wrist | Bracers of the Unmade King | Valdrus Blackthorne, Hyjal Summit
+Hands | Manaflare Gloves | Tier set vendor: Loren Ravenlock
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Moonscribe Trousers | Time-Lost Battalion, Hyjal Summit
+Feet | Manaflare Boots | Tier set vendor: Loren Ravenlock
+Finger | Signet of Darkhallow | 
+Finger | Channeler's Ring | Vendor: Pix Xizzix, Booty Bay (75 Tarnished Undermine Reals)
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## mage/fire | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/mage/fire
+Head | Manaflare Crown | Tier set vendor: Loren Ravenlock
+Neck | King's Covenant | Valdrus Blackthorne, Hyjal Summit
+Shoulder | Deepburn Mantle | 
+Back | Decayer's Drape | Ancient of Decay, Hyjal Summit
+Chest | Manaflare Robes | Tier set vendor: Loren Ravenlock
+Wrist | Black Court Bindings | Onyxia, Onyxia's Lair
+Hands | Gloves of Distant Self | 
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Manaflare Pants | Tier set vendor: Loren Ravenlock
+Feet | Manaflare Boots | Tier set vendor: Loren Ravenlock
+Finger | Signet of Darkhallow | 
+Finger | Channeler's Ring | Vendor: Pix Xizzix, Booty Bay
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak
+TwoHand | Key to the Kingdom | Onyxia, Onyxia's Lair
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## mage/frost | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/mage/frost
+Head | Manaflare Crown | Tier set vendor: Loren Ravenlock
+Neck | Shockseed Amulet | Sylvestris Dusksong, Hyjal Summit
+Shoulder | Manaflare Mantle | Tier set vendor: Loren Ravenlock
+Back | Cloak of Wild Majesty | Valdrus Blackthorne, Hyjal Summit
+Chest | Robe of the Archmage | Crafted (Tailoring)
+Wrist | Bracers of the Unmade King | Valdrus Blackthorne, Hyjal Summit
+Hands | Manaflare Gloves | Tier set vendor: Loren Ravenlock
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Manaflare Pants | Tier set vendor: Loren Ravenlock
+Feet | Manaflare Boots | Tier set vendor: Loren Ravenlock
+Finger | Signet of Darkhallow | 
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak
+Trinket | Rune of Perfection | Vendor (Alliance): Illiyana Moonblaze
+TwoHand | Key to the Kingdom | Onyxia, Onyxia's Lair
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## warlock/affliction | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/warlock/affliction
+Head | Tempestwing Circlet | Sylvestris Dusksong, Hyjal Summit
+Neck | King's Covenant | Valdrus Blackthorne, Hyjal Summit
+Shoulder | Deepburn Mantle | 
+Back | Astral Veil | Time-Lost Battalion, Hyjal Summit
+Chest | Robe of the Void | Crafted (Tailoring)
+Wrist | Dryad's Wrist Bindings | Reputation vendor (Alliance: Illiyana Moonblaze)
+Hands | Gloves of Distant Self | 
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Leggings of Overwhelming Power | Well of Sorrow, Barrow Deeps
+Feet | Shriekstep Slippers | Kathris the Haunted, Hyjal Summit
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Finger | Signet of Darkhallow | 
+Trinket | Jewel of the Guard Captain | Quest: Job Opening: Guard Captain of Revantusk Village (Horde)
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## warlock/destruction | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/warlock/destruction
+Head | Demonheart Skullcap | Tier set vendor: Loren Ravenlock
+Neck | King's Covenant | Valdrus Blackthorne, Hyjal Summit
+Shoulder | Demonheart Spaulders | Tier set vendor: Loren Ravenlock
+Back | Decayer's Drape | Ancient of Decay, Hyjal Summit
+Chest | Demonheart Robes | Tier set vendor: Loren Ravenlock
+Wrist | Bracers of the Unmade King | 
+Hands | Gloves of Distant Self | 
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Demonheart Leggings | Tier set vendor: Loren Ravenlock
+Feet | Demonheart Boots | Tier set vendor: Loren Ravenlock
+Finger | Signet of Darkhallow | 
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | Jewel of the Guard Captain | Quest: Job Opening: Guard Captain of Revantusk Village (Horde)
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit
+## druid/balance | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/druid/balance
+Head | Starsong Circlet | Council of Thorns, Hyjal Summit
+Neck | King's Covenant | Valdrus Blackthorne, Hyjal Summit
+Shoulder | Deepburn Mantle | 
+Back | Decayer's Drape | Ancient of Decay, Hyjal Summit
+Chest | Robe of Withered Boughs | Ancient of Decay, Hyjal Summit
+Wrist | Bracers of the Unmade King | Valdrus Blackthorne, Hyjal Summit
+Hands | Songwood Grasps | 
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Miststalker Leggings | Old Gloomlurker, Hyjal Summit
+Feet | Footpads of Secret Trysts | 
+Finger | Signet of Darkhallow | 
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak
+Trinket | Prism of Duality | Anara Chillwind, Hyjal Summit
+TwoHand | Soulrip Staff | Kathris the Haunted, Hyjal Summit
+Ranged | Swarming Idol | Vendor: Pix Xizzix, Booty Bay (50 Tarnished Undermine Reals)
+## druid/feral#cat | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/druid/feral-cat
+Head | Thaloruun, Crown of the Wild King | Valdrus Blackthorne, Hyjal Summit
+Neck | Locket of Forbidden Love | 
+Shoulder | Theramore Pauldrons | Reputation vendor: Bryanna Embreeze, Exalted
+Back | Phantom Commander Cloak | Time-Lost Battalion, Hyjal Summit
+Chest | Vest of the Lightless Sky | Bandalar, Hyjal Summit
+Wrist | Destructive Bindings | 
+Hands | Gloves of Stolen Divinity | Valdrus Blackthorne, Hyjal Summit
+Waist | Moonsplitter Cord | Anara Chillwind, Hyjal Summit
+Legs | Dusksong Dungarees | Sylvestris Dusksong, Hyjal Summit
+Feet | Stillwater Striders | Well of Sorrow, Barrow Deeps
+Finger | Band of Fallen Ambition | Valdrus Blackthorne, Hyjal Summit
+Finger | The Uncertain Circle | 
+Trinket | Cleansed Vilebranch Medallion | Quest: Saving Sharpbeak
+Trinket | Blackhand's Breadth | Quest: For The Horde!
+TwoHand | Sorlandris, Branch of a Thousand Shapes | Valdrus Blackthorne, Hyjal Summit
+Ranged | Idol of Primal Attraction | 
+## druid/feral#bear | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/druid/feral-tank
+Head | Premier Warlord's Dragonhide Helmet | PvP vendor: Lady Palanseer
+Neck | Gorget of Remorse | Nythus the Dreambound, Hyjal Summit
+Shoulder | Doomwarden Spaulders | 
+Back | Regent's Veil | Onyxia, Onyxia's Lair
+Chest | Premier Warlord's Dragonhide Hauberk | PvP vendor: Lady Palanseer
+Wrist | Destructive Bindings | 
+Hands | Talons of the Iron Raven | 
+Waist | Lover's Guile | 
+Legs | Greatbear Legguards | Elder Tangleclaw, Barrow Deeps
+Feet | Ashleaf Treads | Council of Thorns, Hyjal Summit
+Finger | Ring of Root and Star | Council of Thorns, Hyjal Summit
+Finger | Warden's Signet of Vigilance | Reputation: The Watchers, Exalted
+Trinket | Heart of Wyrmthalak | Overlord Wyrmthalak, Lower Blackrock Spire
+Trinket | Onyxia Blood Talisman | Quest: For All To See
+TwoHand | Halberd of Regret | Gharalis the Abyssal, Hyjal Summit
+Ranged | Idol of the Ursine Twins | Crafted
+## druid/restoration | updated=2026-12-28 | url=https://kovarel.com/wow-forever/bis/druid/restoration
+Head | Circlet of Preserved Moments | 
+Neck | Umbrinoth's Heart | Umbrinoth, Barrow Deeps
+Shoulder | Shoulders of the First Priestess | Anara Chillwind, Hyjal Summit
+Back | Shroud of Vitality | Elder Minderel, Hyjal Summit
+Chest | Robe of Unseen Whispers | Old Gloomlurker, Hyjal Summit
+Wrist | Shackles of Lost Sisters | Kathris the Haunted, Hyjal Summit
+Hands | Hands of the Ancestors | Elder Tangleclaw, Barrow Deeps
+Waist | Belt of Restorative Gales | Sylvestris Dusksong, Hyjal Summit
+Legs | Chaps of Faded Reverie | Nythus the Dreambound, Hyjal Summit
+Feet | Footpads of the Sisterhood | Council of Thorns, Hyjal Summit
+Finger | Astraea's Promise | Time-Lost Battalion, Hyjal Summit
+Finger | Warden's Signet of Resolve | Reputation: The Watchers, Exalted
+Trinket | Second Wind | Golem Lord Argelmach, Blackrock Depths
+Trinket | Burst of Knowledge | Ambassador Flamelash, Blackrock Depths
+MainHand | Matron's Call | Onyxia, Onyxia's Lair
+OffHand | Lei of the Lifegiver | Reputation vendor (Alliance: Gaelden Hammersmith)
+Ranged | Idol of Swiftness | Crafted (Enchanting)
+## warlock/demonology | updated=2026-12-12 | url=https://kovarel.com/wow-forever/bis/warlock/demonology
+Head | Demonheart Skullcap | Tier set vendor: Loren Ravenlock
+Neck | King's Covenant | 
+Shoulder | Demonheart Spaulders | Tier set vendor: Loren Ravenlock
+Back | Astral Veil | Time-Lost Battalion, Hyjal Summit
+Chest | Demonheart Robes | Tier set vendor: Loren Ravenlock
+Wrist | Dryad's Wrist Bindings | Reputation vendor (Alliance: Illiyana Moonblaze)
+Hands | Demonheart Gloves | Tier set vendor: Loren Ravenlock
+Waist | Belt of the Archmage | Crafted (Tailoring)
+Legs | Demonheart Leggings | Tier set vendor: Loren Ravenlock
+Feet | Shriekstep Slippers | 
+Finger | Band of the Bound Wyrm | 
+Finger | Warden's Signet of Brilliance | Reputation: The Watchers, Exalted
+Trinket | Cleansed Vilebranch Icon | Quest: Saving Sharpbeak
+Trinket | Weakness Analyzer | Vendor: Pix Xizzix, Booty Bay (125 Tarnished Undermine Reals)
+MainHand | Sageblade | Crafted (Blacksmithing)
+OffHand | Therazane's Touch | Reputation vendor (Alliance: Gaelden Hammersmith)
+Ranged | Wand of Forgotten Wails | Old Gloomlurker, Hyjal Summit

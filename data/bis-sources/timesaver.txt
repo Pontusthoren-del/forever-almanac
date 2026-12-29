@@ -1,0 +1,472 @@
+# source: Timesaver – WoW Forever Pre-Raid BiS (stat-weight engine; Alliance table; source type only)
+# tier: community-data
+## warrior/arms | updated=2026-12-19 | url=https://timesaver.gg/tools/wow-forever/bis/warrior
+Head | Lionheart Helm | Crafted
+Neck | Beads of Ogre Might | Quest
+Shoulder | Truestrike Shoulders | Dungeon
+Back | Cape of the Black Baron | Dungeon
+Chest | Breastplate of Bloodthirst | Quest
+Wrist | Battleborn Armbraces | Dungeon
+Hands | Voone's Vice Grips | Quest
+Waist | Brigam Girdle | Dungeon
+Legs | Titanic Leggings | Crafted
+Feet | Bloodmail Boots | Dungeon
+Finger | Blackstone Ring | Dungeon
+Finger | Tarnished Elven Ring | Dungeon
+Trinket | Smolderweb's Eye | Dungeon
+Trinket | Cleansed Vilebranch Medallion | Quest
+TwoHand | Forest Defender's Axe | Crafted
+Ranged | Satyr's Bow | Dungeon
+## warrior/fury | updated=2026-12-19 | url=https://timesaver.gg/tools/wow-forever/bis/warrior
+Head | Lionheart Helm | Crafted
+Neck | Beads of Ogre Might | Quest
+Shoulder | Truestrike Shoulders | Dungeon
+Back | Cape of the Black Baron | Dungeon
+Chest | Breastplate of Bloodthirst | Quest
+Wrist | Battleborn Armbraces | Dungeon
+Hands | Voone's Vice Grips | Quest
+Waist | Brigam Girdle | Dungeon
+Legs | Titanic Leggings | Crafted
+Feet | Bloodmail Boots | Dungeon
+Finger | Blackstone Ring | Dungeon
+Finger | Tarnished Elven Ring | Dungeon
+Trinket | Smolderweb's Eye | Dungeon
+Trinket | Cleansed Vilebranch Medallion | Quest
+MainHand | Persuader | Crafted
+OffHand | Ironwood Blade | Crafted
+Ranged | Satyr's Bow | Dungeon
+## warrior/protection | updated=2026-12-19 | url=https://timesaver.gg/tools/wow-forever/bis/warrior
+Head | Lionheart Helm | Crafted
+Neck | Horn of Ve'han | Quest
+Shoulder | Lightforge Spaulders | Dungeon
+Back | Shifting Cloak | Crafted
+Chest | Breastplate of Bloodthirst | Quest
+Wrist | Spike Crested Bracers | Dungeon
+Hands | Voone's Vice Grips | Quest
+Waist | Brigam Girdle | Dungeon
+Legs | Titanic Leggings | Crafted
+Feet | Greaves of Glory | Crafted
+Finger | Blackstone Ring | Dungeon
+Finger | Venomvessel Ring | Dungeon
+Trinket | Smolderweb's Eye | Dungeon
+Trinket | Cleansed Vilebranch Medallion | Quest
+MainHand | Greenhammer | Crafted
+OffHand | Evergreen Shield | Crafted
+Ranged | Satyr's Bow | Dungeon
+## paladin/holy | updated=2026-12-19 | url=https://timesaver.gg/tools/wow-forever/bis/paladin
+Head | Living Crown | Crafted
+Neck | Animated Chain Necklace | Dungeon
+Shoulder | Dawnbringer Shoulders | Crafted
+Back | Hide of the Wild | Crafted
+Chest | Breastplate of Salvation | Crafted
+Wrist | Loomguard Armbraces | Dungeon
+Hands | Harmonious Gauntlets | Dungeon
+Waist | Eyestalk Cord | Dungeon
+Legs | Martyr's Legplates | Crafted
+Feet | Broodwatcher's Treaders | Crafted
+Finger | Fordring's Seal | Quest
+Finger | Band of Mending | Dungeon
+Trinket | Royal Seal of Eldre'Thalas | Quest
+Trinket | Sanctified Orb | Quest
+MainHand | Hammer of Revitalization | Dungeon
+OffHand | Evergreen Shield | Crafted
+## paladin/protection | updated=2026-12-19 | url=https://timesaver.gg/tools/wow-forever/bis/paladin
+Head | Stalwart Helm | Crafted
+Neck | Horn of Ve'han | Quest
+Shoulder | Justice Pauldrons | Crafted
+Back | Fel Cape | Crafted
+Chest | Breastplate of the Chromatic Flight | Quest
+Wrist | Vigorsteel Vambraces | Dungeon
+Hands | Justice Gauntlets | Crafted
+Waist | Brigam Girdle | Dungeon
+Legs | Justice Legguards | Crafted
+Feet | Depleted Thorium Sabatons | Crafted
+Finger | Rune Band of Wizardry | Dungeon
+Finger | Venomvessel Ring | Dungeon
+Trinket | Smolderweb's Eye | Dungeon
+Trinket | Frozen Heart of the Mountain | Crafted
+MainHand | Sageblade | Crafted
+OffHand | Evergreen Shield | Crafted
+## paladin/retribution | updated=2026-12-19 | url=https://timesaver.gg/tools/wow-forever/bis/paladin
+Head | Lionheart Helm | Crafted
+Neck | Beads of Ogre Might | Quest
+Shoulder | Justice Spaulders | Crafted
+Back | Cape of the Black Baron | Dungeon
+Chest | Breastplate of Bloodthirst | Quest
+Wrist | Battleborn Armbraces | Dungeon
+Hands | Justice Gauntlets | Crafted
+Waist | Brigam Girdle | Dungeon
+Legs | Titanic Leggings | Crafted
+Feet | Bloodmail Boots | Dungeon
+Finger | Blackstone Ring | Dungeon
+Finger | Rune Band of Wizardry | Dungeon
+Trinket | Smolderweb's Eye | Dungeon
+Trinket | Cleansed Vilebranch Medallion | Quest
+TwoHand | Forest Defender's Axe | Crafted
+## priest/discipline | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/priest
+Head | Mooncloth Circlet | Crafted
+Neck | Animated Chain Necklace | Dungeon
+Shoulder | Pauldrons of Conviction | Crafted
+Back | Hide of the Wild | Crafted
+Chest | Truefaith Vestments | Crafted
+Wrist | Nethergeld Cuffs | Crafted
+Hands | Mooncloth Gloves | Crafted
+Waist | Wisdom of the Timbermaw | Crafted
+Legs | Leggings of Conviction | Crafted
+Feet | Swarmtender's Footpads | Crafted
+Finger | Fordring's Seal | Quest
+Finger | Band of Mending | Dungeon
+Trinket | Royal Seal of Eldre'Thalas | Quest
+Trinket | Second Wind | Dungeon
+MainHand | Gift of the Elven Magi | Dungeon
+OffHand | Tome of Divine Right | Dungeon
+Ranged | Torch of Light | Crafted
+## priest/holy | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/priest
+Head | Mooncloth Circlet | Crafted
+Neck | Animated Chain Necklace | Dungeon
+Shoulder | Pauldrons of Conviction | Crafted
+Back | Hide of the Wild | Crafted
+Chest | Truefaith Vestments | Crafted
+Wrist | Nethergeld Cuffs | Crafted
+Hands | Mooncloth Gloves | Crafted
+Waist | Wisdom of the Timbermaw | Crafted
+Legs | Padre's Trousers | Dungeon
+Feet | Swarmtender's Footpads | Crafted
+Finger | Fordring's Seal | Quest
+Finger | Band of Mending | Dungeon
+Trinket | Royal Seal of Eldre'Thalas | Quest
+Trinket | Second Wind | Dungeon
+MainHand | Gift of the Elven Magi | Dungeon
+OffHand | Tome of Divine Right | Dungeon
+Ranged | Torch of Light | Crafted
+## priest/shadow | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/priest
+Head | Spellweaver's Turban | Dungeon
+Neck | Orb of the Darkmoon | Quest
+Shoulder | Mantle of Conviction | Crafted
+Back | Fel Cape | Crafted
+Chest | Robes of Dark Summons | Dungeon
+Wrist | Sublime Wristguards | Dungeon
+Hands | Felcloth Gloves | Crafted
+Waist | Belt of the Archmage | Crafted
+Legs | Leggings of Torment | Dungeon
+Feet | Treads of Conviction | Crafted
+Finger | Rune Band of Wizardry | Dungeon
+Finger | Don Mauricio's Band of Domination | Dungeon
+Trinket | Cleansed Vilebranch Icon | Quest
+Trinket | Smolderweb's Eye | Dungeon
+MainHand | Blade of the New Moon | Dungeon
+OffHand | Book of the Dead | Dungeon
+Ranged | Torch of Light | Crafted
+## shaman/elemental | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/shaman
+Head | Blue Dragonscale Helm | Crafted
+Neck | Orb of the Darkmoon | Quest
+Shoulder | Spiritcaller Mantle | Crafted
+Back | Cloak of Earth and Sky | Crafted
+Chest | Tunic of the Crescent Moon | Dungeon
+Wrist | Brazecore Armguards | Dungeon
+Hands | Skyfury Gauntlets | Quest
+Waist | Barrage Girdle | Dungeon
+Legs | Ironfeather Leggings | Crafted
+Feet | Spiritcaller Boots | Crafted
+Finger | Rune Band of Wizardry | Dungeon
+Finger | Don Mauricio's Band of Domination | Dungeon
+Trinket | Cleansed Vilebranch Icon | Quest
+Trinket | Smolderweb's Eye | Dungeon
+MainHand | Mastersmith's Hammer | Dungeon
+OffHand | Draconian Aegis of the Legion | Dungeon
+## shaman/enhancement | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/shaman
+Head | Mask of the Unforgiven | Dungeon
+Neck | Beads of Ogre Might | Quest
+Shoulder | Truestrike Shoulders | Dungeon
+Back | Heliotrope Cloak | Dungeon
+Chest | Breastplate of Bloodthirst | Quest
+Wrist | Slashclaw Bracers | Dungeon
+Hands | Spiritcaller Grips | Crafted
+Waist | Might of the Timbermaw | Crafted
+Legs | Pristine Scorpid Leggings | Crafted
+Feet | Bloodmail Boots | Dungeon
+Finger | Blackstone Ring | Dungeon
+Finger | Ring of Demonic Guile | Dungeon
+Trinket | Cleansed Vilebranch Medallion | Quest
+Trinket | Smolderweb's Eye | Dungeon
+TwoHand | Forest Defender's Axe | Crafted
+## shaman/restoration | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/shaman
+Head | Living Crown | Crafted
+Neck | Animated Chain Necklace | Dungeon
+Shoulder | Eternity Pauldrons | Crafted
+Back | Hide of the Wild | Crafted
+Chest | Red Dragonscale Breastplate | Crafted
+Wrist | Loomguard Armbraces | Dungeon
+Hands | Harmonious Gauntlets | Dungeon
+Waist | Eyestalk Cord | Dungeon
+Legs | Legplates of the Chromatic Defier | Quest
+Feet | Spiritcaller Greaves | Crafted
+Finger | Fordring's Seal | Quest
+Finger | Band of Mending | Dungeon
+Trinket | Second Wind | Dungeon
+Trinket | Cleansed Vilebranch Icon | Quest
+MainHand | Gift of the Elven Magi | Dungeon
+OffHand | Evergreen Shield | Crafted
+## mage/arcane | updated=2026-12-19 | url=https://timesaver.gg/tools/wow-forever/bis/mage
+Head | Spellweaver's Turban | Dungeon
+Neck | Nacreous Shell Necklace | Dungeon
+Shoulder | Mantle of the Timbermaw | Crafted
+Back | Shroud of the Exile | Quest
+Chest | Robe of the Archmage | Crafted
+Wrist | Sublime Wristguards | Dungeon
+Hands | Manaflare Gloves | Crafted
+Waist | Belt of the Archmage | Crafted
+Legs | Skyshroud Leggings | Dungeon
+Feet | Manaflare Boots | Crafted
+Finger | Rune Band of Wizardry | Dungeon
+Finger | Don Mauricio's Band of Domination | Dungeon
+Trinket | Royal Seal of Eldre'Thalas | Quest
+Trinket | Cleansed Vilebranch Icon | Quest
+MainHand | Sageblade | Crafted
+OffHand | Obsidian Bauble | Dungeon
+Ranged | Torch of Light | Crafted
+## mage/fire | updated=2026-12-19 | url=https://timesaver.gg/tools/wow-forever/bis/mage
+Head | Spellweaver's Turban | Dungeon
+Neck | Orb of the Darkmoon | Quest
+Shoulder | Mantle of the Timbermaw | Crafted
+Back | Shroud of the Exile | Quest
+Chest | Robe of the Archmage | Crafted
+Wrist | Sublime Wristguards | Dungeon
+Hands | Gloves of Spell Mastery | Crafted
+Waist | Belt of the Archmage | Crafted
+Legs | Skyshroud Leggings | Dungeon
+Feet | Manaflare Boots | Crafted
+Finger | Rune Band of Wizardry | Dungeon
+Finger | Don Mauricio's Band of Domination | Dungeon
+Trinket | Cleansed Vilebranch Icon | Quest
+Trinket | Fire Ruby | Quest
+MainHand | Sageblade | Crafted
+OffHand | Obsidian Bauble | Dungeon
+Ranged | Torch of Light | Crafted
+## mage/frost | updated=2026-12-19 | url=https://timesaver.gg/tools/wow-forever/bis/mage
+Head | Spellweaver's Turban | Dungeon
+Neck | Orb of the Darkmoon | Quest
+Shoulder | Mantle of the Timbermaw | Crafted
+Back | Shroud of the Exile | Quest
+Chest | Robe of the Archmage | Crafted
+Wrist | Sublime Wristguards | Dungeon
+Hands | Manaflare Gloves | Crafted
+Waist | Belt of the Archmage | Crafted
+Legs | Skyshroud Leggings | Dungeon
+Feet | Manaflare Boots | Crafted
+Finger | Rune Band of Wizardry | Dungeon
+Finger | Don Mauricio's Band of Domination | Dungeon
+Trinket | Cleansed Vilebranch Icon | Quest
+Trinket | Smolderweb's Eye | Dungeon
+MainHand | Sageblade | Crafted
+OffHand | Obsidian Bauble | Dungeon
+Ranged | Torch of Light | Crafted
+## warlock/affliction | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/warlock
+Head | Spellweaver's Turban | Dungeon
+Neck | Orb of the Darkmoon | Quest
+Shoulder | Demonheart Spaulders | Crafted
+Back | Fel Cape | Crafted
+Chest | Robe of the Void | Crafted
+Wrist | Sublime Wristguards | Dungeon
+Hands | Felcloth Gloves | Crafted
+Waist | Belt of the Archmage | Crafted
+Legs | Demonheart Leggings | Crafted
+Feet | Demonheart Boots | Crafted
+Finger | Rune Band of Wizardry | Dungeon
+Finger | Jereman's Bauble | Quest
+Trinket | Royal Seal of Eldre'Thalas | Quest
+Trinket | Abyss Shard | Quest
+MainHand | Sageblade | Crafted
+OffHand | Book of the Dead | Dungeon
+Ranged | Torch of Light | Crafted
+## warlock/demonology | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/warlock
+Head | Spellweaver's Turban | Dungeon
+Neck | Orb of the Darkmoon | Quest
+Shoulder | Demonheart Spaulders | Crafted
+Back | Fel Cape | Crafted
+Chest | Robe of the Void | Crafted
+Wrist | Sublime Wristguards | Dungeon
+Hands | Demonheart Gloves | Crafted
+Waist | Belt of the Archmage | Crafted
+Legs | Demonheart Leggings | Crafted
+Feet | Demonheart Boots | Crafted
+Finger | Rune Band of Wizardry | Dungeon
+Finger | Jereman's Bauble | Quest
+Trinket | Royal Seal of Eldre'Thalas | Quest
+Trinket | Abyss Shard | Quest
+MainHand | Sageblade | Crafted
+OffHand | Tome of the Lost | Dungeon
+Ranged | Torch of Light | Crafted
+## warlock/destruction | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/warlock
+Head | Spellweaver's Turban | Dungeon
+Neck | Orb of the Darkmoon | Quest
+Shoulder | Demonheart Spaulders | Crafted
+Back | Shroud of the Exile | Quest
+Chest | Robe of the Void | Crafted
+Wrist | Sublime Wristguards | Dungeon
+Hands | Hands of Power | Dungeon
+Waist | Belt of the Archmage | Crafted
+Legs | Demonheart Leggings | Crafted
+Feet | Demonheart Boots | Crafted
+Finger | Rune Band of Wizardry | Dungeon
+Finger | Jereman's Bauble | Quest
+Trinket | Royal Seal of Eldre'Thalas | Quest
+Trinket | Abyss Shard | Quest
+MainHand | Sageblade | Crafted
+OffHand | Tome of the Lost | Dungeon
+Ranged | Torch of Light | Crafted
+## hunter/beast-mastery | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/hunter
+Head | Beastmaster's Cap | Vendor
+Neck | Beads of Ogre Might | Quest
+Shoulder | Truestrike Shoulders | Dungeon
+Back | Cape of the Black Baron | Dungeon
+Chest | Dawn Armor | Crafted
+Wrist | Slashclaw Bracers | Dungeon
+Hands | Trueaim Gauntlets | Dungeon
+Waist | Sash of the Grand Hunt | Dungeon
+Legs | Infernal Trickster Leggings | Dungeon
+Feet | Windreaver Greaves | Dungeon
+Finger | Tarnished Elven Ring | Dungeon
+Finger | Blackstone Ring | Dungeon
+Trinket | Cleansed Vilebranch Medallion | Quest
+Trinket | Smolderweb's Eye | Dungeon
+TwoHand | Legionite Glaive | Crafted
+Ranged | Core Marksman Rifle | Crafted
+## hunter/marksmanship | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/hunter
+Head | Beastmaster's Cap | Vendor
+Neck | Beads of Ogre Might | Quest
+Shoulder | Truestrike Shoulders | Dungeon
+Back | Cape of the Black Baron | Dungeon
+Chest | Dawn Armor | Crafted
+Wrist | Slashclaw Bracers | Dungeon
+Hands | Trueaim Gauntlets | Dungeon
+Waist | Sash of the Grand Hunt | Dungeon
+Legs | Infernal Trickster Leggings | Dungeon
+Feet | Windreaver Greaves | Dungeon
+Finger | Tarnished Elven Ring | Dungeon
+Finger | Blackstone Ring | Dungeon
+Trinket | Cleansed Vilebranch Medallion | Quest
+Trinket | Smolderweb's Eye | Dungeon
+TwoHand | Legionite Glaive | Crafted
+Ranged | Core Marksman Rifle | Crafted
+## hunter/survival | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/hunter
+Head | Beastmaster's Cap | Vendor
+Neck | Beads of Ogre Might | Quest
+Shoulder | Truestrike Shoulders | Dungeon
+Back | Cape of the Black Baron | Dungeon
+Chest | Dawn Armor | Crafted
+Wrist | Slashclaw Bracers | Dungeon
+Hands | Trueaim Gauntlets | Dungeon
+Waist | Sash of the Grand Hunt | Dungeon
+Legs | Infernal Trickster Leggings | Dungeon
+Feet | Windreaver Greaves | Dungeon
+Finger | Tarnished Elven Ring | Dungeon
+Finger | Blackstone Ring | Dungeon
+Trinket | Cleansed Vilebranch Medallion | Quest
+Trinket | Smolderweb's Eye | Dungeon
+TwoHand | Legionite Glaive | Crafted
+Ranged | Core Marksman Rifle | Crafted
+## rogue/assassination | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/rogue
+Head | Mask of the Unforgiven | Dungeon
+Neck | Beads of Ogre Might | Quest
+Shoulder | Truestrike Shoulders | Dungeon
+Back | Cape of the Black Baron | Dungeon
+Chest | Dawn Armor | Crafted
+Wrist | Blackmist Armguards | Dungeon
+Hands | Stormshroud Gloves | Crafted
+Waist | Might of the Timbermaw | Crafted
+Legs | Grimstitch Pants | Crafted
+Feet | Grimstitch Boots | Crafted
+Finger | Blackstone Ring | Dungeon
+Finger | Tarnished Elven Ring | Dungeon
+Trinket | Royal Seal of Eldre'Thalas | Quest
+Trinket | Smolderweb's Eye | Dungeon
+MainHand | Black Amnesty | Crafted
+OffHand | Greenhammer | Crafted
+Ranged | Satyr's Bow | Dungeon
+## rogue/combat | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/rogue
+Head | Mask of the Unforgiven | Dungeon
+Neck | Beads of Ogre Might | Quest
+Shoulder | Truestrike Shoulders | Dungeon
+Back | Cape of the Black Baron | Dungeon
+Chest | Dawn Armor | Crafted
+Wrist | Blackmist Armguards | Dungeon
+Hands | Stormshroud Gloves | Crafted
+Waist | Might of the Timbermaw | Crafted
+Legs | Grimstitch Pants | Crafted
+Feet | Grimstitch Boots | Crafted
+Finger | Blackstone Ring | Dungeon
+Finger | Tarnished Elven Ring | Dungeon
+Trinket | Royal Seal of Eldre'Thalas | Quest
+Trinket | Smolderweb's Eye | Dungeon
+MainHand | Greenhammer | Crafted
+OffHand | Persuader | Crafted
+Ranged | Satyr's Bow | Dungeon
+## rogue/subtlety | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/rogue
+Head | Mask of the Unforgiven | Dungeon
+Neck | Beads of Ogre Might | Quest
+Shoulder | Truestrike Shoulders | Dungeon
+Back | Cape of the Black Baron | Dungeon
+Chest | Dawn Armor | Crafted
+Wrist | Blackmist Armguards | Dungeon
+Hands | Stormshroud Gloves | Crafted
+Waist | Might of the Timbermaw | Crafted
+Legs | Grimstitch Pants | Crafted
+Feet | Grimstitch Boots | Crafted
+Finger | Blackstone Ring | Dungeon
+Finger | Tarnished Elven Ring | Dungeon
+Trinket | Royal Seal of Eldre'Thalas | Quest
+Trinket | Smolderweb's Eye | Dungeon
+MainHand | Black Amnesty | Crafted
+OffHand | Greenhammer | Crafted
+Ranged | Satyr's Bow | Dungeon
+## druid/balance | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/druid
+Head | Mask of the Unforgiven | Dungeon
+Neck | Orb of the Darkmoon | Quest
+Shoulder | Ironfeather Shoulders | Crafted
+Back | Cloak of Earth and Sky | Crafted
+Chest | Chestplate of Tranquility | Dungeon
+Wrist | Skycaller's Leather Bracers | Crafted
+Hands | Grovekeeper Grips | Crafted
+Waist | Girdle of Insight | Crafted
+Legs | Ironfeather Leggings | Crafted
+Feet | Grovekeeper Stompers | Crafted
+Finger | Rune Band of Wizardry | Dungeon
+Finger | Don Mauricio's Band of Domination | Dungeon
+Trinket | Cleansed Vilebranch Icon | Quest
+Trinket | Smolderweb's Eye | Dungeon
+MainHand | Mastersmith's Hammer | Dungeon
+OffHand | Tome of the Lost | Dungeon
+## druid/feral#cat | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/druid
+Head | Outlaw's Collar | Crafted
+Neck | Amulet of the Darkmoon | Quest
+Shoulder | Truestrike Shoulders | Dungeon
+Back | Cape of the Black Baron | Dungeon
+Chest | Dawn Armor | Crafted
+Wrist | Bracers of the Eclipse | Dungeon
+Hands | Timbermaw Brawlers | Crafted
+Waist | Might of the Timbermaw | Crafted
+Legs | Warbear Woolies | Crafted
+Feet | Grovekeeper Sandals | Crafted
+Finger | Tarnished Elven Ring | Dungeon
+Finger | Blackstone Ring | Dungeon
+Trinket | Cleansed Vilebranch Medallion | Quest
+Trinket | Eye of the Beast | Quest
+TwoHand | Blackfury | Crafted
+## druid/restoration | updated=2026-12-21 | url=https://timesaver.gg/tools/wow-forever/bis/druid
+Head | Living Crown | Crafted
+Neck | Animated Chain Necklace | Dungeon
+Shoulder | Grovekeeper Pauldrons | Crafted
+Back | Hide of the Wild | Crafted
+Chest | Forest's Embrace | Quest
+Wrist | Bracers of Prosperity | Dungeon
+Hands | Mender's Leather Gauntlets | Crafted
+Waist | Elderwild Waistcord | Crafted
+Legs | Elderwild Pants | Crafted
+Feet | Grovekeeper Boots | Crafted
+Finger | Band of Mending | Dungeon
+Finger | Fordring's Seal | Quest
+Trinket | Royal Seal of Eldre'Thalas | Quest
+Trinket | Second Wind | Dungeon
+MainHand | Gift of the Elven Magi | Dungeon
+OffHand | Penelope's Rose | Quest

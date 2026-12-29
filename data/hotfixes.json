@@ -1,0 +1,10 @@
+{
+  "_doc": "Index of official hotfix / patch-note posts: title, date and link only (we never copy the text). Filled by the daily job from the Blizzard forums. Seed entries below were found manually on 2026-12-21 via sites that republish the official posts.",
+  "posts": [
+    { "date": "2026-12-17", "title": "WoW: Forever Hotfixes – December 17, 2026", "url": "https://patchbot.io/games/world-of-warcraft-forever/articles/2788-hotfixes-december-17-2026", "via": "PatchBot (mirror of official post)", "tier": "community-data" },
+    { "date": "2026-12-09", "title": "WoW: Forever Hotfixes – December 9, 2026", "url": "https://www.warcrafttavern.com/forever/news/world-buffs-in-all-cities-wow-forever-hotfixes-for-december-9/", "via": "Warcraft Tavern (quotes official post)", "tier": "community-data" },
+    { "date": "2026-12-03", "title": "WoW: Forever Hotfixes – December 3, 2026", "url": "https://www.warcrafttavern.com/forever/news/class-fixes-tastyfish-schools-wow-forever-hotfixes-for-december-3/", "via": "Warcraft Tavern (quotes official post)", "tier": "community-data" },
+    { "date": "2026-12-01", "title": "WoW: Forever Hotfixes – December 1, 2026", "url": "https://www.warcrafttavern.com/forever/news/stamina-now-grants-more-health-per-point-wow-forever-hotfixes-for-december-1/", "via": "Warcraft Tavern (quotes official post)", "tier": "community-data" },
+    { "date": "2026-11-13", "title": "WoW: Forever Hotfixes – November 13, 2026", "url": "https://www.warcrafttavern.com/forever/news/more-fishing-tournament-winners-wow-forever-hotfixes-for-november-13/", "via": "Warcraft Tavern (quotes official post)", "tier": "community-data" }
+  ]
+}

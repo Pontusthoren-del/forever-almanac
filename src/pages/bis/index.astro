@@ -1,0 +1,25 @@
+---
+import Base from "../../layouts/Base.astro";
+import Crest from "../../components/Crest.astro";
+import { load, url } from "../../lib/data";
+import { existsSync } from "node:fs";
+const { classes } = load("classes.json");
+const has = (c: string, s: string) => existsSync(`${process.env.DATA_DIR || "data"}/specs/${c}-${s}.json`);
+---
+<Base title="BIS Lists" section="bis" description="WoW Forever Best-in-Slot lists per class and spec: pre-raid and Phase 1 raid, each compared across several sources.">
+  <div class="kicker">Best in Slot</div>
+  <h1>BiS lists</h1>
+  <p class="lead">Pick a class and spec. Each spec has a pre-raid list (compared across Gamingcy, RankedBoost and Timesaver) and a Phase 1 raid list for Barrow Deeps, Hyjal Summit and Onyxia's Lair (compared across Skycoach and Kovarel, plus EpicCarry for three specs). Every slot shows which sources pick which item and where they agree.</p>
+  <div class="grid g3">
+    {classes.map((c: any) => (
+      <div class="card">
+        <div class="card-row" style="margin-bottom:10px"><Crest name={c.name} color={c.color} size={38} /><h3 style={`color:${c.color};margin:0`}>{c.name}</h3></div>
+        <div class="tabs" style="margin:0">
+          {c.specs.map((s: any) => (
+            <a href={url(`/bis/${c.id}/${s.id}/`)} title={has(c.id, s.id) ? "Pre-raid and Phase 1 lists available" : "No list yet"}>{s.name}{has(c.id, s.id) ? " ✓" : ""}</a>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
+</Base>
